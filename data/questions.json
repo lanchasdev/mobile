@@ -1,0 +1,1762 @@
+[
+  {
+    "id": 1,
+    "season": 1,
+    "text": {
+      "ES": "¿Qué juego jugaban cuando Will desapareció?",
+      "EN": "What game were they playing when Will disappeared?",
+      "FR": "À quel jeu jouaient-ils quand Will a disparu?",
+      "PT": "Qual jogo eles estavam jogando quando Will sumiu?",
+      "IT": "Che gioco facevano quando Will è sparito?",
+      "DE": "Welches Spiel spielten sie, als Will verschwand?"
+    },
+    "options": {
+      "ES": ["Monopoly", "Dungeons & Dragons", "Ajedrez", "Pac-Man"],
+      "EN": ["Monopoly", "Dungeons & Dragons", "Chess", "Pac-Man"],
+      "FR": ["Monopoly", "Donjons et Dragons", "Échecs", "Pac-Man"],
+      "PT": ["Monopoly", "Dungeons & Dragons", "Xadrez", "Pac-Man"],
+      "IT": ["Monopoly", "D&D", "Scacchi", "Pac-Man"],
+      "DE": ["Monopoly", "D&D", "Schach", "Pac-Man"]
+    },
+    "correct": 1,
+    "points": 500
+  },
+  {
+    "id": 2,
+    "season": 1,
+    "text": {
+      "ES": "¿Cómo se comunica Will con Joyce?",
+      "EN": "How does Will communicate with Joyce?",
+      "FR": "Comment Will communique-t-il avec Joyce?",
+      "PT": "Como Will se comunica com Joyce?",
+      "IT": "Come comunica Will con Joyce?",
+      "DE": "Wie kommuniziert Will mit Joyce?"
+    },
+    "options": {
+      "ES": ["Teléfono", "Radio", "Luces de Navidad", "Espejos"],
+      "EN": ["Phone", "Radio", "Christmas Lights", "Mirrors"],
+      "FR": ["Téléphone", "Radio", "Guirlandes de Noël", "Miroirs"],
+      "PT": ["Telefone", "Rádio", "Luzes de Natal", "Espelhos"],
+      "IT": ["Telefono", "Radio", "Luci di Natale", "Specchi"],
+      "DE": ["Telefon", "Radio", "Weihnachtslichter", "Spiegel"]
+    },
+    "correct": 2,
+    "points": 500
+  },
+  {
+    "id": 3,
+    "season": 1,
+    "text": {
+      "ES": "¿Cuál es el número de Eleven en el laboratorio?",
+      "EN": "What is Eleven's number in the lab?",
+      "FR": "Quel est le numéro d'Eleven au laboratoire?",
+      "PT": "Qual é o número da Eleven no laboratório?",
+      "IT": "Qual è il numero di Eleven nel laboratorio?",
+      "DE": "Wie lautet Elevens Nummer im Labor?"
+    },
+    "options": {
+      "ES": ["007", "011", "013", "001"],
+      "EN": ["007", "011", "013", "001"],
+      "FR": ["007", "011", "013", "001"],
+      "PT": ["007", "011", "013", "001"],
+      "IT": ["007", "011", "013", "001"],
+      "DE": ["007", "011", "013", "001"]
+    },
+    "correct": 1,
+    "points": 500
+  },
+  {
+    "id": 4,
+    "season": 1,
+    "text": {
+      "ES": "¿Cómo se llama la criatura del Upside Down en la temporada 1?",
+      "EN": "What is the creature from the Upside Down called in season 1?",
+      "FR": "Comment s'appelle la créature de l'Upside Down dans la saison 1?",
+      "PT": "Como se chama a criatura do Mundo Invertido na temporada 1?",
+      "IT": "Come si chiama la creatura del Sottosopra nella stagione 1?",
+      "DE": "Wie heißt die Kreatur aus der Schattenwelt in Staffel 1?"
+    },
+    "options": {
+      "ES": ["Demogorgon", "Mind Flayer", "Vecna", "Demodog"],
+      "EN": ["Demogorgon", "Mind Flayer", "Vecna", "Demodog"],
+      "FR": ["Démogorgon", "Flagelleur Mental", "Vecna", "Démochien"],
+      "PT": ["Demogorgon", "Devorador de Mentes", "Vecna", "Democão"],
+      "IT": ["Demogorgon", "Mind Flayer", "Vecna", "Democane"],
+      "DE": ["Demogorgon", "Mind Flayer", "Vecna", "Demohund"]
+    },
+    "correct": 0,
+    "points": 500
+  },
+  {
+    "id": 5,
+    "season": 1,
+    "text": {
+      "ES": "¿Dónde encuentra Mike a Eleven por primera vez?",
+      "EN": "Where does Mike first find Eleven?",
+      "FR": "Où Mike trouve-t-il Eleven pour la première fois?",
+      "PT": "Onde Mike encontra Eleven pela primeira vez?",
+      "IT": "Dove Mike trova Eleven per la prima volta?",
+      "DE": "Wo findet Mike Eleven zum ersten Mal?"
+    },
+    "options": {
+      "ES": ["En el bosque", "En la escuela", "En su casa", "En el laboratorio"],
+      "EN": ["In the forest", "At school", "At his house", "In the lab"],
+      "FR": ["Dans la forêt", "À l'école", "Chez lui", "Au laboratoire"],
+      "PT": ["Na floresta", "Na escola", "Em casa", "No laboratório"],
+      "IT": ["Nella foresta", "A scuola", "A casa sua", "Nel laboratorio"],
+      "DE": ["Im Wald", "In der Schule", "In seinem Haus", "Im Labor"]
+    },
+    "correct": 0,
+    "points": 500
+  },
+  {
+    "id": 6,
+    "season": 1,
+    "text": {
+      "ES": "¿Cómo se llama la amiga de Nancy que desaparece en la piscina?",
+      "EN": "What is the name of Nancy's friend who disappears at the pool?",
+      "FR": "Comment s'appelle l'amie de Nancy qui disparaît à la piscine?",
+      "PT": "Qual o nome da amiga da Nancy que desaparece na piscina?",
+      "IT": "Come si chiama l'amica di Nancy che scompare in piscina?",
+      "DE": "Wie heißt Nancys Freundin, die am Pool verschwindet?"
+    },
+    "options": {
+      "ES": ["Barb", "Carol", "Heather", "Tammy"],
+      "EN": ["Barb", "Carol", "Heather", "Tammy"],
+      "FR": ["Barb", "Carol", "Heather", "Tammy"],
+      "PT": ["Barb", "Carol", "Heather", "Tammy"],
+      "IT": ["Barb", "Carol", "Heather", "Tammy"],
+      "DE": ["Barb", "Carol", "Heather", "Tammy"]
+    },
+    "correct": 0,
+    "points": 500
+  },
+  {
+    "id": 7,
+    "season": 1,
+    "text": {
+      "ES": "¿Qué come Eleven cuando está en la casa de Mike?",
+      "EN": "What does Eleven eat when she's at Mike's house?",
+      "FR": "Que mange Eleven quand elle est chez Mike?",
+      "PT": "O que Eleven come quando está na casa do Mike?",
+      "IT": "Cosa mangia Eleven quando è a casa di Mike?",
+      "DE": "Was isst Eleven, wenn sie bei Mike ist?"
+    },
+    "options": {
+      "ES": ["Pizza", "Eggos", "Hamburguesas", "Cereal"],
+      "EN": ["Pizza", "Eggos", "Hamburgers", "Cereal"],
+      "FR": ["Pizza", "Eggos", "Hamburgers", "Céréales"],
+      "PT": ["Pizza", "Eggos", "Hambúrgueres", "Cereal"],
+      "IT": ["Pizza", "Eggos", "Hamburger", "Cereali"],
+      "DE": ["Pizza", "Eggos", "Hamburger", "Müsli"]
+    },
+    "correct": 1,
+    "points": 500
+  },
+  {
+    "id": 8,
+    "season": 1,
+    "text": {
+      "ES": "¿Quién es el director del laboratorio de Hawkins?",
+      "EN": "Who is the director of the Hawkins lab?",
+      "FR": "Qui est le directeur du laboratoire de Hawkins?",
+      "PT": "Quem é o diretor do laboratório de Hawkins?",
+      "IT": "Chi è il direttore del laboratorio di Hawkins?",
+      "DE": "Wer ist der Direktor des Hawkins-Labors?"
+    },
+    "options": {
+      "ES": ["Dr. Brenner", "Dr. Owens", "Dr. Sam Owens", "Dr. Martin"],
+      "EN": ["Dr. Brenner", "Dr. Owens", "Dr. Sam Owens", "Dr. Martin"],
+      "FR": ["Dr. Brenner", "Dr. Owens", "Dr. Sam Owens", "Dr. Martin"],
+      "PT": ["Dr. Brenner", "Dr. Owens", "Dr. Sam Owens", "Dr. Martin"],
+      "IT": ["Dr. Brenner", "Dr. Owens", "Dr. Sam Owens", "Dr. Martin"],
+      "DE": ["Dr. Brenner", "Dr. Owens", "Dr. Sam Owens", "Dr. Martin"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 9,
+    "season": 1,
+    "text": {
+      "ES": "¿Qué hace Eleven con sus poderes para encontrar Will?",
+      "EN": "What does Eleven do with her powers to find Will?",
+      "FR": "Que fait Eleven avec ses pouvoirs pour trouver Will?",
+      "PT": "O que Eleven faz com seus poderes para encontrar Will?",
+      "IT": "Cosa fa Eleven con i suoi poteri per trovare Will?",
+      "DE": "Was tut Eleven mit ihren Kräften, um Will zu finden?"
+    },
+    "options": {
+      "ES": ["Lee mentes", "Viaja en el tiempo", "Usa una piscina", "Lee mapas"],
+      "EN": ["Reads minds", "Time travels", "Uses a pool", "Reads maps"],
+      "FR": ["Lit les esprits", "Voyage dans le temps", "Utilise une piscine", "Lit les cartes"],
+      "PT": ["Lê mentes", "Viaja no tempo", "Usa uma piscina", "Lê mapas"],
+      "IT": ["Legge le menti", "Viaggia nel tempo", "Usa una piscina", "Legge le mappe"],
+      "DE": ["Liest Gedanken", "Reist durch die Zeit", "Nutzt ein Schwimmbecken", "Liest Karten"]
+    },
+    "correct": 2,
+    "points": 600
+  },
+  {
+    "id": 10,
+    "season": 1,
+    "text": {
+      "ES": "¿Cómo muere el Demogorgon al final de la temporada 1?",
+      "EN": "How does the Demogorgon die at the end of season 1?",
+      "FR": "Comment le Démogorgon meurt-il à la fin de la saison 1?",
+      "PT": "Como o Demogorgon morre no final da temporada 1?",
+      "IT": "Come muore il Demogorgon alla fine della stagione 1?",
+      "DE": "Wie stirbt der Demogorgon am Ende von Staffel 1?"
+    },
+    "options": {
+      "ES": ["Eleven lo destruye", "Hopper lo mata", "Se desvanece", "Lo queman"],
+      "EN": ["Eleven destroys it", "Hopper kills it", "It fades away", "They burn it"],
+      "FR": ["Eleven le détruit", "Hopper le tue", "Il disparaît", "Ils le brûlent"],
+      "PT": ["Eleven o destrói", "Hopper o mata", "Ele desaparece", "Eles o queimam"],
+      "IT": ["Eleven lo distrugge", "Hopper lo uccide", "Scompare", "Lo bruciano"],
+      "DE": ["Eleven zerstört es", "Hopper tötet es", "Es verschwindet", "Sie verbrennen es"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 11,
+    "season": 1,
+    "text": {
+      "ES": "¿Qué objeto usa Eleven para concentrar sus poderes?",
+      "EN": "What object does Eleven use to focus her powers?",
+      "FR": "Quel objet Eleven utilise-t-elle pour concentrer ses pouvoirs?",
+      "PT": "Que objeto Eleven usa para focar seus poderes?",
+      "IT": "Quale oggetto usa Eleven per concentrare i suoi poteri?",
+      "DE": "Welches Objekt verwendet Eleven, um ihre Kräfte zu fokussieren?"
+    },
+    "options": {
+      "ES": ["Un walkie-talkie", "Un casco", "Un espejo", "Una radio"],
+      "EN": ["A walkie-talkie", "A helmet", "A mirror", "A radio"],
+      "FR": ["Un talkie-walkie", "Un casque", "Un miroir", "Une radio"],
+      "PT": ["Um walkie-talkie", "Um capacete", "Um espelho", "Um rádio"],
+      "IT": ["Un walkie-talkie", "Un casco", "Uno specchio", "Una radio"],
+      "DE": ["Ein Walkie-Talkie", "Ein Helm", "Ein Spiegel", "Ein Radio"]
+    },
+    "correct": 1,
+    "points": 500
+  },
+  {
+    "id": 12,
+    "season": 1,
+    "text": {
+      "ES": "¿Dónde está Will cuando lo encuentran al final?",
+      "EN": "Where is Will when they find him at the end?",
+      "FR": "Où est Will quand ils le trouvent à la fin?",
+      "PT": "Onde Will está quando o encontram no final?",
+      "IT": "Dove si trova Will quando lo trovano alla fine?",
+      "DE": "Wo ist Will, als sie ihn am Ende finden?"
+    },
+    "options": {
+      "ES": ["En el Upside Down", "En el laboratorio", "En su casa", "En el hospital"],
+      "EN": ["In the Upside Down", "In the lab", "At his house", "In the hospital"],
+      "FR": ["Dans l'Upside Down", "Au laboratoire", "Chez lui", "À l'hôpital"],
+      "PT": ["No Mundo Invertido", "No laboratório", "Em casa", "No hospital"],
+      "IT": ["Nel Sottosopra", "Nel laboratorio", "A casa sua", "In ospedale"],
+      "DE": ["In der Schattenwelt", "Im Labor", "In seinem Haus", "Im Krankenhaus"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 13,
+    "season": 1,
+    "text": {
+      "ES": "¿Qué le dice Eleven a Mike antes de desaparecer?",
+      "EN": "What does Eleven say to Mike before disappearing?",
+      "FR": "Que dit Eleven à Mike avant de disparaître?",
+      "PT": "O que Eleven diz ao Mike antes de desaparecer?",
+      "IT": "Cosa dice Eleven a Mike prima di scomparire?",
+      "DE": "Was sagt Eleven zu Mike, bevor sie verschwindet?"
+    },
+    "options": {
+      "ES": ["Adiós", "Te amo", "Prométeme", "Gracias"],
+      "EN": ["Goodbye", "I love you", "Promise me", "Thank you"],
+      "FR": ["Au revoir", "Je t'aime", "Promets-moi", "Merci"],
+      "PT": ["Adeus", "Eu te amo", "Me prometa", "Obrigada"],
+      "IT": ["Addio", "Ti amo", "Promettimi", "Grazie"],
+      "DE": ["Auf Wiedersehen", "Ich liebe dich", "Versprich mir", "Danke"]
+    },
+    "correct": 0,
+    "points": 500
+  },
+  {
+    "id": 14,
+    "season": 1,
+    "text": {
+      "ES": "¿Qué personaje es interpretado por Winona Ryder?",
+      "EN": "Which character is played by Winona Ryder?",
+      "FR": "Quel personnage est joué par Winona Ryder?",
+      "PT": "Qual personagem é interpretado por Winona Ryder?",
+      "IT": "Quale personaggio è interpretato da Winona Ryder?",
+      "DE": "Welcher Charakter wird von Winona Ryder gespielt?"
+    },
+    "options": {
+      "ES": ["Joyce Byers", "Karen Wheeler", "Nancy Wheeler", "Terry Ives"],
+      "EN": ["Joyce Byers", "Karen Wheeler", "Nancy Wheeler", "Terry Ives"],
+      "FR": ["Joyce Byers", "Karen Wheeler", "Nancy Wheeler", "Terry Ives"],
+      "PT": ["Joyce Byers", "Karen Wheeler", "Nancy Wheeler", "Terry Ives"],
+      "IT": ["Joyce Byers", "Karen Wheeler", "Nancy Wheeler", "Terry Ives"],
+      "DE": ["Joyce Byers", "Karen Wheeler", "Nancy Wheeler", "Terry Ives"]
+    },
+    "correct": 0,
+    "points": 500
+  },
+  {
+    "id": 15,
+    "season": 1,
+    "text": {
+      "ES": "¿Qué año está ambientada la primera temporada?",
+      "EN": "What year is season 1 set in?",
+      "FR": "En quelle année se déroule la saison 1?",
+      "PT": "Em que ano se passa a temporada 1?",
+      "IT": "In che anno è ambientata la stagione 1?",
+      "DE": "In welchem Jahr spielt Staffel 1?"
+    },
+    "options": {
+      "ES": ["1983", "1984", "1985", "1982"],
+      "EN": ["1983", "1984", "1985", "1982"],
+      "FR": ["1983", "1984", "1985", "1982"],
+      "PT": ["1983", "1984", "1985", "1982"],
+      "IT": ["1983", "1984", "1985", "1982"],
+      "DE": ["1983", "1984", "1985", "1982"]
+    },
+    "correct": 0,
+    "points": 500
+  },
+  {
+    "id": 16,
+    "season": 1,
+    "text": {
+      "ES": "¿Cómo se llama el grupo de amigos de Will?",
+      "EN": "What is the name of Will's group of friends?",
+      "FR": "Comment s'appelle le groupe d'amis de Will?",
+      "PT": "Qual o nome do grupo de amigos do Will?",
+      "IT": "Come si chiama il gruppo di amici di Will?",
+      "DE": "Wie heißt die Gruppe von Wills Freunden?"
+    },
+    "options": {
+      "ES": ["Los Chicos", "El Partido", "El Club", "No tiene nombre"],
+      "EN": ["The Boys", "The Party", "The Club", "No name"],
+      "FR": ["Les Garçons", "Le Groupe", "Le Club", "Pas de nom"],
+      "PT": ["Os Meninos", "O Grupo", "O Clube", "Sem nome"],
+      "IT": ["I Ragazzi", "Il Gruppo", "Il Club", "Nessun nome"],
+      "DE": ["Die Jungs", "Die Gruppe", "Der Club", "Kein Name"]
+    },
+    "correct": 1,
+    "points": 500
+  },
+  {
+    "id": 17,
+    "season": 1,
+    "text": {
+      "ES": "¿Qué hace Joyce para intentar comunicarse con Will?",
+      "EN": "What does Joyce do to try to communicate with Will?",
+      "FR": "Que fait Joyce pour essayer de communiquer avec Will?",
+      "PT": "O que Joyce faz para tentar se comunicar com Will?",
+      "IT": "Cosa fa Joyce per cercare di comunicare con Will?",
+      "DE": "Was tut Joyce, um mit Will zu kommunizieren?"
+    },
+    "options": {
+      "ES": ["Escribe cartas", "Pega carteles", "Decora con luces", "Llama por teléfono"],
+      "EN": ["Writes letters", "Puts up posters", "Decorates with lights", "Calls on phone"],
+      "FR": ["Écrit des lettres", "Affiche des posters", "Décore avec des lumières", "Appelle au téléphone"],
+      "PT": ["Escreve cartas", "Cola cartazes", "Decora com luzes", "Liga no telefone"],
+      "IT": ["Scrive lettere", "Appende manifesti", "Decora con luci", "Chiama al telefono"],
+      "DE": ["Schreibt Briefe", "Hängt Poster auf", "Dekoriert mit Lichtern", "Ruft an"]
+    },
+    "correct": 2,
+    "points": 500
+  },
+  {
+    "id": 18,
+    "season": 1,
+    "text": {
+      "ES": "¿Quién es el jefe de policía de Hawkins?",
+      "EN": "Who is the police chief of Hawkins?",
+      "FR": "Qui est le chef de police de Hawkins?",
+      "PT": "Quem é o chefe de polícia de Hawkins?",
+      "IT": "Chi è il capo della polizia di Hawkins?",
+      "DE": "Wer ist der Polizeichef von Hawkins?"
+    },
+    "options": {
+      "ES": ["Jim Hopper", "Calvin Powell", "Phil Callahan", "David O'Bannon"],
+      "EN": ["Jim Hopper", "Calvin Powell", "Phil Callahan", "David O'Bannon"],
+      "FR": ["Jim Hopper", "Calvin Powell", "Phil Callahan", "David O'Bannon"],
+      "PT": ["Jim Hopper", "Calvin Powell", "Phil Callahan", "David O'Bannon"],
+      "IT": ["Jim Hopper", "Calvin Powell", "Phil Callahan", "David O'Bannon"],
+      "DE": ["Jim Hopper", "Calvin Powell", "Phil Callahan", "David O'Bannon"]
+    },
+    "correct": 0,
+    "points": 500
+  },
+  {
+    "id": 19,
+    "season": 1,
+    "text": {
+      "ES": "¿Qué le pasa a Eleven cuando usa demasiado sus poderes?",
+      "EN": "What happens to Eleven when she uses her powers too much?",
+      "FR": "Que se passe-t-il avec Eleven quand elle utilise trop ses pouvoirs?",
+      "PT": "O que acontece com Eleven quando usa muito seus poderes?",
+      "IT": "Cosa succede a Eleven quando usa troppo i suoi poteri?",
+      "DE": "Was passiert mit Eleven, wenn sie ihre Kräfte zu sehr nutzt?"
+    },
+    "options": {
+      "ES": ["Se desmaya", "Sangra por la nariz", "Pierde la memoria", "Se vuelve invisible"],
+      "EN": ["Faints", "Bleeds from nose", "Loses memory", "Becomes invisible"],
+      "FR": ["S'évanouit", "Saigne du nez", "Perd la mémoire", "Devient invisible"],
+      "PT": ["Desmaia", "Sangra pelo nariz", "Perde a memória", "Fica invisível"],
+      "IT": ["Sviene", "Sanguina dal naso", "Perde la memoria", "Diventa invisibile"],
+      "DE": ["Wird ohnmächtig", "Blutet aus der Nase", "Verliert das Gedächtnis", "Wird unsichtbar"]
+    },
+    "correct": 1,
+    "points": 500
+  },
+  {
+    "id": 20,
+    "season": 1,
+    "text": {
+      "ES": "¿Dónde vive Eleven cuando escapa del laboratorio?",
+      "EN": "Where does Eleven live when she escapes the lab?",
+      "FR": "Où vit Eleven quand elle s'échappe du laboratoire?",
+      "PT": "Onde Eleven vive quando escapa do laboratório?",
+      "IT": "Dove vive Eleven quando fugge dal laboratorio?",
+      "DE": "Wo lebt Eleven, wenn sie aus dem Labor flieht?"
+    },
+    "options": {
+      "ES": ["Con Mike", "Con Hopper", "En el bosque", "Con Joyce"],
+      "EN": ["With Mike", "With Hopper", "In the forest", "With Joyce"],
+      "FR": ["Avec Mike", "Avec Hopper", "Dans la forêt", "Avec Joyce"],
+      "PT": ["Com Mike", "Com Hopper", "Na floresta", "Com Joyce"],
+      "IT": ["Con Mike", "Con Hopper", "Nella foresta", "Con Joyce"],
+      "DE": ["Bei Mike", "Bei Hopper", "Im Wald", "Bei Joyce"]
+    },
+    "correct": 0,
+    "points": 500
+  },
+  {
+    "id": 21,
+    "season": 2,
+    "text": {
+      "ES": "¿Cómo se llama la criatura que Dustin encuentra y adopta?",
+      "EN": "What is the name of the creature Dustin finds and adopts?",
+      "FR": "Comment s'appelle la créature que Dustin trouve et adopte?",
+      "PT": "Qual o nome da criatura que Dustin encontra e adota?",
+      "IT": "Come si chiama la creatura che Dustin trova e adotta?",
+      "DE": "Wie heißt die Kreatur, die Dustin findet und adoptiert?"
+    },
+    "options": {
+      "ES": ["Dart", "Yoda", "Dino", "Slug"],
+      "EN": ["Dart", "Yoda", "Dino", "Slug"],
+      "FR": ["Dart", "Yoda", "Dino", "Slug"],
+      "PT": ["Dart", "Yoda", "Dino", "Slug"],
+      "IT": ["Dart", "Yoda", "Dino", "Slug"],
+      "DE": ["Dart", "Yoda", "Dino", "Slug"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 22,
+    "season": 2,
+    "text": {
+      "ES": "¿Cómo se llama la nueva chica que llega a Hawkins en la temporada 2?",
+      "EN": "What is the name of the new girl who arrives in Hawkins in season 2?",
+      "FR": "Comment s'appelle la nouvelle fille qui arrive à Hawkins dans la saison 2?",
+      "PT": "Qual o nome da nova garota que chega em Hawkins na temporada 2?",
+      "IT": "Come si chiama la nuova ragazza che arriva a Hawkins nella stagione 2?",
+      "DE": "Wie heißt das neue Mädchen, das in Staffel 2 in Hawkins ankommt?"
+    },
+    "options": {
+      "ES": ["Max", "El", "Kali", "Erica"],
+      "EN": ["Max", "El", "Kali", "Erica"],
+      "FR": ["Max", "El", "Kali", "Erica"],
+      "PT": ["Max", "El", "Kali", "Erica"],
+      "IT": ["Max", "El", "Kali", "Erica"],
+      "DE": ["Max", "El", "Kali", "Erica"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 23,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué es el Mind Flayer?",
+      "EN": "What is the Mind Flayer?",
+      "FR": "Qu'est-ce que le Flagelleur Mental?",
+      "PT": "O que é o Devorador de Mentes?",
+      "IT": "Cos'è il Mind Flayer?",
+      "DE": "Was ist der Mind Flayer?"
+    },
+    "options": {
+      "ES": ["Un demogorgon", "Una entidad del Upside Down", "Un científico", "Un experimento"],
+      "EN": ["A demogorgon", "An entity from the Upside Down", "A scientist", "An experiment"],
+      "FR": ["Un démogorgon", "Une entité de l'Upside Down", "Un scientifique", "Une expérience"],
+      "PT": ["Um demogorgon", "Uma entidade do Mundo Invertido", "Um cientista", "Um experimento"],
+      "IT": ["Un demogorgon", "Un'entità del Sottosopra", "Uno scienziato", "Un esperimento"],
+      "DE": ["Ein Demogorgon", "Eine Entität aus der Schattenwelt", "Ein Wissenschaftler", "Ein Experiment"]
+    },
+    "correct": 1,
+    "points": 700
+  },
+  {
+    "id": 24,
+    "season": 2,
+    "text": {
+      "ES": "¿Dónde está Eleven al inicio de la temporada 2?",
+      "EN": "Where is Eleven at the start of season 2?",
+      "FR": "Où est Eleven au début de la saison 2?",
+      "PT": "Onde Eleven está no início da temporada 2?",
+      "IT": "Dove si trova Eleven all'inizio della stagione 2?",
+      "DE": "Wo ist Eleven zu Beginn von Staffel 2?"
+    },
+    "options": {
+      "ES": ["Con Hopper", "Con Mike", "Con Kali", "En el laboratorio"],
+      "EN": ["With Hopper", "With Mike", "With Kali", "In the lab"],
+      "FR": ["Avec Hopper", "Avec Mike", "Avec Kali", "Au laboratoire"],
+      "PT": ["Com Hopper", "Com Mike", "Com Kali", "No laboratório"],
+      "IT": ["Con Hopper", "Con Mike", "Con Kali", "Nel laboratorio"],
+      "DE": ["Bei Hopper", "Bei Mike", "Bei Kali", "Im Labor"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 25,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué año está ambientada la temporada 2?",
+      "EN": "What year is season 2 set in?",
+      "FR": "En quelle année se déroule la saison 2?",
+      "PT": "Em que ano se passa a temporada 2?",
+      "IT": "In che anno è ambientata la stagione 2?",
+      "DE": "In welchem Jahr spielt Staffel 2?"
+    },
+    "options": {
+      "ES": ["1984", "1985", "1983", "1986"],
+      "EN": ["1984", "1985", "1983", "1986"],
+      "FR": ["1984", "1985", "1983", "1986"],
+      "PT": ["1984", "1985", "1983", "1986"],
+      "IT": ["1984", "1985", "1983", "1986"],
+      "DE": ["1984", "1985", "1983", "1986"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 26,
+    "season": 2,
+    "text": {
+      "ES": "¿Cómo se llama el hermano de Max?",
+      "EN": "What is Max's brother's name?",
+      "FR": "Comment s'appelle le frère de Max?",
+      "PT": "Qual o nome do irmão da Max?",
+      "IT": "Come si chiama il fratello di Max?",
+      "DE": "Wie heißt Max' Bruder?"
+    },
+    "options": {
+      "ES": ["Billy", "Steve", "Jonathan", "Lucas"],
+      "EN": ["Billy", "Steve", "Jonathan", "Lucas"],
+      "FR": ["Billy", "Steve", "Jonathan", "Lucas"],
+      "PT": ["Billy", "Steve", "Jonathan", "Lucas"],
+      "IT": ["Billy", "Steve", "Jonathan", "Lucas"],
+      "DE": ["Billy", "Steve", "Jonathan", "Lucas"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 27,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué número es Kali (008)?",
+      "EN": "What number is Kali (008)?",
+      "FR": "Quel est le numéro de Kali (008)?",
+      "PT": "Qual é o número da Kali (008)?",
+      "IT": "Qual è il numero di Kali (008)?",
+      "DE": "Welche Nummer hat Kali (008)?"
+    },
+    "options": {
+      "ES": ["008", "007", "009", "010"],
+      "EN": ["008", "007", "009", "010"],
+      "FR": ["008", "007", "009", "010"],
+      "PT": ["008", "007", "009", "010"],
+      "IT": ["008", "007", "009", "010"],
+      "DE": ["008", "007", "009", "010"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 28,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué poder tiene Kali?",
+      "EN": "What power does Kali have?",
+      "FR": "Quel pouvoir Kali a-t-elle?",
+      "PT": "Qual poder Kali tem?",
+      "IT": "Quale potere ha Kali?",
+      "DE": "Welche Kraft hat Kali?"
+    },
+    "options": {
+      "ES": ["Telequinesis", "Ilusiones", "Volar", "Invisibilidad"],
+      "EN": ["Telekinesis", "Illusions", "Flying", "Invisibility"],
+      "FR": ["Télékinésie", "Illusions", "Voler", "Invisibilité"],
+      "PT": ["Telecinese", "Ilusões", "Voar", "Invisibilidade"],
+      "IT": ["Telecinesi", "Illusioni", "Volare", "Invisibilità"],
+      "DE": ["Telekinese", "Illusionen", "Fliegen", "Unsichtbarkeit"]
+    },
+    "correct": 1,
+    "points": 600
+  },
+  {
+    "id": 29,
+    "season": 2,
+    "text": {
+      "ES": "¿Dónde está el portal al Upside Down en la temporada 2?",
+      "EN": "Where is the portal to the Upside Down in season 2?",
+      "FR": "Où se trouve le portail vers l'Upside Down dans la saison 2?",
+      "PT": "Onde está o portal para o Mundo Invertido na temporada 2?",
+      "IT": "Dove si trova il portale per il Sottosopra nella stagione 2?",
+      "DE": "Wo ist das Portal zur Schattenwelt in Staffel 2?"
+    },
+    "options": {
+      "ES": ["En el laboratorio", "En el campo de calabazas", "En la escuela", "En el bosque"],
+      "EN": ["In the lab", "In the pumpkin field", "At school", "In the forest"],
+      "FR": ["Au laboratoire", "Dans le champ de citrouilles", "À l'école", "Dans la forêt"],
+      "PT": ["No laboratório", "No campo de abóboras", "Na escola", "Na floresta"],
+      "IT": ["Nel laboratorio", "Nel campo di zucche", "A scuola", "Nella foresta"],
+      "DE": ["Im Labor", "Auf dem Kürbisfeld", "In der Schule", "Im Wald"]
+    },
+    "correct": 1,
+    "points": 700
+  },
+  {
+    "id": 30,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué le pasa a Will en la temporada 2?",
+      "EN": "What happens to Will in season 2?",
+      "FR": "Que se passe-t-il avec Will dans la saison 2?",
+      "PT": "O que acontece com Will na temporada 2?",
+      "IT": "Cosa succede a Will nella stagione 2?",
+      "DE": "Was passiert mit Will in Staffel 2?"
+    },
+    "options": {
+      "ES": ["Está poseído", "Desaparece de nuevo", "Se enferma", "Se muda"],
+      "EN": ["Gets possessed", "Disappears again", "Gets sick", "Moves away"],
+      "FR": ["Est possédé", "Disparaît à nouveau", "Tombe malade", "Déménage"],
+      "PT": ["Fica possuído", "Desaparece novamente", "Fica doente", "Se muda"],
+      "IT": ["Viene posseduto", "Scompare di nuovo", "Si ammala", "Si trasferisce"],
+      "DE": ["Wird besessen", "Verschwindet wieder", "Wird krank", "Zieht weg"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 31,
+    "season": 2,
+    "text": {
+      "ES": "¿Cómo se llama el episodio especial de Eleven en la temporada 2?",
+      "EN": "What is the name of Eleven's special episode in season 2?",
+      "FR": "Comment s'appelle l'épisode spécial d'Eleven dans la saison 2?",
+      "PT": "Qual o nome do episódio especial da Eleven na temporada 2?",
+      "IT": "Come si chiama l'episodio speciale di Eleven nella stagione 2?",
+      "DE": "Wie heißt Elevens Spezialepisode in Staffel 2?"
+    },
+    "options": {
+      "ES": ["El capítulo perdido", "La hermana perdida", "El episodio perdido", "La búsqueda"],
+      "EN": ["The Lost Chapter", "The Lost Sister", "The Lost Episode", "The Search"],
+      "FR": ["Le chapitre perdu", "La sœur perdue", "L'épisode perdu", "La recherche"],
+      "PT": ["O capítulo perdido", "A irmã perdida", "O episódio perdido", "A busca"],
+      "IT": ["Il capitolo perduto", "La sorella perduta", "L'episodio perduto", "La ricerca"],
+      "DE": ["Das verlorene Kapitel", "Die verlorene Schwester", "Die verlorene Episode", "Die Suche"]
+    },
+    "correct": 1,
+    "points": 600
+  },
+  {
+    "id": 32,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué hace Steve para ayudar a los chicos en la temporada 2?",
+      "EN": "What does Steve do to help the kids in season 2?",
+      "FR": "Que fait Steve pour aider les enfants dans la saison 2?",
+      "PT": "O que Steve faz para ajudar as crianças na temporada 2?",
+      "IT": "Cosa fa Steve per aiutare i ragazzi nella stagione 2?",
+      "DE": "Was tut Steve, um den Kindern in Staffel 2 zu helfen?"
+    },
+    "options": {
+      "ES": ["Los protege de los demodogs", "Les da dinero", "Los lleva a la escuela", "Les enseña a pelear"],
+      "EN": ["Protects them from demodogs", "Gives them money", "Takes them to school", "Teaches them to fight"],
+      "FR": ["Les protège des démochiens", "Leur donne de l'argent", "Les emmène à l'école", "Leur apprend à se battre"],
+      "PT": ["Os protege dos democães", "Lhes dá dinheiro", "Os leva à escola", "Lhes ensina a lutar"],
+      "IT": ["Li protegge dai democani", "Dà loro soldi", "Li porta a scuola", "Insegna loro a combattere"],
+      "DE": ["Schützt sie vor Demohunden", "Gibt ihnen Geld", "Bringt sie zur Schule", "Bringt ihnen Kämpfen bei"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 33,
+    "season": 2,
+    "text": {
+      "ES": "¿Dónde cierra Eleven el portal al Upside Down?",
+      "EN": "Where does Eleven close the portal to the Upside Down?",
+      "FR": "Où Eleven ferme-t-elle le portail vers l'Upside Down?",
+      "PT": "Onde Eleven fecha o portal para o Mundo Invertido?",
+      "IT": "Dove Eleven chiude il portale per il Sottosopra?",
+      "DE": "Wo schließt Eleven das Portal zur Schattenwelt?"
+    },
+    "options": {
+      "ES": ["En el laboratorio", "En el campo", "En la escuela", "En el bosque"],
+      "EN": ["In the lab", "In the field", "At school", "In the forest"],
+      "FR": ["Au laboratoire", "Dans le champ", "À l'école", "Dans la forêt"],
+      "PT": ["No laboratório", "No campo", "Na escola", "Na floresta"],
+      "IT": ["Nel laboratorio", "Nel campo", "A scuola", "Nella foresta"],
+      "DE": ["Im Labor", "Auf dem Feld", "In der Schule", "Im Wald"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 34,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué le regala Dustin a Dart antes de que crezca?",
+      "EN": "What does Dustin give to Dart before it grows?",
+      "FR": "Que donne Dustin à Dart avant qu'il grandisse?",
+      "PT": "O que Dustin dá ao Dart antes dele crescer?",
+      "IT": "Cosa dà Dustin a Dart prima che cresca?",
+      "DE": "Was gibt Dustin Dart, bevor es wächst?"
+    },
+    "options": {
+      "ES": ["Carne", "Chocolate", "Leche", "Cereal"],
+      "EN": ["Meat", "Chocolate", "Milk", "Cereal"],
+      "FR": ["Viande", "Chocolat", "Lait", "Céréales"],
+      "PT": ["Carne", "Chocolate", "Leite", "Cereal"],
+      "IT": ["Carne", "Cioccolato", "Latte", "Cereali"],
+      "DE": ["Fleisch", "Schokolade", "Milch", "Müsli"]
+    },
+    "correct": 1,
+    "points": 600
+  },
+  {
+    "id": 35,
+    "season": 2,
+    "text": {
+      "ES": "¿Quién es el nuevo director del laboratorio en la temporada 2?",
+      "EN": "Who is the new lab director in season 2?",
+      "FR": "Qui est le nouveau directeur du laboratoire dans la saison 2?",
+      "PT": "Quem é o novo diretor do laboratório na temporada 2?",
+      "IT": "Chi è il nuovo direttore del laboratorio nella stagione 2?",
+      "DE": "Wer ist der neue Labordirektor in Staffel 2?"
+    },
+    "options": {
+      "ES": ["Dr. Owens", "Dr. Brenner", "Dr. Martin", "Dr. Sam"],
+      "EN": ["Dr. Owens", "Dr. Brenner", "Dr. Martin", "Dr. Sam"],
+      "FR": ["Dr. Owens", "Dr. Brenner", "Dr. Martin", "Dr. Sam"],
+      "PT": ["Dr. Owens", "Dr. Brenner", "Dr. Martin", "Dr. Sam"],
+      "IT": ["Dr. Owens", "Dr. Brenner", "Dr. Martin", "Dr. Sam"],
+      "DE": ["Dr. Owens", "Dr. Brenner", "Dr. Martin", "Dr. Sam"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 36,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué apodo usa Max cuando juega videojuegos?",
+      "EN": "What nickname does Max use when playing video games?",
+      "FR": "Quel surnom Max utilise-t-elle en jouant aux jeux vidéo?",
+      "PT": "Qual apelido Max usa ao jogar videogames?",
+      "IT": "Quale soprannome usa Max quando gioca ai videogiochi?",
+      "DE": "Welchen Spitznamen verwendet Max beim Videospielen?"
+    },
+    "options": {
+      "ES": ["Mad Max", "Zoomer", "Maxine", "Red"],
+      "EN": ["Mad Max", "Zoomer", "Maxine", "Red"],
+      "FR": ["Mad Max", "Zoomer", "Maxine", "Red"],
+      "PT": ["Mad Max", "Zoomer", "Maxine", "Red"],
+      "IT": ["Mad Max", "Zoomer", "Maxine", "Red"],
+      "DE": ["Mad Max", "Zoomer", "Maxine", "Red"]
+    },
+    "correct": 1,
+    "points": 600
+  },
+  {
+    "id": 37,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué le pasa a Bob en la temporada 2?",
+      "EN": "What happens to Bob in season 2?",
+      "FR": "Que se passe-t-il avec Bob dans la saison 2?",
+      "PT": "O que acontece com Bob na temporada 2?",
+      "IT": "Cosa succede a Bob nella stagione 2?",
+      "DE": "Was passiert mit Bob in Staffel 2?"
+    },
+    "options": {
+      "ES": ["Se casa con Joyce", "Muere", "Se muda", "Se enferma"],
+      "EN": ["Marries Joyce", "Dies", "Moves away", "Gets sick"],
+      "FR": ["Épouse Joyce", "Meurt", "Déménage", "Tombe malade"],
+      "PT": ["Casa com Joyce", "Morre", "Se muda", "Fica doente"],
+      "IT": ["Sposa Joyce", "Muore", "Si trasferisce", "Si ammala"],
+      "DE": ["Heiratet Joyce", "Stirbt", "Zieht weg", "Wird krank"]
+    },
+    "correct": 1,
+    "points": 700
+  },
+  {
+    "id": 38,
+    "season": 2,
+    "text": {
+      "ES": "¿Cómo se llaman las criaturas similares a perros en la temporada 2?",
+      "EN": "What are the dog-like creatures called in season 2?",
+      "FR": "Comment s'appellent les créatures semblables à des chiens dans la saison 2?",
+      "PT": "Como se chamam as criaturas parecidas com cães na temporada 2?",
+      "IT": "Come si chiamano le creature simili a cani nella stagione 2?",
+      "DE": "Wie heißen die hundeähnlichen Kreaturen in Staffel 2?"
+    },
+    "options": {
+      "ES": ["Demodogs", "Demogorgons", "Demodragons", "Demowolves"],
+      "EN": ["Demodogs", "Demogorgons", "Demodragons", "Demowolves"],
+      "FR": ["Démochiens", "Démogorgons", "Démodragons", "Démoloups"],
+      "PT": ["Democães", "Demogorgons", "Demodragões", "Demolobos"],
+      "IT": ["Democani", "Demogorgon", "Demodraghi", "Demolupi"],
+      "DE": ["Demohunde", "Demogorgons", "Demodrachen", "Demowölfe"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 39,
+    "season": 2,
+    "text": {
+      "ES": "¿Qué hace Will cuando está poseído para comunicarse?",
+      "EN": "What does Will do when possessed to communicate?",
+      "FR": "Que fait Will quand il est possédé pour communiquer?",
+      "PT": "O que Will faz quando está possuído para se comunicar?",
+      "IT": "Cosa fa Will quando è posseduto per comunicare?",
+      "DE": "Was tut Will, wenn er besessen ist, um zu kommunizieren?"
+    },
+    "options": {
+      "ES": ["Escribe", "Habla", "Dibuja", "Canta"],
+      "EN": ["Writes", "Talks", "Draws", "Sings"],
+      "FR": ["Écrit", "Parle", "Dessine", "Chante"],
+      "PT": ["Escreve", "Fala", "Desenha", "Canta"],
+      "IT": ["Scrive", "Parla", "Disegna", "Canta"],
+      "DE": ["Schreibt", "Spricht", "Zeichnet", "Singt"]
+    },
+    "correct": 2,
+    "points": 600
+  },
+  {
+    "id": 40,
+    "season": 2,
+    "text": {
+      "ES": "¿Dónde se reúnen los chicos para el baile de la escuela?",
+      "EN": "Where do the kids meet for the school dance?",
+      "FR": "Où les enfants se rencontrent-ils pour le bal de l'école?",
+      "PT": "Onde as crianças se encontram para o baile da escola?",
+      "IT": "Dove si incontrano i ragazzi per il ballo della scuola?",
+      "DE": "Wo treffen sich die Kinder für den Schulball?"
+    },
+    "options": {
+      "ES": ["En el gimnasio", "En el auditorio", "En la cafetería", "En el patio"],
+      "EN": ["In the gym", "In the auditorium", "In the cafeteria", "In the courtyard"],
+      "FR": ["Dans le gymnase", "Dans l'auditorium", "Dans la cafétéria", "Dans la cour"],
+      "PT": ["No ginásio", "No auditório", "Na cafeteria", "No pátio"],
+      "IT": ["Nella palestra", "Nell'auditorium", "Nella mensa", "Nel cortile"],
+      "DE": ["In der Turnhalle", "Im Auditorium", "In der Cafeteria", "Im Hof"]
+    },
+    "correct": 0,
+    "points": 600
+  },
+  {
+    "id": 41,
+    "season": 3,
+    "text": {
+      "ES": "¿Dónde trabajan Steve y Robin en la temporada 3?",
+      "EN": "Where do Steve and Robin work in season 3?",
+      "FR": "Où travaillent Steve et Robin dans la saison 3?",
+      "PT": "Onde Steve e Robin trabalham na temporada 3?",
+      "IT": "Dove lavorano Steve e Robin nella stagione 3?",
+      "DE": "Wo arbeiten Steve und Robin in Staffel 3?"
+    },
+    "options": {
+      "ES": ["Burger King", "Scoops Ahoy", "Gap", "RadioShack"],
+      "EN": ["Burger King", "Scoops Ahoy", "Gap", "RadioShack"],
+      "FR": ["Burger King", "Scoops Ahoy", "Gap", "RadioShack"],
+      "PT": ["Burger King", "Scoops Ahoy", "Gap", "RadioShack"],
+      "IT": ["Burger King", "Scoops Ahoy", "Gap", "RadioShack"],
+      "DE": ["Burger King", "Scoops Ahoy", "Gap", "RadioShack"]
+    },
+    "correct": 1,
+    "points": 700
+  },
+  {
+    "id": 42,
+    "season": 3,
+    "text": {
+      "ES": "¿Dónde está ubicado el nuevo centro comercial en la temporada 3?",
+      "EN": "Where is the new mall located in season 3?",
+      "FR": "Où se trouve le nouveau centre commercial dans la saison 3?",
+      "PT": "Onde está localizado o novo shopping na temporada 3?",
+      "IT": "Dove si trova il nuovo centro commerciale nella stagione 3?",
+      "DE": "Wo befindet sich das neue Einkaufszentrum in Staffel 3?"
+    },
+    "options": {
+      "ES": ["Starcourt Mall", "Hawkins Mall", "Main Street Mall", "Central Mall"],
+      "EN": ["Starcourt Mall", "Hawkins Mall", "Main Street Mall", "Central Mall"],
+      "FR": ["Starcourt Mall", "Hawkins Mall", "Main Street Mall", "Central Mall"],
+      "PT": ["Starcourt Mall", "Hawkins Mall", "Main Street Mall", "Central Mall"],
+      "IT": ["Starcourt Mall", "Hawkins Mall", "Main Street Mall", "Central Mall"],
+      "DE": ["Starcourt Mall", "Hawkins Mall", "Main Street Mall", "Central Mall"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 43,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué año está ambientada la temporada 3?",
+      "EN": "What year is season 3 set in?",
+      "FR": "En quelle année se déroule la saison 3?",
+      "PT": "Em que ano se passa a temporada 3?",
+      "IT": "In che anno è ambientata la stagione 3?",
+      "DE": "In welchem Jahr spielt Staffel 3?"
+    },
+    "options": {
+      "ES": ["1985", "1986", "1984", "1987"],
+      "EN": ["1985", "1986", "1984", "1987"],
+      "FR": ["1985", "1986", "1984", "1987"],
+      "PT": ["1985", "1986", "1984", "1987"],
+      "IT": ["1985", "1986", "1984", "1987"],
+      "DE": ["1985", "1986", "1984", "1987"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 44,
+    "season": 3,
+    "text": {
+      "ES": "¿Quién está poseído por el Mind Flayer en la temporada 3?",
+      "EN": "Who is possessed by the Mind Flayer in season 3?",
+      "FR": "Qui est possédé par le Flagelleur Mental dans la saison 3?",
+      "PT": "Quem está possuído pelo Devorador de Mentes na temporada 3?",
+      "IT": "Chi è posseduto dal Mind Flayer nella stagione 3?",
+      "DE": "Wer wird in Staffel 3 vom Mind Flayer besessen?"
+    },
+    "options": {
+      "ES": ["Billy", "Will", "Max", "Hopper"],
+      "EN": ["Billy", "Will", "Max", "Hopper"],
+      "FR": ["Billy", "Will", "Max", "Hopper"],
+      "PT": ["Billy", "Will", "Max", "Hopper"],
+      "IT": ["Billy", "Will", "Max", "Hopper"],
+      "DE": ["Billy", "Will", "Max", "Hopper"]
+    },
+    "correct": 0,
+    "points": 800
+  },
+  {
+    "id": 45,
+    "season": 3,
+    "text": {
+      "ES": "¿Dónde está la base rusa secreta en la temporada 3?",
+      "EN": "Where is the secret Russian base in season 3?",
+      "FR": "Où se trouve la base secrète russe dans la saison 3?",
+      "PT": "Onde está a base russa secreta na temporada 3?",
+      "IT": "Dove si trova la base segreta russa nella stagione 3?",
+      "DE": "Wo befindet sich die geheime russische Basis in Staffel 3?"
+    },
+    "options": {
+      "ES": ["Bajo Starcourt Mall", "En el bosque", "En el laboratorio", "Bajo la ciudad"],
+      "EN": ["Under Starcourt Mall", "In the forest", "In the lab", "Under the city"],
+      "FR": ["Sous Starcourt Mall", "Dans la forêt", "Au laboratoire", "Sous la ville"],
+      "PT": ["Sob o Starcourt Mall", "Na floresta", "No laboratório", "Sob a cidade"],
+      "IT": ["Sotto Starcourt Mall", "Nella foresta", "Nel laboratorio", "Sotto la città"],
+      "DE": ["Unter Starcourt Mall", "Im Wald", "Im Labor", "Unter der Stadt"]
+    },
+    "correct": 0,
+    "points": 800
+  },
+  {
+    "id": 46,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué le pasa a Hopper al final de la temporada 3?",
+      "EN": "What happens to Hopper at the end of season 3?",
+      "FR": "Que se passe-t-il avec Hopper à la fin de la saison 3?",
+      "PT": "O que acontece com Hopper no final da temporada 3?",
+      "IT": "Cosa succede a Hopper alla fine della stagione 3?",
+      "DE": "Was passiert mit Hopper am Ende von Staffel 3?"
+    },
+    "options": {
+      "ES": ["Se cree que muere", "Se casa", "Se muda", "Se retira"],
+      "EN": ["Is believed to die", "Gets married", "Moves away", "Retires"],
+      "FR": ["Est censé mourir", "Se marie", "Déménage", "Prend sa retraite"],
+      "PT": ["Acredita-se que morre", "Casa", "Se muda", "Se aposenta"],
+      "IT": ["Si crede che muoia", "Si sposa", "Si trasferisce", "Va in pensione"],
+      "DE": ["Wird für tot gehalten", "Heiratet", "Zieht weg", "Geht in Rente"]
+    },
+    "correct": 0,
+    "points": 800
+  },
+  {
+    "id": 47,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué personaje nuevo trabaja en el periódico con Nancy?",
+      "EN": "What new character works at the newspaper with Nancy?",
+      "FR": "Quel nouveau personnage travaille au journal avec Nancy?",
+      "PT": "Qual novo personagem trabalha no jornal com Nancy?",
+      "IT": "Quale nuovo personaggio lavora al giornale con Nancy?",
+      "DE": "Welcher neue Charakter arbeitet bei der Zeitung mit Nancy?"
+    },
+    "options": {
+      "ES": ["Jonathan", "Tom", "Erica", "Robin"],
+      "EN": ["Jonathan", "Tom", "Erica", "Robin"],
+      "FR": ["Jonathan", "Tom", "Erica", "Robin"],
+      "PT": ["Jonathan", "Tom", "Erica", "Robin"],
+      "IT": ["Jonathan", "Tom", "Erica", "Robin"],
+      "DE": ["Jonathan", "Tom", "Erica", "Robin"]
+    },
+    "correct": 1,
+    "points": 700
+  },
+  {
+    "id": 48,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué hace el Mind Flayer con las personas que posee?",
+      "EN": "What does the Mind Flayer do with the people it possesses?",
+      "FR": "Que fait le Flagelleur Mental avec les personnes qu'il possède?",
+      "PT": "O que o Devorador de Mentes faz com as pessoas que possui?",
+      "IT": "Cosa fa il Mind Flayer con le persone che possiede?",
+      "DE": "Was tut der Mind Flayer mit den Menschen, die er besitzt?"
+    },
+    "options": {
+      "ES": ["Las convierte en monstruos", "Las mata", "Las controla", "Las transforma"],
+      "EN": ["Turns them into monsters", "Kills them", "Controls them", "Transforms them"],
+      "FR": ["Les transforme en monstres", "Les tue", "Les contrôle", "Les transforme"],
+      "PT": ["As transforma em monstros", "As mata", "As controla", "As transforma"],
+      "IT": ["Le trasforma in mostri", "Le uccide", "Le controlla", "Le trasforma"],
+      "DE": ["Verwandelt sie in Monster", "Tötet sie", "Kontrolliert sie", "Verwandelt sie"]
+    },
+    "correct": 0,
+    "points": 800
+  },
+  {
+    "id": 49,
+    "season": 3,
+    "text": {
+      "ES": "¿Cómo se llama la hermana de Lucas?",
+      "EN": "What is Lucas's sister's name?",
+      "FR": "Comment s'appelle la sœur de Lucas?",
+      "PT": "Qual o nome da irmã do Lucas?",
+      "IT": "Come si chiama la sorella di Lucas?",
+      "DE": "Wie heißt Lucas' Schwester?"
+    },
+    "options": {
+      "ES": ["Erica", "Max", "Nancy", "Robin"],
+      "EN": ["Erica", "Max", "Nancy", "Robin"],
+      "FR": ["Erica", "Max", "Nancy", "Robin"],
+      "PT": ["Erica", "Max", "Nancy", "Robin"],
+      "IT": ["Erica", "Max", "Nancy", "Robin"],
+      "DE": ["Erica", "Max", "Nancy", "Robin"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 50,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué descubre Dustin con su radio en la temporada 3?",
+      "EN": "What does Dustin discover with his radio in season 3?",
+      "FR": "Que découvre Dustin avec sa radio dans la saison 3?",
+      "PT": "O que Dustin descobre com seu rádio na temporada 3?",
+      "IT": "Cosa scopre Dustin con la sua radio nella stagione 3?",
+      "DE": "Was entdeckt Dustin mit seinem Radio in Staffel 3?"
+    },
+    "options": {
+      "ES": ["Una señal rusa", "Una señal alienígena", "Una señal del Upside Down", "Una señal de Eleven"],
+      "EN": ["A Russian signal", "An alien signal", "An Upside Down signal", "An Eleven signal"],
+      "FR": ["Un signal russe", "Un signal alien", "Un signal de l'Upside Down", "Un signal d'Eleven"],
+      "PT": ["Um sinal russo", "Um sinal alienígena", "Um sinal do Mundo Invertido", "Um sinal da Eleven"],
+      "IT": ["Un segnale russo", "Un segnale alieno", "Un segnale del Sottosopra", "Un segnale di Eleven"],
+      "DE": ["Ein russisches Signal", "Ein Alien-Signal", "Ein Schattenwelt-Signal", "Ein Eleven-Signal"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 51,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué película van a ver los chicos en la temporada 3?",
+      "EN": "What movie do the kids go see in season 3?",
+      "FR": "Quel film les enfants vont-ils voir dans la saison 3?",
+      "PT": "Qual filme as crianças vão ver na temporada 3?",
+      "IT": "Quale film vanno a vedere i ragazzi nella stagione 3?",
+      "DE": "Welchen Film sehen sich die Kinder in Staffel 3 an?"
+    },
+    "options": {
+      "ES": ["Back to the Future", "The Terminator", "Day of the Dead", "The Goonies"],
+      "EN": ["Back to the Future", "The Terminator", "Day of the Dead", "The Goonies"],
+      "FR": ["Retour vers le futur", "Terminator", "Le jour des morts", "Les Goonies"],
+      "PT": ["De Volta para o Futuro", "O Exterminador", "O Dia dos Mortos", "Os Goonies"],
+      "IT": ["Ritorno al futuro", "Terminator", "Il giorno dei morti", "I Goonies"],
+      "DE": ["Zurück in die Zukunft", "Terminator", "Tag der Toten", "Die Goonies"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 52,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué le pasa a Billy cuando está poseído?",
+      "EN": "What happens to Billy when he's possessed?",
+      "FR": "Que se passe-t-il avec Billy quand il est possédé?",
+      "PT": "O que acontece com Billy quando está possuído?",
+      "IT": "Cosa succede a Billy quando è posseduto?",
+      "DE": "Was passiert mit Billy, wenn er besessen ist?"
+    },
+    "options": {
+      "ES": ["Ataca a los chicos", "Se vuelve bueno", "Se esconde", "Se cura"],
+      "EN": ["Attacks the kids", "Becomes good", "Hides", "Gets cured"],
+      "FR": ["Attaque les enfants", "Devient bon", "Se cache", "Guérit"],
+      "PT": ["Ataca as crianças", "Fica bom", "Se esconde", "Se cura"],
+      "IT": ["Attacca i ragazzi", "Diventa buono", "Si nasconde", "Guarisce"],
+      "DE": ["Greift die Kinder an", "Wird gut", "Versteckt sich", "Wird geheilt"]
+    },
+    "correct": 0,
+    "points": 800
+  },
+  {
+    "id": 53,
+    "season": 3,
+    "text": {
+      "ES": "¿Dónde se esconde Eleven cuando el Mind Flayer la busca?",
+      "EN": "Where does Eleven hide when the Mind Flayer is looking for her?",
+      "FR": "Où Eleven se cache-t-elle quand le Flagelleur Mental la cherche?",
+      "PT": "Onde Eleven se esconde quando o Devorador de Mentes a procura?",
+      "IT": "Dove si nasconde Eleven quando il Mind Flayer la cerca?",
+      "DE": "Wo versteckt sich Eleven, wenn der Mind Flayer sie sucht?"
+    },
+    "options": {
+      "ES": ["En el supermercado", "En el cine", "En la cabaña", "En el laboratorio"],
+      "EN": ["In the supermarket", "In the cinema", "In the cabin", "In the lab"],
+      "FR": ["Dans le supermarché", "Au cinéma", "Dans la cabane", "Au laboratoire"],
+      "PT": ["No supermercado", "No cinema", "Na cabana", "No laboratório"],
+      "IT": ["Nel supermercato", "Al cinema", "Nella capanna", "Nel laboratorio"],
+      "DE": ["Im Supermarkt", "Im Kino", "In der Hütte", "Im Labor"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 54,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué hace Robin cuando descubre la base rusa?",
+      "EN": "What does Robin do when she discovers the Russian base?",
+      "FR": "Que fait Robin quand elle découvre la base russe?",
+      "PT": "O que Robin faz quando descobre a base russa?",
+      "IT": "Cosa fa Robin quando scopre la base russa?",
+      "DE": "Was tut Robin, wenn sie die russische Basis entdeckt?"
+    },
+    "options": {
+      "ES": ["Traduce el ruso", "Huye", "Llama a la policía", "Ataca"],
+      "EN": ["Translates Russian", "Runs away", "Calls the police", "Attacks"],
+      "FR": ["Traduit le russe", "S'enfuit", "Appelle la police", "Attaque"],
+      "PT": ["Traduz o russo", "Foge", "Chama a polícia", "Ataca"],
+      "IT": ["Traduce il russo", "Scappa", "Chiama la polizia", "Attacca"],
+      "DE": ["Übersetzt Russisch", "Läuft weg", "Ruft die Polizei", "Greift an"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 55,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué le pasa a la relación de Mike y Eleven en la temporada 3?",
+      "EN": "What happens to Mike and Eleven's relationship in season 3?",
+      "FR": "Que se passe-t-il avec la relation de Mike et Eleven dans la saison 3?",
+      "PT": "O que acontece com o relacionamento de Mike e Eleven na temporada 3?",
+      "IT": "Cosa succede alla relazione tra Mike ed Eleven nella stagione 3?",
+      "DE": "Was passiert mit Mike und Elevens Beziehung in Staffel 3?"
+    },
+    "options": {
+      "ES": ["Se separan", "Se casan", "Siguen juntos", "Se pelean"],
+      "EN": ["Break up", "Get married", "Stay together", "Fight"],
+      "FR": ["Se séparent", "Se marient", "Restent ensemble", "Se battent"],
+      "PT": ["Terminam", "Casam", "Ficam juntos", "Brigam"],
+      "IT": ["Si lasciano", "Si sposano", "Stanno insieme", "Litigano"],
+      "DE": ["Trennen sich", "Heiraten", "Bleiben zusammen", "Streiten"]
+    },
+    "correct": 2,
+    "points": 700
+  },
+  {
+    "id": 56,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué hace Joyce cuando descubre que Hopper podría estar vivo?",
+      "EN": "What does Joyce do when she discovers Hopper might be alive?",
+      "FR": "Que fait Joyce quand elle découvre que Hopper pourrait être vivant?",
+      "PT": "O que Joyce faz quando descobre que Hopper pode estar vivo?",
+      "IT": "Cosa fa Joyce quando scopre che Hopper potrebbe essere vivo?",
+      "DE": "Was tut Joyce, wenn sie entdeckt, dass Hopper am Leben sein könnte?"
+    },
+    "options": {
+      "ES": ["Se muda con los chicos", "Lo busca", "Se rinde", "Llama a la policía"],
+      "EN": ["Moves with the kids", "Searches for him", "Gives up", "Calls the police"],
+      "FR": ["Déménage avec les enfants", "Le cherche", "Abandonne", "Appelle la police"],
+      "PT": ["Se muda com as crianças", "O procura", "Desiste", "Chama a polícia"],
+      "IT": ["Si trasferisce con i ragazzi", "Lo cerca", "Si arrende", "Chiama la polizia"],
+      "DE": ["Zieht mit den Kindern um", "Sucht ihn", "Gibt auf", "Ruft die Polizei"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 57,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué personaje ayuda a Dustin a descifrar el código ruso?",
+      "EN": "What character helps Dustin decipher the Russian code?",
+      "FR": "Quel personnage aide Dustin à déchiffrer le code russe?",
+      "PT": "Qual personagem ajuda Dustin a decifrar o código russo?",
+      "IT": "Quale personaggio aiuta Dustin a decifrare il codice russo?",
+      "DE": "Welcher Charakter hilft Dustin, den russischen Code zu entschlüsseln?"
+    },
+    "options": {
+      "ES": ["Erica", "Steve", "Robin", "Suzie"],
+      "EN": ["Erica", "Steve", "Robin", "Suzie"],
+      "FR": ["Erica", "Steve", "Robin", "Suzie"],
+      "PT": ["Erica", "Steve", "Robin", "Suzie"],
+      "IT": ["Erica", "Steve", "Robin", "Suzie"],
+      "DE": ["Erica", "Steve", "Robin", "Suzie"]
+    },
+    "correct": 3,
+    "points": 700
+  },
+  {
+    "id": 58,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué canción canta Dustin y Suzie al final de la temporada 3?",
+      "EN": "What song do Dustin and Suzie sing at the end of season 3?",
+      "FR": "Quelle chanson Dustin et Suzie chantent-ils à la fin de la saison 3?",
+      "PT": "Qual música Dustin e Suzie cantam no final da temporada 3?",
+      "IT": "Quale canzone cantano Dustin e Suzie alla fine della stagione 3?",
+      "DE": "Welches Lied singen Dustin und Suzie am Ende von Staffel 3?"
+    },
+    "options": {
+      "ES": ["Never Ending Story", "Running Up That Hill", "Should I Stay or Should I Go", "Material Girl"],
+      "EN": ["Never Ending Story", "Running Up That Hill", "Should I Stay or Should I Go", "Material Girl"],
+      "FR": ["L'histoire sans fin", "Running Up That Hill", "Should I Stay or Should I Go", "Material Girl"],
+      "PT": ["Never Ending Story", "Running Up That Hill", "Should I Stay or Should I Go", "Material Girl"],
+      "IT": ["Never Ending Story", "Running Up That Hill", "Should I Stay or Should I Go", "Material Girl"],
+      "DE": ["Never Ending Story", "Running Up That Hill", "Should I Stay or Should I Go", "Material Girl"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 59,
+    "season": 3,
+    "text": {
+      "ES": "¿Qué hace el Mind Flayer al final de la temporada 3?",
+      "EN": "What does the Mind Flayer do at the end of season 3?",
+      "FR": "Que fait le Flagelleur Mental à la fin de la saison 3?",
+      "PT": "O que o Devorador de Mentes faz no final da temporada 3?",
+      "IT": "Cosa fa il Mind Flayer alla fine della stagione 3?",
+      "DE": "Was tut der Mind Flayer am Ende von Staffel 3?"
+    },
+    "options": {
+      "ES": ["Es derrotado", "Escapa", "Se hace más fuerte", "Desaparece"],
+      "EN": ["Is defeated", "Escapes", "Gets stronger", "Disappears"],
+      "FR": ["Est vaincu", "S'échappe", "Devient plus fort", "Disparaît"],
+      "PT": ["É derrotado", "Escapa", "Fica mais forte", "Desaparece"],
+      "IT": ["Viene sconfitto", "Scappa", "Diventa più forte", "Scompare"],
+      "DE": ["Wird besiegt", "Flieht", "Wird stärker", "Verschwindet"]
+    },
+    "correct": 0,
+    "points": 800
+  },
+  {
+    "id": 60,
+    "season": 3,
+    "text": {
+      "ES": "¿Dónde se mudan los Byers al final de la temporada 3?",
+      "EN": "Where do the Byers move at the end of season 3?",
+      "FR": "Où les Byers déménagent-ils à la fin de la saison 3?",
+      "PT": "Para onde os Byers se mudam no final da temporada 3?",
+      "IT": "Dove si trasferiscono i Byers alla fine della stagione 3?",
+      "DE": "Wohin ziehen die Byers am Ende von Staffel 3?"
+    },
+    "options": {
+      "ES": ["California", "Nueva York", "Chicago", "Indianapolis"],
+      "EN": ["California", "New York", "Chicago", "Indianapolis"],
+      "FR": ["Californie", "New York", "Chicago", "Indianapolis"],
+      "PT": ["Califórnia", "Nova York", "Chicago", "Indianápolis"],
+      "IT": ["California", "New York", "Chicago", "Indianapolis"],
+      "DE": ["Kalifornien", "New York", "Chicago", "Indianapolis"]
+    },
+    "correct": 0,
+    "points": 700
+  },
+  {
+    "id": 61,
+    "season": 4,
+    "text": {
+      "ES": "¿Cuál es la canción favorita de Max?",
+      "EN": "What is Max's favorite song?",
+      "FR": "Quelle est la chanson préférée de Max?",
+      "PT": "Qual a música favorita da Max?",
+      "IT": "Qual è la canzone preferita di Max?",
+      "DE": "Was ist Max' Lieblingslied?"
+    },
+    "options": {
+      "ES": ["Material Girl", "Running Up That Hill", "Master of Puppets", "Never Ending Story"],
+      "EN": ["Material Girl", "Running Up That Hill", "Master of Puppets", "Never Ending Story"],
+      "FR": ["Material Girl", "Running Up That Hill", "Master of Puppets", "Never Ending Story"],
+      "PT": ["Material Girl", "Running Up That Hill", "Master of Puppets", "Never Ending Story"],
+      "IT": ["Material Girl", "Running Up That Hill", "Master of Puppets", "Never Ending Story"],
+      "DE": ["Material Girl", "Running Up That Hill", "Master of Puppets", "Never Ending Story"]
+    },
+    "correct": 1,
+    "points": 1200
+  },
+  {
+    "id": 62,
+    "season": 4,
+    "text": {
+      "ES": "¿Cómo se llama el nuevo villano en la temporada 4?",
+      "EN": "What is the name of the new villain in season 4?",
+      "FR": "Comment s'appelle le nouveau méchant dans la saison 4?",
+      "PT": "Qual o nome do novo vilão na temporada 4?",
+      "IT": "Come si chiama il nuovo cattivo nella stagione 4?",
+      "DE": "Wie heißt der neue Bösewicht in Staffel 4?"
+    },
+    "options": {
+      "ES": ["Vecna", "Demogorgon", "Mind Flayer", "One"],
+      "EN": ["Vecna", "Demogorgon", "Mind Flayer", "One"],
+      "FR": ["Vecna", "Démogorgon", "Flagelleur Mental", "Un"],
+      "PT": ["Vecna", "Demogorgon", "Devorador de Mentes", "Um"],
+      "IT": ["Vecna", "Demogorgon", "Mind Flayer", "Uno"],
+      "DE": ["Vecna", "Demogorgon", "Mind Flayer", "Eins"]
+    },
+    "correct": 0,
+    "points": 1200
+  },
+  {
+    "id": 63,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué año está ambientada la temporada 4?",
+      "EN": "What year is season 4 set in?",
+      "FR": "En quelle année se déroule la saison 4?",
+      "PT": "Em que ano se passa a temporada 4?",
+      "IT": "In che anno è ambientata la stagione 4?",
+      "DE": "In welchem Jahr spielt Staffel 4?"
+    },
+    "options": {
+      "ES": ["1986", "1987", "1985", "1988"],
+      "EN": ["1986", "1987", "1985", "1988"],
+      "FR": ["1986", "1987", "1985", "1988"],
+      "PT": ["1986", "1987", "1985", "1988"],
+      "IT": ["1986", "1987", "1985", "1988"],
+      "DE": ["1986", "1987", "1985", "1988"]
+    },
+    "correct": 0,
+    "points": 1200
+  },
+  {
+    "id": 64,
+    "season": 4,
+    "text": {
+      "ES": "¿Dónde está Hopper al inicio de la temporada 4?",
+      "EN": "Where is Hopper at the start of season 4?",
+      "FR": "Où est Hopper au début de la saison 4?",
+      "PT": "Onde Hopper está no início da temporada 4?",
+      "IT": "Dove si trova Hopper all'inizio della stagione 4?",
+      "DE": "Wo ist Hopper zu Beginn von Staffel 4?"
+    },
+    "options": {
+      "ES": ["En Rusia", "En California", "En Hawkins", "En el Upside Down"],
+      "EN": ["In Russia", "In California", "In Hawkins", "In the Upside Down"],
+      "FR": ["En Russie", "En Californie", "À Hawkins", "Dans l'Upside Down"],
+      "PT": ["Na Rússia", "Na Califórnia", "Em Hawkins", "No Mundo Invertido"],
+      "IT": ["In Russia", "In California", "A Hawkins", "Nel Sottosopra"],
+      "DE": ["In Russland", "In Kalifornien", "In Hawkins", "In der Schattenwelt"]
+    },
+    "correct": 0,
+    "points": 1200
+  },
+  {
+    "id": 65,
+    "season": 4,
+    "text": {
+      "ES": "¿Cómo se llama la casa embrujada que investigan en la temporada 4?",
+      "EN": "What is the name of the haunted house they investigate in season 4?",
+      "FR": "Comment s'appelle la maison hantée qu'ils enquêtent dans la saison 4?",
+      "PT": "Qual o nome da casa mal-assombrada que investigam na temporada 4?",
+      "IT": "Come si chiama la casa infestata che indagano nella stagione 4?",
+      "DE": "Wie heißt das Spukhaus, das sie in Staffel 4 untersuchen?"
+    },
+    "options": {
+      "ES": ["Casa Creel", "Casa Byers", "Casa Wheeler", "Casa Munson"],
+      "EN": ["Creel House", "Byers House", "Wheeler House", "Munson House"],
+      "FR": ["Maison Creel", "Maison Byers", "Maison Wheeler", "Maison Munson"],
+      "PT": ["Casa Creel", "Casa Byers", "Casa Wheeler", "Casa Munson"],
+      "IT": ["Casa Creel", "Casa Byers", "Casa Wheeler", "Casa Munson"],
+      "DE": ["Creel Haus", "Byers Haus", "Wheeler Haus", "Munson Haus"]
+    },
+    "correct": 0,
+    "points": 1200
+  },
+  {
+    "id": 66,
+    "season": 4,
+    "text": {
+      "ES": "¿Quién es Vecna en realidad?",
+      "EN": "Who is Vecna really?",
+      "FR": "Qui est Vecna en réalité?",
+      "PT": "Quem é Vecna na verdade?",
+      "IT": "Chi è realmente Vecna?",
+      "DE": "Wer ist Vecna wirklich?"
+    },
+    "options": {
+      "ES": ["Henry Creel", "Dr. Brenner", "Will Byers", "Billy Hargrove"],
+      "EN": ["Henry Creel", "Dr. Brenner", "Will Byers", "Billy Hargrove"],
+      "FR": ["Henry Creel", "Dr. Brenner", "Will Byers", "Billy Hargrove"],
+      "PT": ["Henry Creel", "Dr. Brenner", "Will Byers", "Billy Hargrove"],
+      "IT": ["Henry Creel", "Dr. Brenner", "Will Byers", "Billy Hargrove"],
+      "DE": ["Henry Creel", "Dr. Brenner", "Will Byers", "Billy Hargrove"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 67,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué número era Vecna en el laboratorio?",
+      "EN": "What number was Vecna in the lab?",
+      "FR": "Quel était le numéro de Vecna au laboratoire?",
+      "PT": "Qual era o número de Vecna no laboratório?",
+      "IT": "Qual era il numero di Vecna nel laboratorio?",
+      "DE": "Welche Nummer hatte Vecna im Labor?"
+    },
+    "options": {
+      "ES": ["001", "011", "008", "013"],
+      "EN": ["001", "011", "008", "013"],
+      "FR": ["001", "011", "008", "013"],
+      "PT": ["001", "011", "008", "013"],
+      "IT": ["001", "011", "008", "013"],
+      "DE": ["001", "011", "008", "013"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 68,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué le pasa a Max cuando Vecna la atrapa?",
+      "EN": "What happens to Max when Vecna catches her?",
+      "FR": "Que se passe-t-il avec Max quand Vecna l'attrape?",
+      "PT": "O que acontece com Max quando Vecna a pega?",
+      "IT": "Cosa succede a Max quando Vecna la cattura?",
+      "DE": "Was passiert mit Max, wenn Vecna sie erwischt?"
+    },
+    "options": {
+      "ES": ["Queda en coma", "Muere", "Se cura", "Se vuelve mala"],
+      "EN": ["Goes into a coma", "Dies", "Gets cured", "Becomes evil"],
+      "FR": ["Tombe dans le coma", "Meurt", "Guérit", "Devient méchante"],
+      "PT": ["Entra em coma", "Morre", "Se cura", "Fica má"],
+      "IT": ["Va in coma", "Muore", "Guarisce", "Diventa cattiva"],
+      "DE": ["Fällt ins Koma", "Stirbt", "Wird geheilt", "Wird böse"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 69,
+    "season": 4,
+    "text": {
+      "ES": "¿Dónde está Eleven al inicio de la temporada 4?",
+      "EN": "Where is Eleven at the start of season 4?",
+      "FR": "Où est Eleven au début de la saison 4?",
+      "PT": "Onde Eleven está no início da temporada 4?",
+      "IT": "Dove si trova Eleven all'inizio della stagione 4?",
+      "DE": "Wo ist Eleven zu Beginn von Staffel 4?"
+    },
+    "options": {
+      "ES": ["En California", "En Hawkins", "En Rusia", "En el laboratorio"],
+      "EN": ["In California", "In Hawkins", "In Russia", "In the lab"],
+      "FR": ["En Californie", "À Hawkins", "En Russie", "Au laboratoire"],
+      "PT": ["Na Califórnia", "Em Hawkins", "Na Rússia", "No laboratório"],
+      "IT": ["In California", "A Hawkins", "In Russia", "Nel laboratorio"],
+      "DE": ["In Kalifornien", "In Hawkins", "In Russland", "Im Labor"]
+    },
+    "correct": 0,
+    "points": 1200
+  },
+  {
+    "id": 70,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué hace Eleven para recuperar sus poderes?",
+      "EN": "What does Eleven do to regain her powers?",
+      "FR": "Que fait Eleven pour retrouver ses pouvoirs?",
+      "PT": "O que Eleven faz para recuperar seus poderes?",
+      "IT": "Cosa fa Eleven per recuperare i suoi poteri?",
+      "DE": "Was tut Eleven, um ihre Kräfte zurückzubekommen?"
+    },
+    "options": {
+      "ES": ["Va al laboratorio", "Medita", "Entrena con Kali", "Usa un tanque"],
+      "EN": ["Goes to the lab", "Meditates", "Trains with Kali", "Uses a tank"],
+      "FR": ["Va au laboratoire", "Médite", "S'entraîne avec Kali", "Utilise un réservoir"],
+      "PT": ["Vai ao laboratório", "Medita", "Treina com Kali", "Usa um tanque"],
+      "IT": ["Va al laboratorio", "Medita", "Si allena con Kali", "Usa un serbatoio"],
+      "DE": ["Geht ins Labor", "Meditiert", "Trainiert mit Kali", "Nutzt einen Tank"]
+    },
+    "correct": 3,
+    "points": 1300
+  },
+  {
+    "id": 71,
+    "season": 4,
+    "text": {
+      "ES": "¿Cómo se llama el nuevo personaje que toca la guitarra?",
+      "EN": "What is the name of the new character who plays guitar?",
+      "FR": "Comment s'appelle le nouveau personnage qui joue de la guitare?",
+      "PT": "Qual o nome do novo personagem que toca guitarra?",
+      "IT": "Come si chiama il nuovo personaggio che suona la chitarra?",
+      "DE": "Wie heißt der neue Charakter, der Gitarre spielt?"
+    },
+    "options": {
+      "ES": ["Eddie Munson", "Argyle", "Jason", "Chrissy"],
+      "EN": ["Eddie Munson", "Argyle", "Jason", "Chrissy"],
+      "FR": ["Eddie Munson", "Argyle", "Jason", "Chrissy"],
+      "PT": ["Eddie Munson", "Argyle", "Jason", "Chrissy"],
+      "IT": ["Eddie Munson", "Argyle", "Jason", "Chrissy"],
+      "DE": ["Eddie Munson", "Argyle", "Jason", "Chrissy"]
+    },
+    "correct": 0,
+    "points": 1200
+  },
+  {
+    "id": 72,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué canción toca Eddie para distraer a los murciélagos?",
+      "EN": "What song does Eddie play to distract the bats?",
+      "FR": "Quelle chanson Eddie joue-t-il pour distraire les chauves-souris?",
+      "PT": "Qual música Eddie toca para distrair os morcegos?",
+      "IT": "Quale canzone suona Eddie per distrarre i pipistrelli?",
+      "DE": "Welches Lied spielt Eddie, um die Fledermäuse abzulenken?"
+    },
+    "options": {
+      "ES": ["Master of Puppets", "Running Up That Hill", "Never Ending Story", "Should I Stay"],
+      "EN": ["Master of Puppets", "Running Up That Hill", "Never Ending Story", "Should I Stay"],
+      "FR": ["Master of Puppets", "Running Up That Hill", "Never Ending Story", "Should I Stay"],
+      "PT": ["Master of Puppets", "Running Up That Hill", "Never Ending Story", "Should I Stay"],
+      "IT": ["Master of Puppets", "Running Up That Hill", "Never Ending Story", "Should I Stay"],
+      "DE": ["Master of Puppets", "Running Up That Hill", "Never Ending Story", "Should I Stay"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 73,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué le pasa a Eddie al final de la temporada 4?",
+      "EN": "What happens to Eddie at the end of season 4?",
+      "FR": "Que se passe-t-il avec Eddie à la fin de la saison 4?",
+      "PT": "O que acontece com Eddie no final da temporada 4?",
+      "IT": "Cosa succede a Eddie alla fine della stagione 4?",
+      "DE": "Was passiert mit Eddie am Ende von Staffel 4?"
+    },
+    "options": {
+      "ES": ["Muere", "Se escapa", "Se cura", "Se vuelve malo"],
+      "EN": ["Dies", "Escapes", "Gets cured", "Becomes evil"],
+      "FR": ["Meurt", "S'échappe", "Guérit", "Devient méchant"],
+      "PT": ["Morre", "Escapa", "Se cura", "Fica mau"],
+      "IT": ["Muore", "Scappa", "Guarisce", "Diventa cattivo"],
+      "DE": ["Stirbt", "Flieht", "Wird geheilt", "Wird böse"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 74,
+    "season": 4,
+    "text": {
+      "ES": "¿Quién ayuda a Eleven a recuperar sus poderes?",
+      "EN": "Who helps Eleven regain her powers?",
+      "FR": "Qui aide Eleven à retrouver ses pouvoirs?",
+      "PT": "Quem ajuda Eleven a recuperar seus poderes?",
+      "IT": "Chi aiuta Eleven a recuperare i suoi poteri?",
+      "DE": "Wer hilft Eleven, ihre Kräfte zurückzubekommen?"
+    },
+    "options": {
+      "ES": ["Dr. Owens", "Dr. Brenner", "Kali", "Mike"],
+      "EN": ["Dr. Owens", "Dr. Brenner", "Kali", "Mike"],
+      "FR": ["Dr. Owens", "Dr. Brenner", "Kali", "Mike"],
+      "PT": ["Dr. Owens", "Dr. Brenner", "Kali", "Mike"],
+      "IT": ["Dr. Owens", "Dr. Brenner", "Kali", "Mike"],
+      "DE": ["Dr. Owens", "Dr. Brenner", "Kali", "Mike"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 75,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué hace Vecna con sus víctimas?",
+      "EN": "What does Vecna do to his victims?",
+      "FR": "Que fait Vecna à ses victimes?",
+      "PT": "O que Vecna faz com suas vítimas?",
+      "IT": "Cosa fa Vecna alle sue vittime?",
+      "DE": "Was tut Vecna seinen Opfern an?"
+    },
+    "options": {
+      "ES": ["Las mata y rompe sus huesos", "Las posee", "Las convierte", "Las secuestra"],
+      "EN": ["Kills them and breaks their bones", "Possesses them", "Transforms them", "Kidnaps them"],
+      "FR": ["Les tue et brise leurs os", "Les possède", "Les transforme", "Les kidnappe"],
+      "PT": ["As mata e quebra seus ossos", "As possui", "As transforma", "As sequestra"],
+      "IT": ["Le uccide e rompe le loro ossa", "Le possiede", "Le trasforma", "Le rapisce"],
+      "DE": ["Tötet sie und bricht ihre Knochen", "Besitzt sie", "Verwandelt sie", "Entführt sie"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 76,
+    "season": 4,
+    "text": {
+      "ES": "¿Dónde está el nuevo laboratorio en la temporada 4?",
+      "EN": "Where is the new lab in season 4?",
+      "FR": "Où se trouve le nouveau laboratoire dans la saison 4?",
+      "PT": "Onde está o novo laboratório na temporada 4?",
+      "IT": "Dove si trova il nuovo laboratorio nella stagione 4?",
+      "DE": "Wo befindet sich das neue Labor in Staffel 4?"
+    },
+    "options": {
+      "ES": ["Nevada", "California", "Hawkins", "Rusia"],
+      "EN": ["Nevada", "California", "Hawkins", "Russia"],
+      "FR": ["Nevada", "Californie", "Hawkins", "Russie"],
+      "PT": ["Nevada", "Califórnia", "Hawkins", "Rússia"],
+      "IT": ["Nevada", "California", "Hawkins", "Russia"],
+      "DE": ["Nevada", "Kalifornien", "Hawkins", "Russland"]
+    },
+    "correct": 0,
+    "points": 1200
+  },
+  {
+    "id": 77,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué le pasa a Dr. Brenner en la temporada 4?",
+      "EN": "What happens to Dr. Brenner in season 4?",
+      "FR": "Que se passe-t-il avec Dr. Brenner dans la saison 4?",
+      "PT": "O que acontece com Dr. Brenner na temporada 4?",
+      "IT": "Cosa succede al Dr. Brenner nella stagione 4?",
+      "DE": "Was passiert mit Dr. Brenner in Staffel 4?"
+    },
+    "options": {
+      "ES": ["Muere", "Se escapa", "Se redime", "Se vuelve bueno"],
+      "EN": ["Dies", "Escapes", "Redeems himself", "Becomes good"],
+      "FR": ["Meurt", "S'échappe", "Se rachète", "Devient bon"],
+      "PT": ["Morre", "Escapa", "Se redime", "Fica bom"],
+      "IT": ["Muore", "Scappa", "Si redime", "Diventa buono"],
+      "DE": ["Stirbt", "Flieht", "Löst sich ein", "Wird gut"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 78,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué hace el grupo para salvar a Max de Vecna?",
+      "EN": "What does the group do to save Max from Vecna?",
+      "FR": "Que fait le groupe pour sauver Max de Vecna?",
+      "PT": "O que o grupo faz para salvar Max de Vecna?",
+      "IT": "Cosa fa il gruppo per salvare Max da Vecna?",
+      "DE": "Was tut die Gruppe, um Max vor Vecna zu retten?"
+    },
+    "options": {
+      "ES": ["Toca su canción favorita", "La encuentra", "La cura", "La rescata"],
+      "EN": ["Plays her favorite song", "Finds her", "Cures her", "Rescues her"],
+      "FR": ["Joue sa chanson préférée", "La trouve", "La guérit", "La sauve"],
+      "PT": ["Toca sua música favorita", "A encontra", "A cura", "A resgata"],
+      "IT": ["Suona la sua canzone preferita", "La trova", "La cura", "La salva"],
+      "DE": ["Spielt ihr Lieblingslied", "Findet sie", "Heilt sie", "Retten sie"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 79,
+    "season": 4,
+    "text": {
+      "ES": "¿Qué le pasa a Hawkins al final de la temporada 4?",
+      "EN": "What happens to Hawkins at the end of season 4?",
+      "FR": "Que se passe-t-il avec Hawkins à la fin de la saison 4?",
+      "PT": "O que acontece com Hawkins no final da temporada 4?",
+      "IT": "Cosa succede a Hawkins alla fine della stagione 4?",
+      "DE": "Was passiert mit Hawkins am Ende von Staffel 4?"
+    },
+    "options": {
+      "ES": ["Se abre una grieta gigante", "Se destruye", "Se cierra el portal", "Todo vuelve a la normalidad"],
+      "EN": ["A giant crack opens", "Gets destroyed", "The portal closes", "Everything returns to normal"],
+      "FR": ["Une fissure géante s'ouvre", "Est détruit", "Le portail se ferme", "Tout revient à la normale"],
+      "PT": ["Uma fenda gigante se abre", "É destruída", "O portal se fecha", "Tudo volta ao normal"],
+      "IT": ["Si apre una crepa gigante", "Viene distrutta", "Il portale si chiude", "Tutto torna alla normalità"],
+      "DE": ["Ein riesiger Riss öffnet sich", "Wird zerstört", "Das Portal schließt", "Alles kehrt zur Normalität zurück"]
+    },
+    "correct": 0,
+    "points": 1300
+  },
+  {
+    "id": 80,
+    "season": 4,
+    "text": {
+      "ES": "¿Quién es el primer personaje que Vecna mata en la temporada 4?",
+      "EN": "Who is the first character Vecna kills in season 4?",
+      "FR": "Qui est le premier personnage que Vecna tue dans la saison 4?",
+      "PT": "Quem é o primeiro personagem que Vecna mata na temporada 4?",
+      "IT": "Chi è il primo personaggio che Vecna uccide nella stagione 4?",
+      "DE": "Wer ist der erste Charakter, den Vecna in Staffel 4 tötet?"
+    },
+    "options": {
+      "ES": ["Chrissy", "Fred", "Patrick", "Eddie"],
+      "EN": ["Chrissy", "Fred", "Patrick", "Eddie"],
+      "FR": ["Chrissy", "Fred", "Patrick", "Eddie"],
+      "PT": ["Chrissy", "Fred", "Patrick", "Eddie"],
+      "IT": ["Chrissy", "Fred", "Patrick", "Eddie"],
+      "DE": ["Chrissy", "Fred", "Patrick", "Eddie"]
+    },
+    "correct": 0,
+    "points": 1200
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "1",
+    "name": "Eleven",
+    "image": "./assets/characters/eleven.png",
+    "description": {
+      "ES": "La chica con poderes psicoquinéticos.",
+      "EN": "The girl with psychokinetic powers.",
+      "FR": "La fille aux pouvoirs psychokinétiques.",
+      "PT": "A menina com poderes psicocinéticos.",
+      "IT": "La ragazza con poteri psicocinetici.",
+      "DE": "Das Mädchen mit psychokinetischen Kräften."
+    }
+  },
+  {
+    "id": "2",
+    "name": "Steve Harrington",
+    "image": "./assets/characters/steve.png",
+    "description": {
+      "ES": "El mejor niñero de Hawkins.",
+      "EN": "Hawkins' best babysitter.",
+      "FR": "Le meilleur baby-sitter de Hawkins.",
+      "PT": "O melhor babá de Hawkins.",
+      "IT": "Il miglior babysitter di Hawkins.",
+      "DE": "Hawkins bester Babysitter."
+    }
+  },
+  {
+    "id": "3",
+    "name": "Billy Hargrove",
+    "image": "./assets/characters/billy.png",
+    "description": {
+      "ES": "El chico malo con un destino trágico.",
+      "EN": "The bad boy with a tragic fate.",
+      "FR": "Le mauvais garçon au destin tragique.",
+      "PT": "O bad boy com um destino trágico.",
+      "IT": "Il cattivo ragazzo dal destino tragico.",
+      "DE": "Der Bad Boy mit einem tragischen Schicksal."
+    }
+  },
+  {
+    "id": "4",
+    "name": "Vecna",
+    "image": "./assets/characters/vecna.png",
+    "description": {
+      "ES": "El señor oscuro del Upside Down.",
+      "EN": "The dark lord of the Upside Down.",
+      "FR": "Le seigneur des ténèbres de l'Upside Down.",
+      "PT": "O senhor das trevas do Mundo Invertido.",
+      "IT": "L'oscuro signore del Sottosopra.",
+      "DE": "Der dunkle Lord der Schattenwelt."
+    }
+  },
+  {
+    "id": "5",
+    "name": "Dustin Henderson",
+    "image": "./assets/characters/dustin.png",
+    "description": {
+      "ES": "El alma del grupo y experto en radio.",
+      "EN": "The soul of the group and radio expert.",
+      "FR": "L'âme du groupe et expert radio.",
+      "PT": "A alma do grupo e especialista em rádio.",
+      "IT": "L'anima del gruppo ed esperto radio.",
+      "DE": "Die Seele der Gruppe und Radioexperte."
+    }
+  },
+  {
+    "id": "6",
+    "name": "Jim Hopper",
+    "image": "./assets/characters/hopper.png",
+    "description": {
+      "ES": "Jefe de policía de Hawkins con un pasado trágico.",
+      "EN": "Hawkins police chief with a tragic past.",
+      "FR": "Chef de police de Hawkins avec un passé tragique.",
+      "PT": "Chefe de polícia de Hawkins com um passado trágico.",
+      "IT": "Capo della polizia di Hawkins con un passato tragico.",
+      "DE": "Polizeichef von Hawkins mit einer tragischen Vergangenheit."
+    }
+  },
+  {
+    "id": "7",
+    "name": "Joyce Byers",
+    "image": "./assets/characters/joyce.png",
+    "description": {
+      "ES": "Madre fuerte y decidida que hará lo que sea necesario para proteger a sus hijos.",
+      "EN": "Strong and determined mother who will do whatever it takes to protect her children.",
+      "FR": "Mère forte et déterminée qui fera tout pour protéger ses enfants.",
+      "PT": "Mãe forte e determinada que fará o que for necessário para proteger seus filhos.",
+      "IT": "Madre forte e determinata che farà tutto il necessario per proteggere i suoi figli.",
+      "DE": "Starke und entschlossene Mutter, die alles tun wird, um ihre Kinder zu schützen."
+    }
+  },
+  {
+    "id": "8",
+    "name": "Mike Wheeler",
+    "image": "./assets/characters/mike.png",
+    "description": {
+      "ES": "Líder del grupo de amigos, valiente y siempre dispuesto a ayudar.",
+      "EN": "Leader of the friend group, brave and always willing to help.",
+      "FR": "Chef du groupe d'amis, courageux et toujours prêt à aider.",
+      "PT": "Líder do grupo de amigos, corajoso e sempre disposto a ajudar.",
+      "IT": "Leader del gruppo di amici, coraggioso e sempre disposto ad aiutare.",
+      "DE": "Anführer der Freundesgruppe, mutig und immer bereit zu helfen."
+    }
+  },
+  {
+    "id": "9",
+    "name": "Will Byers",
+    "image": "./assets/characters/will.png",
+    "description": {
+      "ES": "Niño sensible y creativo cuya desaparición desencadena la trama principal.",
+      "EN": "Sensitive and creative boy whose disappearance triggers the main plot.",
+      "FR": "Garçon sensible et créatif dont la disparition déclenche l'intrigue principale.",
+      "PT": "Menino sensível e criativo cujo desaparecimento desencadeia o enredo principal.",
+      "IT": "Ragazzo sensibile e creativo la cui scomparsa innesca la trama principale.",
+      "DE": "Sensibler und kreativer Junge, dessen Verschwinden die Hauptgeschichte auslöst."
+    }
+  },
+  {
+    "id": "10",
+    "name": "Lucas Sinclair",
+    "image": "./assets/characters/lucas.png",
+    "description": {
+      "ES": "Amigo pragmático y valiente, siempre dispuesto a enfrentar los peligros.",
+      "EN": "Pragmatic and brave friend, always willing to face dangers.",
+      "FR": "Ami pragmatique et courageux, toujours prêt à affronter les dangers.",
+      "PT": "Amigo pragmático e corajoso, sempre disposto a enfrentar os perigos.",
+      "IT": "Amico pragmatico e coraggioso, sempre disposto ad affrontare i pericoli.",
+      "DE": "Pragmatischer und mutiger Freund, immer bereit, Gefahren zu begegnen."
+    }
+  },
+  {
+    "id": "11",
+    "name": "Max Mayfield",
+    "image": "./assets/characters/max.png",
+    "description": {
+      "ES": "Skater valiente y decidida que se une al grupo en la segunda temporada.",
+      "EN": "Brave and determined skater who joins the group in season 2.",
+      "FR": "Skateuse courageuse et déterminée qui rejoint le groupe dans la saison 2.",
+      "PT": "Skatista corajosa e determinada que se junta ao grupo na temporada 2.",
+      "IT": "Skater coraggiosa e determinata che si unisce al gruppo nella stagione 2.",
+      "DE": "Mutige und entschlossene Skaterin, die sich in Staffel 2 der Gruppe anschließt."
+    }
+  },
+  {
+    "id": "12",
+    "name": "Nancy Wheeler",
+    "image": "./assets/characters/nancy.png",
+    "description": {
+      "ES": "Hermana mayor de Mike, investigadora valiente que evoluciona de dramas adolescentes.",
+      "EN": "Mike's older sister, brave investigator who evolves from teenage dramas.",
+      "FR": "Sœur aînée de Mike, investigatrice courageuse qui évolue des drames adolescents.",
+      "PT": "Irmã mais velha do Mike, investigadora corajosa que evolui dos dramas adolescentes.",
+      "IT": "Sorella maggiore di Mike, investigatrice coraggiosa che evolve dai drammi adolescenziali.",
+      "DE": "Mikes ältere Schwester, mutige Ermittlerin, die sich aus Teenager-Dramen entwickelt."
+    }
+  },
+  {
+    "id": "13",
+    "name": "Jonathan Byers",
+    "image": "./assets/characters/jonathan.png",
+    "description": {
+      "ES": "Hermano mayor de Will, fotógrafo introvertido y protector de su familia.",
+      "EN": "Will's older brother, introverted photographer and protector of his family.",
+      "FR": "Frère aîné de Will, photographe introverti et protecteur de sa famille.",
+      "PT": "Irmão mais velho do Will, fotógrafo introvertido e protetor de sua família.",
+      "IT": "Fratello maggiore di Will, fotografo introverso e protettore della sua famiglia.",
+      "DE": "Wills älterer Bruder, introvertierter Fotograf und Beschützer seiner Familie."
+    }
+  },
+  {
+    "id": "14",
+    "name": "Robin Buckley",
+    "image": "./assets/characters/robin.png",
+    "description": {
+      "ES": "Inteligente y sarcástica, trabaja junto a Steve en la heladería del centro comercial.",
+      "EN": "Intelligent and sarcastic, works alongside Steve at the mall ice cream shop.",
+      "FR": "Intelligente et sarcastique, travaille aux côtés de Steve à la crèmerie du centre commercial.",
+      "PT": "Inteligente e sarcástica, trabalha junto com Steve na sorveteria do shopping.",
+      "IT": "Intelligente e sarcastica, lavora insieme a Steve nel negozio di gelati del centro commerciale.",
+      "DE": "Intelligent und sarkastisch, arbeitet zusammen mit Steve im Einkaufszentrum-Eisgeschäft."
+    }
+  },
+  {
+    "id": "15",
+    "name": "Demogorgon",
+    "image": "./assets/characters/demogorgon.png",
+    "description": {
+      "ES": "La criatura del Upside Down que aterroriza Hawkins en la primera temporada.",
+      "EN": "The creature from the Upside Down that terrorizes Hawkins in season 1.",
+      "FR": "La créature de l'Upside Down qui terrorise Hawkins dans la saison 1.",
+      "PT": "A criatura do Mundo Invertido que aterroriza Hawkins na temporada 1.",
+      "IT": "La creatura del Sottosopra che terrorizza Hawkins nella stagione 1.",
+      "DE": "Die Kreatur aus der Schattenwelt, die Hawkins in Staffel 1 terrorisiert."
+    }
+  },
+  {
+    "id": "16",
+    "name": "Alexei",
+    "image": "./assets/characters/alexei.png",
+    "description": {
+      "ES": "Científico ruso amigable que ayuda al grupo en la tercera temporada.",
+      "EN": "Friendly Russian scientist who helps the group in season 3.",
+      "FR": "Scientifique russe amical qui aide le groupe dans la saison 3.",
+      "PT": "Cientista russo amigável que ajuda o grupo na temporada 3.",
+      "IT": "Scienziato russo amichevole che aiuta il gruppo nella stagione 3.",
+      "DE": "Freundlicher russischer Wissenschaftler, der der Gruppe in Staffel 3 hilft."
+    }
+  }
+]

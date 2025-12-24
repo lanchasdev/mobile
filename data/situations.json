@@ -1,0 +1,40 @@
+[
+  {
+    "id": "s1",
+    "optionA": {
+      "ES": "Luchar contra el Azotamentes",
+      "EN": "Fight the Mind Flayer",
+      "FR": "Combattre le Flagelleur Mental",
+      "PT": "Lutar contra o Devorador de Mentes",
+      "IT": "Combattere il Mind Flayer",
+      "DE": "Gegen den Mind Flayer kämpfen"
+    },
+    "contextA": {
+      "ES": "Con amigos",
+      "EN": "With friends",
+      "FR": "Avec des amis",
+      "PT": "Com amigos",
+      "IT": "Con amici",
+      "DE": "Mit Freunden"
+    },
+    "imageA": "https://images.unsplash.com/photo-1533214916484-91b30d50064b?q=80&w=400&auto=format&fit=crop",
+    "optionB": {
+      "ES": "Escapar de Vecna",
+      "EN": "Escape Vecna",
+      "FR": "Échapper à Vecna",
+      "PT": "Escapar do Vecna",
+      "IT": "Fuggire da Vecna",
+      "DE": "Vor Vecna fliehen"
+    },
+    "contextB": {
+      "ES": "Solo (Con Walkman)",
+      "EN": "Solo (With Walkman)",
+      "FR": "Seul (Avec Walkman)",
+      "PT": "Sozinho (Com Walkman)",
+      "IT": "Solo (Con Walkman)",
+      "DE": "Alleine (Mit Walkman)"
+    },
+    "imageB": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?q=80&w=400&auto=format&fit=crop"
+  }
+]
+

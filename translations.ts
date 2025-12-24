@@ -1,0 +1,307 @@
+
+import { Language } from './types';
+
+// Define the UI strings for all supported languages to fix the Record<Language, any> missing property error
+export const UI_STRINGS: Record<Language, any> = {
+  ES: {
+    home: {
+      arcade: 'Arcade',
+      games: 'Juegos',
+      status: 'Estado: Escaneando_V_84'
+    },
+    nav: {
+      home: 'Inicio',
+      games: 'Juegos',
+      progress: 'Progreso',
+      settings: 'Ajustes'
+    },
+    games: {
+      title: 'Selecciona Modo',
+      subtitle: 'EL UPSIDE DOWN TE ESPERA',
+      modeLabel: 'Modo de Juego',
+      bkm: 'Besa, Casa, Mata',
+      bkmDesc: 'Elige el destino de Hawkins.',
+      quiz: 'Trivia Hawkins',
+      quizDesc: 'Demuestra cuánto sabes.',
+      wyr: '¿Qué Prefieres?',
+      wyrDesc: 'Dilemas del Upside Down.'
+    },
+    settings: {
+      title: 'Ajustes',
+      subtitle: 'HAWKINS OS CONFIG',
+      language: 'Idioma',
+      upsideDown: 'Modo Upside Down',
+      upsideDownDesc: 'Visualización de mundo alternativo',
+      sound: 'Efectos de Sonido',
+      music: 'Música de Fondo',
+      version: 'v1.0.84 • Proyecto Hawkins',
+      copyright: '© 1984 - 2024 LABORATORIO HAWKINS',
+      resetProgress: 'Reiniciar Progreso',
+      resetWarning: 'Esto borrará todo tu progreso',
+      resetConfirmTitle: '¿Reiniciar Progreso?',
+      resetConfirmMessage: 'Esta acción borrará todas tus estadísticas, logros y progreso. Esta acción no se puede deshacer.',
+      cancel: 'Cancelar',
+      confirm: 'Confirmar'
+    },
+    bkm: {
+      title: 'Besa, Casa o Mata',
+      reveal: 'Revelar Destinos',
+      revealing: 'REVELANDO',
+      deciphering: 'Descifrando...',
+      consenso: 'Consenso Hawkins',
+      chosen: 'ELEGISTE',
+      total: 'Total',
+      besa: 'Besa',
+      casa: 'Casa',
+      mata: 'Mata',
+      newRound: 'Nueva Ronda',
+      back: 'Volver a Juegos'
+    },
+    quiz: {
+      mapTitle: 'Hawkins Arcade',
+      exp: 'EXP',
+      score: 'PUNTOS',
+      time: 'Tiempo',
+      play: 'Jugar',
+      next: 'Siguiente Desafío',
+      finish: 'Finalizar Partida',
+      wasted: 'Wasted',
+      lost: 'Te has perdido en el Upside Down',
+      retry: 'Intentar de nuevo',
+      question: 'Pregunta',
+      results: 'Resultados',
+      shareText: '¡He sobrevivido al Upside Down!',
+      copied: 'Enlace copiado al portapapeles',
+      backToMap: 'Volver al Mapa',
+      playAgain: 'Jugar de Nuevo',
+      grade: {
+        legendary: '¡Misión Cumplida!',
+        legendarySub: 'Has sobrevivido con una puntuación legendaria.',
+        excellent: '¡Excelente!',
+        excellentSub: 'Tus conocimientos son dignos del mismísimo Mike Wheeler.',
+        good: 'Buen trabajo',
+        goodSub: 'Has logrado escapar, pero el peligro aún acecha.',
+        bad: 'Cuidado...',
+        badSub: 'Apenas has logrado sobrevivir esta vez.',
+        fail: 'Wasted',
+        failSub: 'Te has perdido en la oscuridad del Upside Down.'
+      }
+    },
+    wyr: {
+      title: '¿Qué Prefieres?',
+      charDuel: 'Duelo de Personajes',
+      charDuelSub: 'Elige a tu aliado ideal',
+      sitDuel: 'Escenarios Límite',
+      sitDuelSub: 'Dilemas del Upside Down',
+      majority: '¡MAYORÍA!',
+      minority: '¡MINORÍA!',
+      next: 'Siguiente Ronda',
+      comingSoon: 'Próximamente'
+    },
+    progress: {
+      title: 'Hawkins Hub',
+      totalExp: 'Experiencia Total',
+      range: 'Rango',
+      novice: 'Novato',
+      paladin: 'Paladín',
+      hero: 'Héroe de Hawkins',
+      trivia: 'Trivia Hawkins',
+      locked: 'BLOQUEADO',
+      unlocked: 'DESBLOQUEADA',
+      lockedStatus: 'BLOQUEADA',
+      bkmStats: 'Archivo de Destinos',
+      besos: 'Besos',
+      casas: 'Casas',
+      bajas: 'Bajas',
+      consenso: 'Sincronía Mental',
+      match: 'Coincidencia',
+      activity: 'ACTIVIDAD',
+      rounds: 'RONDAS',
+      sync: 'Sincronización completa',
+      achievements: 'Medallas de Hawkins'
+    },
+    achievements: {
+      FIRST_STEPS: { name: 'Primeros Pasos', desc: 'Completa tu primer nivel de trivia.' },
+      MASTER_SCHOLAR: { name: 'Erudito de Hawkins', desc: 'Domina todas las temporadas de trivia.' },
+      CASANOVA: { name: 'Casanova', desc: 'Acumula 10 besos en BKM.' },
+      STABLE_LIFE: { name: 'Vida Estable', desc: 'Consigue 10 matrimonios en BKM.' },
+      HAWKINS_PROTECTOR: { name: 'Protector de Hawkins', desc: 'Elimina a 10 amenazas en BKM.' },
+      MIND_SYNC: { name: 'Sincronía Mental', desc: 'Consigue 20 coincidencias con el público.' },
+      LEGENDARY_HERO: { name: 'Héroe Legendario', desc: 'Alcanza 10,000 EXP.' },
+      SURVIVOR: { name: 'Superviviente', desc: 'Alcanza 5,000 EXP.' }
+    }
+  },
+  EN: {
+    home: {
+      arcade: 'Arcade',
+      games: 'Games',
+      status: 'Status: Scanning_V_84'
+    },
+    nav: {
+      home: 'Home',
+      games: 'Games',
+      progress: 'Progress',
+      settings: 'Settings'
+    },
+    games: {
+      title: 'Select Mode',
+      subtitle: 'THE UPSIDE DOWN AWAITS',
+      modeLabel: 'Game Mode',
+      bkm: 'Kiss, Marry, Kill',
+      bkmDesc: 'Choose the fate of Hawkins.',
+      quiz: 'Hawkins Trivia',
+      quizDesc: 'Show how much you know.',
+      wyr: 'Would You Rather?',
+      wyrDesc: 'Dilemmas of the Upside Down.'
+    },
+    settings: {
+      title: 'Settings',
+      subtitle: 'HAWKINS OS CONFIG',
+      language: 'Language',
+      upsideDown: 'Upside Down Mode',
+      upsideDownDesc: 'Alternate world visualization',
+      sound: 'Sound Effects',
+      music: 'Background Music',
+      version: 'v1.0.84 • Hawkins Project',
+      copyright: '© 1984 - 2024 HAWKINS LABORATORY',
+      resetProgress: 'Reset Progress',
+      resetWarning: 'This will delete all your progress',
+      resetConfirmTitle: 'Reset Progress?',
+      resetConfirmMessage: 'This action will delete all your statistics, achievements and progress. This action cannot be undone.',
+      cancel: 'Cancel',
+      confirm: 'Confirm'
+    },
+    bkm: {
+      title: 'Kiss, Marry or Kill',
+      reveal: 'Reveal Fates',
+      revealing: 'REVELANDO',
+      deciphering: 'Deciphering...',
+      consenso: 'Hawkins Consensus',
+      chosen: 'YOU CHOSE',
+      total: 'Total',
+      besa: 'Kiss',
+      casa: 'Marry',
+      mata: 'Kill',
+      newRound: 'New Round',
+      back: 'Back to Games'
+    },
+    quiz: {
+      mapTitle: 'Hawkins Arcade',
+      exp: 'EXP',
+      score: 'SCORE',
+      time: 'Time',
+      play: 'Play',
+      next: 'Next Challenge',
+      finish: 'Finish Game',
+      wasted: 'Wasted',
+      lost: 'You are lost in the Upside Down',
+      retry: 'Try again',
+      question: 'Question',
+      results: 'Results',
+      shareText: 'I survived the Upside Down!',
+      copied: 'Link copied to clipboard',
+      backToMap: 'Back to Map',
+      playAgain: 'Play Again',
+      grade: {
+        legendary: 'Mission Accomplished!',
+        legendarySub: 'You survived with a legendary score.',
+        excellent: 'Excellent!',
+        excellentSub: 'Your knowledge is worthy of Mike Wheeler himself.',
+        good: 'Good work',
+        goodSub: 'You managed to escape, but danger still lurks.',
+        bad: 'Watch out...',
+        badSub: 'You barely survived this time.',
+        fail: 'Wasted',
+        failSub: 'You got lost in the darkness of the Upside Down.'
+      }
+    },
+    wyr: {
+      title: 'Would You Rather?',
+      charDuel: 'Character Duel',
+      charDuelSub: 'Choose your ideal ally',
+      sitDuel: 'Limit Scenarios',
+      sitDuelSub: 'Upside Down dilemmas',
+      majority: 'MAJORITY!',
+      minority: 'MINORITY!',
+      next: 'Next Round',
+      comingSoon: 'Coming Soon'
+    },
+    progress: {
+      title: 'Hawkins Hub',
+      totalExp: 'Total Experience',
+      range: 'Rank',
+      novice: 'Rookie',
+      paladin: 'Paladin',
+      hero: 'Hawkins Hero',
+      trivia: 'Hawkins Trivia',
+      locked: 'LOCKED',
+      unlocked: 'UNLOCKED',
+      lockedStatus: 'LOCKED',
+      bkmStats: 'Fate Archive',
+      besos: 'Kisses',
+      casas: 'Marriages',
+      bajas: 'Kills',
+      consenso: 'Mind Sync',
+      match: 'Sync',
+      activity: 'ACTIVITY',
+      rounds: 'ROUNDS',
+      sync: 'Synchronization complete',
+      achievements: 'Hawkins Medals'
+    },
+    achievements: {
+      FIRST_STEPS: { name: 'First Steps', desc: 'Complete your first trivia level.' },
+      MASTER_SCHOLAR: { name: 'Hawkins Scholar', desc: 'Master all trivia seasons.' },
+      CASANOVA: { name: 'Casanova', desc: 'Accumulate 10 kisses in KMK.' },
+      STABLE_LIFE: { name: 'Stable Life', desc: 'Get 10 marriages in KMK.' },
+      HAWKINS_PROTECTOR: { name: 'Hawkins Protector', desc: 'Eliminate 10 threats in KMK.' },
+      MIND_SYNC: { name: 'Mind Sync', desc: 'Get 20 consensus matches.' },
+      LEGENDARY_HERO: { name: 'Legendary Hero', desc: 'Reach 10,000 EXP.' },
+      SURVIVOR: { name: 'Survivor', desc: 'Reach 5,000 EXP.' }
+    }
+  },
+  FR: {
+    home: { arcade: 'Arcade', games: 'Jeux', status: 'Statut : Analyse_V_84' },
+    nav: { home: 'Accueil', games: 'Jeux', progress: 'Progrès', settings: 'Paramètres' },
+    games: { title: 'Choisir le Mode', subtitle: 'L\'UPSIDE DOWN VOUS ATTEND', modeLabel: 'Mode de Jeu', bkm: 'Bise, Marie, Tue', bkmDesc: 'Choisissez le destin de Hawkins.', quiz: 'Trivia Hawkins', quizDesc: 'Montrez ce que vous savez.', wyr: 'Tu Préfères ?', wyrDesc: 'Dilemmes de l\'Upside Down.' },
+    settings: { title: 'Paramètres', subtitle: 'HAWKINS OS CONFIG', language: 'Langue', upsideDown: 'Mode Upside Down', upsideDownDesc: 'Visualisation du monde alternatif', sound: 'Effets Sonores', music: 'Musique de Fond', version: 'v1.0.84 • Projet Hawkins', copyright: '© 1984 - 2024 LABORATOIRE HAWKINS', resetProgress: 'Réinitialiser le Progrès', resetWarning: 'Cela supprimera tout votre progrès', resetConfirmTitle: 'Réinitialiser le Progrès?', resetConfirmMessage: 'Cette action supprimera toutes vos statistiques, réalisations et progrès. Cette action ne peut pas être annulée.', cancel: 'Annuler', confirm: 'Confirmer' },
+    bkm: { title: 'Bise, Marie ou Tue', reveal: 'Révéler les Destins', revealing: 'RÉVÉLATION', deciphering: 'Déchiffrement...', consenso: 'Consensus Hawkins', chosen: 'VOUS AVEZ CHOISI', total: 'Total', besa: 'Bise', casa: 'Mariage', mata: 'Tue', newRound: 'Nouveau Round', back: 'Retour aux Jeux' },
+    quiz: { mapTitle: 'Hawkins Arcade', exp: 'EXP', score: 'SCORE', time: 'Temps', play: 'Jouer', next: 'Défi Suivant', finish: 'Terminer', wasted: 'Perdu', lost: 'Perdu dans l\'Upside Down', retry: 'Réessayer', question: 'Question', results: 'Résultats', shareText: 'J\'ai survécu !', copied: 'Copié !', backToMap: 'Retour à la Carte', playAgain: 'Rejouer', grade: { legendary: 'Mission Accomplie !', legendarySub: 'Score légendaire.', excellent: 'Excellent !', excellentSub: 'Digne de Mike Wheeler.', good: 'Bon travail', goodSub: 'Évasion réussie.', bad: 'Attention...', badSub: 'Survie de justesse.', fail: 'Wasted', failSub: 'Perdu dans l\'obscurité.' } },
+    wyr: { title: 'Tu Préfères ?', charDuel: 'Duel de Personnages', charDuelSub: 'Allié idéal', sitDuel: 'Scénarios Limites', sitDuelSub: 'Dilemmes', majority: 'MAJORITÉ !', minority: 'MINORITÉ !', next: 'Suivant', comingSoon: 'Bientôt' },
+    progress: { title: 'Hawkins Hub', totalExp: 'Expérience Totale', range: 'Rang', novice: 'Novice', paladin: 'Paladin', hero: 'Héros', trivia: 'Trivia', locked: 'VERROUILLÉ', unlocked: 'DÉVERROUILLÉE', lockedStatus: 'VERROUILLÉE', bkmStats: 'Archives des Destins', besos: 'Bises', casas: 'Mariages', bajas: 'Tués', consenso: 'Sync Mentale', match: 'Sync', activity: 'ACTIVITÉ', rounds: 'ROUNDS', sync: 'Sync complète', achievements: 'Médailles' },
+    achievements: { FIRST_STEPS: { name: 'Premiers Pas', desc: 'Premier niveau fini.' }, MASTER_SCHOLAR: { name: 'Érudit', desc: 'Maître du trivia.' }, CASANOVA: { name: 'Casanova', desc: '10 bises.' }, STABLE_LIFE: { name: 'Vie Stable', desc: '10 mariages.' }, HAWKINS_PROTECTOR: { name: 'Protecteur', desc: '10 menaces éliminées.' }, MIND_SYNC: { name: 'Synchro Mentale', desc: '20 consensus.' }, LEGENDARY_HERO: { name: 'Héros Légendaire', desc: '10,000 EXP.' }, SURVIVOR: { name: 'Survivant', desc: '5,000 EXP.' } }
+  },
+  PT: {
+    home: { arcade: 'Arcade', games: 'Jogos', status: 'Status: Escaneando_V_84' },
+    nav: { home: 'Início', games: 'Jogos', progress: 'Progresso', settings: 'Ajustes' },
+    games: { title: 'Selecionar Modo', subtitle: 'O MUNDO INVERTIDO ESPERA', modeLabel: 'Modo de Jogo', bkm: 'Beija, Casa, Mata', bkmDesc: 'Escolha o destino de Hawkins.', quiz: 'Trivia Hawkins', quizDesc: 'Mostre o que você sabe.', wyr: 'O Que Você Prefere?', wyrDesc: 'Dilemas do Mundo Invertido.' },
+    settings: { title: 'Ajustes', subtitle: 'HAWKINS OS CONFIG', language: 'Idioma', upsideDown: 'Modo Mundo Invertido', upsideDownDesc: 'Visualização do mundo alternativo', sound: 'Efeitos de Som', music: 'Música de Fundo', version: 'v1.0.84 • Projeto Hawkins', copyright: '© 1984 - 2024 LABORATÓRIO HAWKINS', resetProgress: 'Reiniciar Progresso', resetWarning: 'Isso excluirá todo o seu progresso', resetConfirmTitle: 'Reiniciar Progresso?', resetConfirmMessage: 'Esta ação excluirá todas as suas estatísticas, conquistas e progresso. Esta ação não pode ser desfeita.', cancel: 'Cancelar', confirm: 'Confirmar' },
+    bkm: { title: 'Beija, Casa ou Mata', reveal: 'Revelar Destinos', revealing: 'REVELANDO', deciphering: 'Decifrando...', consenso: 'Consenso Hawkins', chosen: 'VOCÊ ESCOLHEU', total: 'Total', besa: 'Beija', casa: 'Casa', mata: 'Mata', newRound: 'Nova Rodada', back: 'Voltar aos Jogos' },
+    quiz: { mapTitle: 'Hawkins Arcade', exp: 'EXP', score: 'PONTOS', time: 'Tempo', play: 'Jogar', next: 'Próximo Desafio', finish: 'Finalizar', wasted: 'Perdeu', lost: 'Perdido no Mundo Invertido', retry: 'Tentar de novo', question: 'Pergunta', results: 'Resultados', shareText: 'Eu sobrevivi!', copied: 'Copiado!', backToMap: 'Voltar ao Mapa', playAgain: 'Jogar de Novo', grade: { legendary: 'Missão Cumprida!', legendarySub: 'Pontuação lendária.', excellent: 'Excelente!', excellentSub: 'Digno de Mike Wheeler.', good: 'Bom trabalho', goodSub: 'Escapou por pouco.', bad: 'Cuidado...', badSub: 'Sobreviveu raspando.', fail: 'Wasted', failSub: 'Perdido na escuridão.' } },
+    wyr: { title: 'Preferência', charDuel: 'Duelo de Personagens', charDuelSub: 'Aliado ideal', sitDuel: 'Cenários Limite', sitDuelSub: 'Dilemas', majority: 'MAIORIA!', minority: 'MINORIA!', next: 'Próximo', comingSoon: 'Em Breve' },
+    progress: { title: 'Hawkins Hub', totalExp: 'Expérience Totale', range: 'Ranks', novice: 'Novato', paladin: 'Paladino', hero: 'Herói', trivia: 'Trivia', locked: 'BLOQUEADO', unlocked: 'DESBLOQUEADA', lockedStatus: 'BLOQUEADA', bkmStats: 'Arquivo de Destinos', besos: 'Beijos', casas: 'Casamentos', bajas: 'Baixas', consenso: 'Sincronia Mental', match: 'Sync', activity: 'ATIVIDADE', rounds: 'RODADAS', sync: 'Sync completa', achievements: 'Medalhas' },
+    achievements: { FIRST_STEPS: { name: 'Primeiros Pasos', desc: 'Primeiro nível.' }, MASTER_SCHOLAR: { name: 'Erudito', desc: 'Mestre da trivia.' }, CASANOVA: { name: 'Casanova', desc: '10 beijos.' }, STABLE_LIFE: { name: 'Vida Estável', desc: '10 casamentos.' }, HAWKINS_PROTECTOR: { name: 'Protetor', desc: '10 ameaças.' }, MIND_SYNC: { name: 'Sincronia', desc: '20 consensos.' }, LEGENDARY_HERO: { name: 'Herói Lendário', desc: '10,000 EXP.' }, SURVIVOR: { name: 'Sobrevivente', desc: '5,000 EXP.' } }
+  },
+  IT: {
+    home: { arcade: 'Arcade', games: 'Giochi', status: 'Stato: Scansione_V_84' },
+    nav: { home: 'Home', games: 'Giochi', progress: 'Progressi', settings: 'Impostazioni' },
+    games: { title: 'Scegli Modalità', subtitle: 'IL SOTTOSOPRA TI ASPETTA', modeLabel: 'Modalità', bkm: 'Bacia, Sposa, Uccidi', bkmDesc: 'Scegli il destino di Hawkins.', quiz: 'Trivia Hawkins', quizDesc: 'Dimostra quanto sai.', wyr: 'Cosa Preferiresti?', wyrDesc: 'Dilemmi del Sottosopra.' },
+    settings: { title: 'Impostazioni', subtitle: 'HAWKINS OS CONFIG', language: 'Lingua', upsideDown: 'Modalità Sottosopra', upsideDownDesc: 'Visualizzazione mondo alternativo', sound: 'Effetti Sonori', music: 'Musica di Sottofondo', version: 'v1.0.84 • Progetto Hawkins', copyright: '© 1984 - 2024 LABORATORIO HAWKINS', resetProgress: 'Reimposta Progresso', resetWarning: 'Questo eliminerà tutto il tuo progresso', resetConfirmTitle: 'Reimpostare il Progresso?', resetConfirmMessage: 'Questa azione eliminerà tutte le tue statistiche, risultati e progresso. Questa azione non può essere annullata.', cancel: 'Annulla', confirm: 'Conferma' },
+    bkm: { title: 'Bacia, Sposa o Uccidi', reveal: 'Rivela Destini', revealing: 'RIVELAZIONE', deciphering: 'Decifrazione...', consenso: 'Consenso Hawkins', chosen: 'HAI SCELTO', total: 'Totale', besa: 'Bacia', casa: 'Sposa', mata: 'Uccidi', newRound: 'Nuovo Round', back: 'Torna ai Giochi' },
+    quiz: { mapTitle: 'Hawkins Arcade', exp: 'EXP', score: 'PUNTI', time: 'Tempo', play: 'Gioca', next: 'Prossima Sfida', finish: 'Fine', wasted: 'Wasted', lost: 'Perso nel Sottosopra', retry: 'Riprova', question: 'Domanda', results: 'Risultati', shareText: 'Sono sopravvissuto!', copied: 'Copiato!', backToMap: 'Torna alla Mappa', playAgain: 'Rigioca', grade: { legendary: 'Missione Compiuta!', legendarySub: 'Punteggio leggendario.', excellent: 'Eccellente!', excellentSub: 'Degno di Mike Wheeler.', good: 'Buon lavoro', goodSub: 'Fuga riuscita.', bad: 'Attenzione...', badSub: 'Sopravvissuto appena.', fail: 'Wasted', failSub: 'Perso nell\'oscurità.' } },
+    wyr: { title: 'Cosa Preferisci?', charDuel: 'Duello Personaggi', charDuelSub: 'Alleato ideale', sitDuel: 'Scenari Limite', sitDuelSub: 'Dilemmi', majority: 'MAGGIORANZA!', minority: 'MINORANZA!', next: 'Avanti', comingSoon: 'Prossimamente' },
+    progress: { title: 'Hawkins Hub', totalExp: 'Esperienza Totale', range: 'Rango', novice: 'Novizio', paladin: 'Paladino', hero: 'Eroe', trivia: 'Trivia', locked: 'BLOCCATO', unlocked: 'SBLOCCATA', lockedStatus: 'BLOCCATA', bkmStats: 'Archivio Destini', besos: 'Baci', casas: 'Matrimoni', bajas: 'Uccisioni', consenso: 'Sincronia Mentale', match: 'Sync', activity: 'ATTIVITÀ', rounds: 'ROUND', sync: 'Sync completa', achievements: 'Medaglie' },
+    achievements: { FIRST_STEPS: { name: 'Primi Passi', desc: 'Primo livello.' }, MASTER_SCHOLAR: { name: 'Erudito', desc: 'Maestro trivia.' }, CASANOVA: { name: 'Casanova', desc: '10 baci.' }, STABLE_LIFE: { name: 'Vida Stabile', desc: '10 matrimoni.' }, HAWKINS_PROTECTOR: { name: 'Protettore', desc: '10 minacce.' }, MIND_SYNC: { name: 'Sincronia', desc: '20 consensi.' }, LEGENDARY_HERO: { name: 'Eroe Leggendario', desc: '10,000 EXP.' }, SURVIVOR: { name: 'Sopravvissuto', desc: '5,000 EXP.' } }
+  },
+  DE: {
+    home: { arcade: 'Arcade', games: 'Spiele', status: 'Status: Scannen_V_84' },
+    nav: { home: 'Start', games: 'Spiele', progress: 'Fortschritt', settings: 'Optionen' },
+    games: { title: 'Modus wählen', subtitle: 'DIE SCHATTENWELT WARTET', modeLabel: 'Spielmodus', bkm: 'Küssen, Heiraten, Töten', bkmDesc: 'Wähle Hawkins Schicksal.', quiz: 'Hawkins Quiz', quizDesc: 'Zeig dein Wissen.', wyr: 'Was würdest du wählen?', wyrDesc: 'Dilemmata der Schattenwelt.' },
+    settings: { title: 'Optionen', subtitle: 'HAWKINS OS KONFIG', language: 'Sprache', upsideDown: 'Schattenwelt-Modus', upsideDownDesc: 'Alternative Weltansicht', sound: 'Soundeffekte', music: 'Musik', version: 'v1.0.84 • Projekt Hawkins', copyright: '© 1984 - 2024 HAWKINS LABORATORIUM', resetProgress: 'Fortschritt Zurücksetzen', resetWarning: 'Dies löscht deinen gesamten Fortschritt', resetConfirmTitle: 'Fortschritt Zurücksetzen?', resetConfirmMessage: 'Diese Aktion löscht alle deine Statistiken, Erfolge und Fortschritte. Diese Aktion kann nicht rückgängig gemacht werden.', cancel: 'Abbrechen', confirm: 'Bestätigen' },
+    bkm: { title: 'Küssen, Heiraten, Töten', reveal: 'Schicksal enthüllen', revealing: 'ENTHÜLLUNG', deciphering: 'Entschlüsselung...', consenso: 'Hawkins Konsens', chosen: 'GEWÄHLT', total: 'Gesamt', besa: 'Küssen', casa: 'Heiraten', mata: 'Töten', newRound: 'Neue Runde', back: 'Zurück' },
+    quiz: { mapTitle: 'Hawkins Arcade', exp: 'EXP', score: 'PUNKTE', time: 'Zeit', play: 'Spielen', next: 'Weiter', finish: 'Beenden', wasted: 'Wasted', lost: 'In der Schattenwelt verloren', retry: 'Nochmal', question: 'Frage', results: 'Ergebnisse', shareText: 'Ich habe überlebt!', copied: 'Kopiert!', backToMap: 'Zur Karte', playAgain: 'Nochmal', grade: { legendary: 'Mission erfüllt!', legendarySub: 'Legendäre Punktzahl.', excellent: 'Exzellent!', excellentSub: 'Wie Mike Wheeler.', good: 'Gute Arbeit', goodSub: 'Entkommen.', bad: 'Vorsicht...', badSub: 'Knapp überlebt.', fail: 'Wasted', failSub: 'In der Dunkelheit verloren.' } },
+    wyr: { title: 'Was bevorzugst du?', charDuel: 'Charakter-Duell', charDuelSub: 'Idealer Verbündeter', sitDuel: 'Grenzszenarien', sitDuelSub: 'Dilemmata', majority: 'MEHRHEIT!', minority: 'MINDERHEIT!', next: 'Nächste Runde', comingSoon: 'Demnächst' },
+    progress: { title: 'Hawkins Hub', totalExp: 'Gesamt-EP', range: 'Rang', novice: 'Neuling', paladin: 'Paladin', hero: 'Held', trivia: 'Quiz', locked: 'GESPERRT', unlocked: 'ENTSCHLÜSSELT', lockedStatus: 'GESPERRT', bkmStats: 'Schicksalsarchiv', besos: 'Küsse', casas: 'Heiraten', bajas: 'Eliminiert', consenso: 'Mentale Synchronisation', match: 'Sync', activity: 'AKTIVITÄT', rounds: 'RUNDEN', sync: 'Sync abgeschlossen', achievements: 'Medaillen' },
+    achievements: { FIRST_STEPS: { name: 'Erste Schritte', desc: 'Erstes Level.' }, MASTER_SCHOLAR: { name: 'Gelehrter', desc: 'Quiz-Meister.' }, CASANOVA: { name: 'Casanova', desc: '10 Küsse.' }, STABLE_LIFE: { name: 'Stabiles Leben', desc: '10 Hochzeiten.' }, HAWKINS_PROTECTOR: { name: 'Beschützer', desc: '10 Bedrohungen.' }, MIND_SYNC: { name: 'Mindsync', desc: '20 Übereinstimmungen.' }, LEGENDARY_HERO: { name: 'Legendärer Held', desc: '10.000 EP.' }, SURVIVOR: { name: 'Überlebender', desc: '5.000 EP.' } }
+  }
+};
+

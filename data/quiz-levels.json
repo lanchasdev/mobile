@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "season": 1,
+    "title": {
+      "ES": "La Desaparición",
+      "EN": "The Vanishing",
+      "FR": "La Disparition",
+      "PT": "O Desaparecimento",
+      "IT": "La Scomparsa",
+      "DE": "Das Verschwinden"
+    },
+    "unlocked": true,
+    "completed": false,
+    "highScore": 0,
+    "image": "https://images.unsplash.com/photo-1509248961158-e54f6934749c?q=80&w=400&auto=format&fit=crop",
+    "questionIds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  },
+  {
+    "id": 2,
+    "season": 2,
+    "title": {
+      "ES": "El Monstruo de las Sombras",
+      "EN": "The Shadow Monster",
+      "FR": "Le Monstre de l'Ombre",
+      "PT": "O Monstro das Sombras",
+      "IT": "Il Mostro d'Ombra",
+      "DE": "Das Schattenmonster"
+    },
+    "unlocked": false,
+    "completed": false,
+    "highScore": 0,
+    "image": "https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=400&auto=format&fit=crop",
+    "questionIds": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  },
+  {
+    "id": 3,
+    "season": 3,
+    "title": {
+      "ES": "La Batalla de Starcourt",
+      "EN": "The Battle of Starcourt",
+      "FR": "La Bataille de Starcourt",
+      "PT": "A Batalha de Starcourt",
+      "IT": "La Battaglia di Starcourt",
+      "DE": "Die Schlacht von Starcourt"
+    },
+    "unlocked": false,
+    "completed": false,
+    "highScore": 0,
+    "image": "https://images.unsplash.com/photo-1572445271230-a78b5944a659?q=80&w=400&auto=format&fit=crop",
+    "questionIds": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60]
+  },
+  {
+    "id": 4,
+    "season": 4,
+    "title": {
+      "ES": "La Maldición de Vecna",
+      "EN": "Vecna's Curse",
+      "FR": "La Malédiction de Vecna",
+      "PT": "A Maldição de Vecna",
+      "IT": "La Maledizione di Vecna",
+      "DE": "Vecnas Fluch"
+    },
+    "unlocked": false,
+    "completed": false,
+    "highScore": 0,
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=400&auto=format&fit=crop",
+    "questionIds": [61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80]
+  },
+  {
+    "id": 5,
+    "season": 5,
+    "title": {
+      "ES": "Coming Soon",
+      "EN": "Coming Soon",
+      "FR": "À venir",
+      "PT": "Em breve",
+      "IT": "Prossimamente",
+      "DE": "Demnächst"
+    },
+    "unlocked": false,
+    "completed": false,
+    "highScore": 0,
+    "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=400&auto=format&fit=crop",
+    "questionIds": []
+  }
+]
+
