@@ -1,20 +1,39 @@
 [
   {
     "id": "1",
-    "name": "Eleven",
+    "name": {
+      "ES": "Eleven",
+      "EN": "Eleven",
+      "FR": "Eleven",
+      "PT": "Eleven",
+      "IT": "Eleven",
+      "DE": "Eleven",
+      "ZH": "小11"
+    },
     "image": "./assets/characters/eleven.png",
     "description": {
-      "ES": "La chica con poderes psicoquinéticos.",
-      "EN": "The girl with psychokinetic powers.",
-      "FR": "La fille aux pouvoirs psychokinétiques.",
-      "PT": "A menina com poderes psicocinéticos.",
-      "IT": "La ragazza con poteri psicocinetici.",
-      "DE": "Das Mädchen mit psychokinetischen Kräften."
-    }
+      "ES": "Leal, poderosa y un poco misteriosa. Harías cualquier cosa por tus amigos, incluso si eso significa enfrentarte al Demogorgon solo. Te encantan los waffles y romper las reglas cuando es necesario.",
+      "EN": "Loyal, powerful, and a little mysterious. You would do anything for your friends, even if it means facing the Demogorgon alone. You love waffles and breaking the rules when necessary.",
+      "FR": "Loyale, puissante et un peu mystérieuse. Tu ferais n'importe quoi pour tes amis, même si cela signifie affronter le Demogorgon seul. Tu adores les gaufres et enfreindre les règles quand c'est nécessaire.",
+      "PT": "Leal, poderosa e um pouco misteriosa. Você faria qualquer coisa por seus amigos, mesmo que isso signifique enfrentar o Demogorgon sozinha. Você adora waffles e quebrar as regras quando necessário.",
+      "IT": "Leale, potente e un po' misteriosa. Faresti qualsiasi cosa per i tuoi amici, anche se significa affrontare il Demogorgon da sola. Ami i waffle e infrangere le regole quando necessario.",
+      "DE": "Loyal, mächtig und ein wenig mysteriös. Du würdest alles für deine Freunde tun, auch wenn das bedeutet, dem Demogorgon allein gegenüberzutreten. Du liebst Waffeln und Regeln zu brechen, wenn es nötig ist.",
+      "ZH": "忠诚、强大，还有点神秘。你会为朋友做任何事，哪怕一个人面对魔王。你超爱华夫饼，必要的时候也会打破规则。"
+    },
+    "isVillain": false,
+    "leadership": 8
   },
   {
     "id": "2",
-    "name": "Steve Harrington",
+    "name": {
+      "ES": "Steve Harrington",
+      "EN": "Steve Harrington",
+      "FR": "Steve Harrington",
+      "PT": "Steve Harrington",
+      "IT": "Steve Harrington",
+      "DE": "Steve Harrington",
+      "ZH": "史蒂夫·哈灵顿"
+    },
     "image": "./assets/characters/steve.png",
     "description": {
       "ES": "El mejor niñero de Hawkins.",
@@ -22,12 +41,23 @@
       "FR": "Le meilleur baby-sitter de Hawkins.",
       "PT": "O melhor babá de Hawkins.",
       "IT": "Il miglior babysitter di Hawkins.",
-      "DE": "Hawkins bester Babysitter."
-    }
+      "DE": "Hawkins bester Babysitter.",
+      "ZH": "霍金斯最棒的保姆。"
+    },
+    "isVillain": false,
+    "leadership": 7
   },
   {
     "id": "3",
-    "name": "Billy Hargrove",
+    "name": {
+      "ES": "Billy Hargrove",
+      "EN": "Billy Hargrove",
+      "FR": "Billy Hargrove",
+      "PT": "Billy Hargrove",
+      "IT": "Billy Hargrove",
+      "DE": "Billy Hargrove",
+      "ZH": "比利·哈格罗夫"
+    },
     "image": "./assets/characters/billy.png",
     "description": {
       "ES": "El chico malo con un destino trágico.",
@@ -35,12 +65,23 @@
       "FR": "Le mauvais garçon au destin tragique.",
       "PT": "O bad boy com um destino trágico.",
       "IT": "Il cattivo ragazzo dal destino tragico.",
-      "DE": "Der Bad Boy mit einem tragischen Schicksal."
-    }
+      "DE": "Der Bad Boy mit einem tragischen Schicksal.",
+      "ZH": "坏小子，但命运挺惨的。"
+    },
+    "isVillain": true,
+    "leadership": 0
   },
   {
     "id": "4",
-    "name": "Vecna",
+    "name": {
+      "ES": "Vecna",
+      "EN": "Vecna",
+      "FR": "Vecna",
+      "PT": "Vecna",
+      "IT": "Vecna",
+      "DE": "Vecna",
+      "ZH": "维可纳"
+    },
     "image": "./assets/characters/vecna.png",
     "description": {
       "ES": "El señor oscuro del Upside Down.",
@@ -48,12 +89,23 @@
       "FR": "Le seigneur des ténèbres de l'Upside Down.",
       "PT": "O senhor das trevas do Mundo Invertido.",
       "IT": "L'oscuro signore del Sottosopra.",
-      "DE": "Der dunkle Lord der Schattenwelt."
-    }
+      "DE": "Der dunkle Lord der Schattenwelt.",
+      "ZH": "颠倒世界的黑暗领主。"
+    },
+    "isVillain": true,
+    "leadership": 0
   },
   {
     "id": "5",
-    "name": "Dustin Henderson",
+    "name": {
+      "ES": "Dustin Henderson",
+      "EN": "Dustin Henderson",
+      "FR": "Dustin Henderson",
+      "PT": "Dustin Henderson",
+      "IT": "Dustin Henderson",
+      "DE": "Dustin Henderson",
+      "ZH": "达斯汀·亨德森"
+    },
     "image": "./assets/characters/dustin.png",
     "description": {
       "ES": "El alma del grupo y experto en radio.",
@@ -61,12 +113,23 @@
       "FR": "L'âme du groupe et expert radio.",
       "PT": "A alma do grupo e especialista em rádio.",
       "IT": "L'anima del gruppo ed esperto radio.",
-      "DE": "Die Seele der Gruppe und Radioexperte."
-    }
+      "DE": "Die Seele der Gruppe und Radioexperte.",
+      "ZH": "团队的核心，还是个无线电专家。"
+    },
+    "isVillain": false,
+    "leadership": 6
   },
   {
     "id": "6",
-    "name": "Jim Hopper",
+    "name": {
+      "ES": "Jim Hopper",
+      "EN": "Jim Hopper",
+      "FR": "Jim Hopper",
+      "PT": "Jim Hopper",
+      "IT": "Jim Hopper",
+      "DE": "Jim Hopper",
+      "ZH": "吉姆·霍珀"
+    },
     "image": "./assets/characters/hopper.png",
     "description": {
       "ES": "Jefe de policía de Hawkins con un pasado trágico.",
@@ -74,12 +137,23 @@
       "FR": "Chef de police de Hawkins avec un passé tragique.",
       "PT": "Chefe de polícia de Hawkins com um passado trágico.",
       "IT": "Capo della polizia di Hawkins con un passato tragico.",
-      "DE": "Polizeichef von Hawkins mit einer tragischen Vergangenheit."
-    }
+      "DE": "Polizeichef von Hawkins mit einer tragischen Vergangenheit.",
+      "ZH": "霍金斯的警察局长，过去挺惨的。"
+    },
+    "isVillain": false,
+    "leadership": 9
   },
   {
     "id": "7",
-    "name": "Joyce Byers",
+    "name": {
+      "ES": "Joyce Byers",
+      "EN": "Joyce Byers",
+      "FR": "Joyce Byers",
+      "PT": "Joyce Byers",
+      "IT": "Joyce Byers",
+      "DE": "Joyce Byers",
+      "ZH": "乔伊斯·拜尔斯"
+    },
     "image": "./assets/characters/joyce.png",
     "description": {
       "ES": "Madre fuerte y decidida que hará lo que sea necesario para proteger a sus hijos.",
@@ -87,12 +161,23 @@
       "FR": "Mère forte et déterminée qui fera tout pour protéger ses enfants.",
       "PT": "Mãe forte e determinada que fará o que for necessário para proteger seus filhos.",
       "IT": "Madre forte e determinata che farà tutto il necessario per proteggere i suoi figli.",
-      "DE": "Starke und entschlossene Mutter, die alles tun wird, um ihre Kinder zu schützen."
-    }
+      "DE": "Starke und entschlossene Mutter, die alles tun wird, um ihre Kinder zu schützen.",
+      "ZH": "超坚强的妈妈，为了保护孩子什么都愿意做。"
+    },
+    "isVillain": false,
+    "leadership": 8
   },
   {
     "id": "8",
-    "name": "Mike Wheeler",
+    "name": {
+      "ES": "Mike Wheeler",
+      "EN": "Mike Wheeler",
+      "FR": "Mike Wheeler",
+      "PT": "Mike Wheeler",
+      "IT": "Mike Wheeler",
+      "DE": "Mike Wheeler",
+      "ZH": "迈克·惠勒"
+    },
     "image": "./assets/characters/mike.png",
     "description": {
       "ES": "Líder del grupo de amigos, valiente y siempre dispuesto a ayudar.",
@@ -100,12 +185,23 @@
       "FR": "Chef du groupe d'amis, courageux et toujours prêt à aider.",
       "PT": "Líder do grupo de amigos, corajoso e sempre disposto a ajudar.",
       "IT": "Leader del gruppo di amici, coraggioso e sempre disposto ad aiutare.",
-      "DE": "Anführer der Freundesgruppe, mutig und immer bereit zu helfen."
-    }
+      "DE": "Anführer der Freundesgruppe, mutig und immer bereit zu helfen.",
+      "ZH": "朋友团的老大，勇敢，总是愿意帮忙。"
+    },
+    "isVillain": false,
+    "leadership": 10
   },
   {
     "id": "9",
-    "name": "Will Byers",
+    "name": {
+      "ES": "Will Byers",
+      "EN": "Will Byers",
+      "FR": "Will Byers",
+      "PT": "Will Byers",
+      "IT": "Will Byers",
+      "DE": "Will Byers",
+      "ZH": "威尔·拜尔斯"
+    },
     "image": "./assets/characters/will.png",
     "description": {
       "ES": "Niño sensible y creativo cuya desaparición desencadena la trama principal.",
@@ -113,12 +209,23 @@
       "FR": "Garçon sensible et créatif dont la disparition déclenche l'intrigue principale.",
       "PT": "Menino sensível e criativo cujo desaparecimento desencadeia o enredo principal.",
       "IT": "Ragazzo sensibile e creativo la cui scomparsa innesca la trama principale.",
-      "DE": "Sensibler und kreativer Junge, dessen Verschwinden die Hauptgeschichte auslöst."
-    }
+      "DE": "Sensibler und kreativer Junge, dessen Verschwinden die Hauptgeschichte auslöst.",
+      "ZH": "敏感又有创意的男孩，他的失踪引发了整个故事。"
+    },
+    "isVillain": false,
+    "leadership": 4
   },
   {
     "id": "10",
-    "name": "Lucas Sinclair",
+    "name": {
+      "ES": "Lucas Sinclair",
+      "EN": "Lucas Sinclair",
+      "FR": "Lucas Sinclair",
+      "PT": "Lucas Sinclair",
+      "IT": "Lucas Sinclair",
+      "DE": "Lucas Sinclair",
+      "ZH": "卢卡斯·辛克莱"
+    },
     "image": "./assets/characters/lucas.png",
     "description": {
       "ES": "Amigo pragmático y valiente, siempre dispuesto a enfrentar los peligros.",
@@ -126,12 +233,23 @@
       "FR": "Ami pragmatique et courageux, toujours prêt à affronter les dangers.",
       "PT": "Amigo pragmático e corajoso, sempre disposto a enfrentar os perigos.",
       "IT": "Amico pragmatico e coraggioso, sempre disposto ad affrontare i pericoli.",
-      "DE": "Pragmatischer und mutiger Freund, immer bereit, Gefahren zu begegnen."
-    }
+      "DE": "Pragmatischer und mutiger Freund, immer bereit, Gefahren zu begegnen.",
+      "ZH": "实用又勇敢的朋友，总是准备好面对危险。"
+    },
+    "isVillain": false,
+    "leadership": 7
   },
   {
     "id": "11",
-    "name": "Max Mayfield",
+    "name": {
+      "ES": "Max Mayfield",
+      "EN": "Max Mayfield",
+      "FR": "Max Mayfield",
+      "PT": "Max Mayfield",
+      "IT": "Max Mayfield",
+      "DE": "Max Mayfield",
+      "ZH": "麦克斯·梅菲尔德"
+    },
     "image": "./assets/characters/max.png",
     "description": {
       "ES": "Skater valiente y decidida que se une al grupo en la segunda temporada.",
@@ -139,12 +257,23 @@
       "FR": "Skateuse courageuse et déterminée qui rejoint le groupe dans la saison 2.",
       "PT": "Skatista corajosa e determinada que se junta ao grupo na temporada 2.",
       "IT": "Skater coraggiosa e determinata che si unisce al gruppo nella stagione 2.",
-      "DE": "Mutige und entschlossene Skaterin, die sich in Staffel 2 der Gruppe anschließt."
-    }
+      "DE": "Mutige und entschlossene Skaterin, die sich in Staffel 2 der Gruppe anschließt.",
+      "ZH": "勇敢又坚定的滑板女孩，第二季加入团队的。"
+    },
+    "isVillain": false,
+    "leadership": 6
   },
   {
     "id": "12",
-    "name": "Nancy Wheeler",
+    "name": {
+      "ES": "Nancy Wheeler",
+      "EN": "Nancy Wheeler",
+      "FR": "Nancy Wheeler",
+      "PT": "Nancy Wheeler",
+      "IT": "Nancy Wheeler",
+      "DE": "Nancy Wheeler",
+      "ZH": "南希·惠勒"
+    },
     "image": "./assets/characters/nancy.png",
     "description": {
       "ES": "Hermana mayor de Mike, investigadora valiente que evoluciona de dramas adolescentes.",
@@ -152,12 +281,23 @@
       "FR": "Sœur aînée de Mike, investigatrice courageuse qui évolue des drames adolescents.",
       "PT": "Irmã mais velha do Mike, investigadora corajosa que evolui dos dramas adolescentes.",
       "IT": "Sorella maggiore di Mike, investigatrice coraggiosa che evolve dai drammi adolescenziali.",
-      "DE": "Mikes ältere Schwester, mutige Ermittlerin, die sich aus Teenager-Dramen entwickelt."
-    }
+      "DE": "Mikes ältere Schwester, mutige Ermittlerin, die sich aus Teenager-Dramen entwickelt.",
+      "ZH": "迈克的姐姐，勇敢的侦探，从青春剧里成长起来的。"
+    },
+    "isVillain": false,
+    "leadership": 7
   },
   {
     "id": "13",
-    "name": "Jonathan Byers",
+    "name": {
+      "ES": "Jonathan Byers",
+      "EN": "Jonathan Byers",
+      "FR": "Jonathan Byers",
+      "PT": "Jonathan Byers",
+      "IT": "Jonathan Byers",
+      "DE": "Jonathan Byers",
+      "ZH": "乔纳森·拜尔斯"
+    },
     "image": "./assets/characters/jonathan.png",
     "description": {
       "ES": "Hermano mayor de Will, fotógrafo introvertido y protector de su familia.",
@@ -165,12 +305,23 @@
       "FR": "Frère aîné de Will, photographe introverti et protecteur de sa famille.",
       "PT": "Irmão mais velho do Will, fotógrafo introvertido e protetor de sua família.",
       "IT": "Fratello maggiore di Will, fotografo introverso e protettore della sua famiglia.",
-      "DE": "Wills älterer Bruder, introvertierter Fotograf und Beschützer seiner Familie."
-    }
+      "DE": "Wills älterer Bruder, introvertierter Fotograf und Beschützer seiner Familie.",
+      "ZH": "威尔的哥哥，内向的摄影师，保护家人的那种。"
+    },
+    "isVillain": false,
+    "leadership": 5
   },
   {
     "id": "14",
-    "name": "Robin Buckley",
+    "name": {
+      "ES": "Robin Buckley",
+      "EN": "Robin Buckley",
+      "FR": "Robin Buckley",
+      "PT": "Robin Buckley",
+      "IT": "Robin Buckley",
+      "DE": "Robin Buckley",
+      "ZH": "罗宾·巴克利"
+    },
     "image": "./assets/characters/robin.png",
     "description": {
       "ES": "Inteligente y sarcástica, trabaja junto a Steve en la heladería del centro comercial.",
@@ -178,12 +329,23 @@
       "FR": "Intelligente et sarcastique, travaille aux côtés de Steve à la crèmerie du centre commercial.",
       "PT": "Inteligente e sarcástica, trabalha junto com Steve na sorveteria do shopping.",
       "IT": "Intelligente e sarcastica, lavora insieme a Steve nel negozio di gelati del centro commerciale.",
-      "DE": "Intelligent und sarkastisch, arbeitet zusammen mit Steve im Einkaufszentrum-Eisgeschäft."
-    }
+      "DE": "Intelligent und sarkastisch, arbeitet zusammen mit Steve im Einkaufszentrum-Eisgeschäft.",
+      "ZH": "聪明又毒舌，和史蒂夫一起在商场冰淇淋店打工。"
+    },
+    "isVillain": false,
+    "leadership": 5
   },
   {
     "id": "15",
-    "name": "Demogorgon",
+    "name": {
+      "ES": "Demogorgon",
+      "EN": "Demogorgon",
+      "FR": "Demogorgon",
+      "PT": "Demogorgon",
+      "IT": "Demogorgon",
+      "DE": "Demogorgon",
+      "ZH": "魔王"
+    },
     "image": "./assets/characters/demogorgon.png",
     "description": {
       "ES": "La criatura del Upside Down que aterroriza Hawkins en la primera temporada.",
@@ -191,12 +353,23 @@
       "FR": "La créature de l'Upside Down qui terrorise Hawkins dans la saison 1.",
       "PT": "A criatura do Mundo Invertido que aterroriza Hawkins na temporada 1.",
       "IT": "La creatura del Sottosopra che terrorizza Hawkins nella stagione 1.",
-      "DE": "Die Kreatur aus der Schattenwelt, die Hawkins in Staffel 1 terrorisiert."
-    }
+      "DE": "Die Kreatur aus der Schattenwelt, die Hawkins in Staffel 1 terrorisiert.",
+      "ZH": "颠倒世界的怪物，第一季把霍金斯搞得鸡飞狗跳。"
+    },
+    "isVillain": true,
+    "leadership": 0
   },
   {
     "id": "16",
-    "name": "Alexei",
+    "name": {
+      "ES": "Alexei",
+      "EN": "Alexei",
+      "FR": "Alexei",
+      "PT": "Alexei",
+      "IT": "Alexei",
+      "DE": "Alexei",
+      "ZH": "阿列克谢"
+    },
     "image": "./assets/characters/alexei.png",
     "description": {
       "ES": "Científico ruso amigable que ayuda al grupo en la tercera temporada.",
@@ -204,7 +377,10 @@
       "FR": "Scientifique russe amical qui aide le groupe dans la saison 3.",
       "PT": "Cientista russo amigável que ajuda o grupo na temporada 3.",
       "IT": "Scienziato russo amichevole che aiuta il gruppo nella stagione 3.",
-      "DE": "Freundlicher russischer Wissenschaftler, der der Gruppe in Staffel 3 hilft."
-    }
+      "DE": "Freundlicher russischer Wissenschaftler, der der Gruppe in Staffel 3 hilft.",
+      "ZH": "友好的俄罗斯科学家，第三季帮了团队不少忙。"
+    },
+    "isVillain": false,
+    "leadership": 3
   }
 ]

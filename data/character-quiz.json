@@ -1,0 +1,932 @@
+[
+  {
+    "id": 1,
+    "text": {
+      "ES": "En un grupo tú sueles ser…",
+      "EN": "In a group you usually are…",
+      "FR": "Dans un groupe tu es généralement…",
+      "PT": "Em um grupo você geralmente é…",
+      "IT": "In un gruppo di solito sei…",
+      "DE": "In einer Gruppe bist du normalerweise…",
+      "ZH": "在团队里你通常是…"
+    },
+    "options": {
+      "ES": [
+        "El líder que cuida a todos",
+        "El que piensa antes de actuar",
+        "El que aligera el ambiente",
+        "El callado pero profundo"
+      ],
+      "EN": [
+        "The leader who takes care of everyone",
+        "The one who thinks before acting",
+        "The one who lightens the mood",
+        "The quiet but deep one"
+      ],
+      "FR": [
+        "Le leader qui prend soin de tous",
+        "Celui qui réfléchit avant d'agir",
+        "Celui qui détend l'atmosphère",
+        "Le silencieux mais profond"
+      ],
+      "PT": [
+        "O líder que cuida de todos",
+        "Aquele que pensa antes de agir",
+        "Aquele que alivia o ambiente",
+        "O quieto mas profundo"
+      ],
+      "IT": [
+        "Il leader che si prende cura di tutti",
+        "Quello che pensa prima di agire",
+        "Quello che alleggerisce l'atmosfera",
+        "Il silenzioso ma profondo"
+      ],
+      "DE": [
+        "Der Anführer, der sich um alle kümmert",
+        "Derjenige, der vor dem Handeln nachdenkt",
+        "Derjenige, der die Stimmung auflockert",
+        "Der Stille aber Tiefgründige"
+      ],
+      "ZH": [
+        "照顾所有人的领导者",
+        "行动前会思考的人",
+        "活跃气氛的人",
+        "沉默但深刻的人"
+      ]
+    },
+    "points": {
+      "0": {"6": 2, "2": 2, "1": 2},
+      "1": {"8": 2, "12": 2, "4": 2},
+      "2": {"5": 2, "14": 2, "2": 2},
+      "3": {"9": 2, "13": 2, "4": 2}
+    }
+  },
+  {
+    "id": 2,
+    "text": {
+      "ES": "Tu mayor miedo es…",
+      "EN": "Your greatest fear is…",
+      "FR": "Ta plus grande peur est…",
+      "PT": "Seu maior medo é…",
+      "IT": "La tua più grande paura è…",
+      "DE": "Deine größte Angst ist…",
+      "ZH": "你最大的恐惧是…"
+    },
+    "options": {
+      "ES": [
+        "Perder a quienes amas",
+        "No ser suficiente",
+        "Quedarte solo",
+        "Perder el control"
+      ],
+      "EN": [
+        "Losing those you love",
+        "Not being enough",
+        "Being left alone",
+        "Losing control"
+      ],
+      "FR": [
+        "Perdre ceux que tu aimes",
+        "Ne pas être à la hauteur",
+        "Rester seul",
+        "Perdre le contrôle"
+      ],
+      "PT": [
+        "Perder aqueles que ama",
+        "Não ser suficiente",
+        "Ficar sozinho",
+        "Perder o controle"
+      ],
+      "IT": [
+        "Perdere coloro che ami",
+        "Non essere abbastanza",
+        "Rimanere solo",
+        "Perdere il controllo"
+      ],
+      "DE": [
+        "Die zu verlieren, die du liebst",
+        "Nicht genug zu sein",
+        "Allein gelassen zu werden",
+        "Die Kontrolle zu verlieren"
+      ],
+      "ZH": [
+        "失去你爱的人",
+        "不够好",
+        "被独自留下",
+        "失去控制"
+      ]
+    },
+    "points": {
+      "0": {"7": 2, "6": 2, "1": 2},
+      "1": {"8": 2, "12": 2, "11": 2},
+      "2": {"9": 2, "13": 2, "15": 2},
+      "3": {"4": 2, "1": 2, "11": 2}
+    }
+  },
+  {
+    "id": 3,
+    "text": {
+      "ES": "Tu mayor fortaleza",
+      "EN": "Your greatest strength",
+      "FR": "Ta plus grande force",
+      "PT": "Sua maior força",
+      "IT": "La tua più grande forza",
+      "DE": "Deine größte Stärke",
+      "ZH": "你最大的优势"
+    },
+    "options": {
+      "ES": [
+        "Valentía",
+        "Inteligencia",
+        "Empatía",
+        "Resistencia"
+      ],
+      "EN": [
+        "Courage",
+        "Intelligence",
+        "Empathy",
+        "Resilience"
+      ],
+      "FR": [
+        "Courage",
+        "Intelligence",
+        "Empathie",
+        "Résilience"
+      ],
+      "PT": [
+        "Coragem",
+        "Inteligência",
+        "Empatia",
+        "Resiliência"
+      ],
+      "IT": [
+        "Coraggio",
+        "Intelligenza",
+        "Empatia",
+        "Resilienza"
+      ],
+      "DE": [
+        "Mut",
+        "Intelligenz",
+        "Empathie",
+        "Widerstandsfähigkeit"
+      ],
+      "ZH": [
+        "勇气",
+        "智慧",
+        "同理心",
+        "韧性"
+      ]
+    },
+    "points": {
+      "0": {"10": 2, "6": 2, "2": 2},
+      "1": {"5": 2, "12": 2, "8": 2},
+      "2": {"7": 2, "9": 2, "14": 2},
+      "3": {"1": 2, "11": 2, "4": 2}
+    }
+  },
+  {
+    "id": 4,
+    "text": {
+      "ES": "En una crisis tú…",
+      "EN": "In a crisis you…",
+      "FR": "En cas de crise tu…",
+      "PT": "Em uma crise você…",
+      "IT": "In una crisi tu…",
+      "DE": "In einer Krise du…",
+      "ZH": "在危机中你…"
+    },
+    "options": {
+      "ES": [
+        "Proteges a otros",
+        "Haces un plan",
+        "Improvisas",
+        "Te adaptas en silencio"
+      ],
+      "EN": [
+        "Protect others",
+        "Make a plan",
+        "Improvise",
+        "Adapt silently"
+      ],
+      "FR": [
+        "Protèges les autres",
+        "Fais un plan",
+        "Improvises",
+        "T'adaptes en silence"
+      ],
+      "PT": [
+        "Protege outros",
+        "Faz um plano",
+        "Improvisa",
+        "Se adapta em silêncio"
+      ],
+      "IT": [
+        "Proteggi gli altri",
+        "Fai un piano",
+        "Improvvisi",
+        "Ti adatti in silenzio"
+      ],
+      "DE": [
+        "Schützt andere",
+        "Machst einen Plan",
+        "Improvierst",
+        "Passt dich still an"
+      ],
+      "ZH": [
+        "保护别人",
+        "制定计划",
+        "随机应变",
+        "默默适应"
+      ]
+    },
+    "points": {
+      "0": {"6": 2, "2": 2, "7": 2},
+      "1": {"8": 2, "12": 2, "5": 2},
+      "2": {"5": 2, "14": 2, "2": 2},
+      "3": {"9": 2, "13": 2, "4": 2}
+    }
+  },
+  {
+    "id": 5,
+    "text": {
+      "ES": "Te define más…",
+      "EN": "What defines you most…",
+      "FR": "Ce qui te définit le plus…",
+      "PT": "O que mais te define…",
+      "IT": "Quello che ti definisce di più…",
+      "DE": "Was dich am meisten definiert…",
+      "ZH": "最能定义你的是…"
+    },
+    "options": {
+      "ES": [
+        "Lealtad",
+        "Curiosidad",
+        "Rebeldía",
+        "Intensidad emocional"
+      ],
+      "EN": [
+        "Loyalty",
+        "Curiosity",
+        "Rebellion",
+        "Emotional intensity"
+      ],
+      "FR": [
+        "Loyauté",
+        "Curiosité",
+        "Rébellion",
+        "Intensité émotionnelle"
+      ],
+      "PT": [
+        "Lealdade",
+        "Curiosidade",
+        "Rebelião",
+        "Intensidade emocional"
+      ],
+      "IT": [
+        "Lealtà",
+        "Curiosità",
+        "Ribellione",
+        "Intensità emotiva"
+      ],
+      "DE": [
+        "Loyalität",
+        "Neugier",
+        "Rebellion",
+        "Emotionale Intensität"
+      ],
+      "ZH": [
+        "忠诚",
+        "好奇心",
+        "叛逆",
+        "情感强度"
+      ]
+    },
+    "points": {
+      "0": {"10": 2, "2": 2, "5": 2},
+      "1": {"5": 2, "12": 2, "14": 2},
+      "2": {"11": 2, "1": 2, "4": 2},
+      "3": {"9": 2, "7": 2, "13": 2}
+    }
+  },
+  {
+    "id": 6,
+    "text": {
+      "ES": "Tu lugar ideal",
+      "EN": "Your ideal place",
+      "FR": "Ton lieu idéal",
+      "PT": "Seu lugar ideal",
+      "IT": "Il tuo posto ideale",
+      "DE": "Dein idealer Ort",
+      "ZH": "你理想的地方"
+    },
+    "options": {
+      "ES": [
+        "Un hogar seguro",
+        "Una biblioteca / laboratorio",
+        "Donde esté la acción",
+        "Un sitio oscuro y tranquilo"
+      ],
+      "EN": [
+        "A safe home",
+        "A library / laboratory",
+        "Where the action is",
+        "A dark and quiet place"
+      ],
+      "FR": [
+        "Un foyer sûr",
+        "Une bibliothèque / laboratoire",
+        "Là où se passe l'action",
+        "Un endroit sombre et calme"
+      ],
+      "PT": [
+        "Um lar seguro",
+        "Uma biblioteca / laboratório",
+        "Onde está a ação",
+        "Um lugar escuro e tranquilo"
+      ],
+      "IT": [
+        "Una casa sicura",
+        "Una biblioteca / laboratorio",
+        "Dove c'è l'azione",
+        "Un posto oscuro e tranquillo"
+      ],
+      "DE": [
+        "Ein sicheres Zuhause",
+        "Eine Bibliothek / Labor",
+        "Wo die Action ist",
+        "Ein dunkler und ruhiger Ort"
+      ],
+      "ZH": [
+        "一个安全的家",
+        "图书馆/实验室",
+        "有行动的地方",
+        "黑暗安静的地方"
+      ]
+    },
+    "points": {
+      "0": {"7": 2, "6": 2, "9": 2},
+      "1": {"12": 2, "5": 2, "8": 2},
+      "2": {"2": 2, "10": 2, "11": 2},
+      "3": {"4": 2, "1": 2, "15": 2}
+    }
+  },
+  {
+    "id": 7,
+    "text": {
+      "ES": "Cuando sufres tú…",
+      "EN": "When you suffer you…",
+      "FR": "Quand tu souffres tu…",
+      "PT": "Quando você sofre você…",
+      "IT": "Quando soffri tu…",
+      "DE": "Wenn du leidest du…",
+      "ZH": "当你痛苦时你…"
+    },
+    "options": {
+      "ES": [
+        "Aguantas y sigues",
+        "Te cierras",
+        "Hablas con alguien",
+        "Te transformas"
+      ],
+      "EN": [
+        "Endure and continue",
+        "Close yourself off",
+        "Talk to someone",
+        "Transform yourself"
+      ],
+      "FR": [
+        "Endures et continues",
+        "Te refermes",
+        "Parles à quelqu'un",
+        "Te transformes"
+      ],
+      "PT": [
+        "Aguenta e continua",
+        "Se fecha",
+        "Fala com alguém",
+        "Se transforma"
+      ],
+      "IT": [
+        "Resisti e continui",
+        "Ti chiudi",
+        "Parli con qualcuno",
+        "Ti trasformi"
+      ],
+      "DE": [
+        "Ertragst und machst weiter",
+        "Verschließt dich",
+        "Sprichst mit jemandem",
+        "Verwandelst dich"
+      ],
+      "ZH": [
+        "忍受并继续",
+        "封闭自己",
+        "找人聊聊",
+        "改变自己"
+      ]
+    },
+    "points": {
+      "0": {"6": 2, "1": 2, "11": 2},
+      "1": {"9": 2, "13": 2, "4": 2},
+      "2": {"5": 2, "7": 2, "14": 2},
+      "3": {"1": 2, "4": 2, "15": 2}
+    }
+  },
+  {
+    "id": 8,
+    "text": {
+      "ES": "En el instituto eras…",
+      "EN": "In high school you were…",
+      "FR": "Au lycée tu étais…",
+      "PT": "No ensino médio você era…",
+      "IT": "Al liceo eri…",
+      "DE": "In der High School warst du…",
+      "ZH": "在高中时你是…"
+    },
+    "options": {
+      "ES": [
+        "Popular",
+        "Invisible",
+        "El raro simpático",
+        "El aplicado"
+      ],
+      "EN": [
+        "Popular",
+        "Invisible",
+        "The likable weirdo",
+        "The studious one"
+      ],
+      "FR": [
+        "Populaire",
+        "Invisible",
+        "L'excentrique sympa",
+        "L'étudiant appliqué"
+      ],
+      "PT": [
+        "Popular",
+        "Invisível",
+        "O esquisito simpático",
+        "O estudioso"
+      ],
+      "IT": [
+        "Popolare",
+        "Invisibile",
+        "Il tipo strano ma simpatico",
+        "Lo studioso"
+      ],
+      "DE": [
+        "Beliebt",
+        "Unsichtbar",
+        "Der sympathische Außenseiter",
+        "Der Fleißige"
+      ],
+      "ZH": [
+        "受欢迎",
+        "隐形人",
+        "讨人喜欢的怪人",
+        "学霸"
+      ]
+    },
+    "points": {
+      "0": {"2": 2, "12": 2, "11": 2},
+      "1": {"9": 2, "13": 2, "1": 2},
+      "2": {"5": 2, "14": 2, "2": 2},
+      "3": {"8": 2, "10": 2, "12": 2}
+    }
+  },
+  {
+    "id": 9,
+    "text": {
+      "ES": "Por tus amigos tú…",
+      "EN": "For your friends you…",
+      "FR": "Pour tes amis tu…",
+      "PT": "Por seus amigos você…",
+      "IT": "Per i tuoi amici tu…",
+      "DE": "Für deine Freunde du…",
+      "ZH": "为了你的朋友你…"
+    },
+    "options": {
+      "ES": [
+        "Harías cualquier cosa",
+        "Te sacrificarías",
+        "Lucharías",
+        "Los protegerías desde lejos"
+      ],
+      "EN": [
+        "Would do anything",
+        "Would sacrifice yourself",
+        "Would fight",
+        "Would protect them from afar"
+      ],
+      "FR": [
+        "Ferais n'importe quoi",
+        "Te sacrifierais",
+        "Combattrais",
+        "Les protégerais de loin"
+      ],
+      "PT": [
+        "Faria qualquer coisa",
+        "Se sacrificaria",
+        "Lutaria",
+        "Os protegeria de longe"
+      ],
+      "IT": [
+        "Faresti qualsiasi cosa",
+        "Ti sacrificheresti",
+        "Combatteresti",
+        "Li proteggeresti da lontano"
+      ],
+      "DE": [
+        "Würdest alles tun",
+        "Würdest dich opfern",
+        "Würdest kämpfen",
+        "Würdest sie aus der Ferne schützen"
+      ],
+      "ZH": [
+        "会做任何事",
+        "会牺牲自己",
+        "会战斗",
+        "会从远处保护他们"
+      ]
+    },
+    "points": {
+      "0": {"5": 2, "2": 2, "7": 2},
+      "1": {"1": 2, "6": 2, "11": 2},
+      "2": {"10": 2, "2": 2, "6": 2},
+      "3": {"9": 2, "13": 2, "12": 2}
+    }
+  },
+  {
+    "id": 10,
+    "text": {
+      "ES": "Tu mayor defecto",
+      "EN": "Your greatest flaw",
+      "FR": "Ton plus grand défaut",
+      "PT": "Seu maior defeito",
+      "IT": "Il tuo più grande difetto",
+      "DE": "Dein größter Fehler",
+      "ZH": "你最大的缺点"
+    },
+    "options": {
+      "ES": [
+        "Ira",
+        "Miedo",
+        "Orgullo",
+        "Obsesión"
+      ],
+      "EN": [
+        "Anger",
+        "Fear",
+        "Pride",
+        "Obsession"
+      ],
+      "FR": [
+        "Colère",
+        "Peur",
+        "Orgueil",
+        "Obsession"
+      ],
+      "PT": [
+        "Raiva",
+        "Medo",
+        "Orgulho",
+        "Obsessão"
+      ],
+      "IT": [
+        "Rabbia",
+        "Paura",
+        "Orgoglio",
+        "Ossessione"
+      ],
+      "DE": [
+        "Wut",
+        "Angst",
+        "Stolz",
+        "Besessenheit"
+      ],
+      "ZH": [
+        "愤怒",
+        "恐惧",
+        "骄傲",
+        "执念"
+      ]
+    },
+    "points": {
+      "0": {"6": 2, "11": 2, "1": 2},
+      "1": {"9": 2, "7": 2, "15": 2},
+      "2": {"2": 2, "12": 2, "8": 2},
+      "3": {"4": 2, "12": 2, "1": 2}
+    }
+  },
+  {
+    "id": 11,
+    "text": {
+      "ES": "Te atrae más…",
+      "EN": "What attracts you most…",
+      "FR": "Ce qui t'attire le plus…",
+      "PT": "O que mais te atrai…",
+      "IT": "Quello che ti attrae di più…",
+      "DE": "Was dich am meisten anzieht…",
+      "ZH": "最吸引你的是…"
+    },
+    "options": {
+      "ES": [
+        "El poder",
+        "El conocimiento",
+        "La aventura",
+        "La conexión emocional"
+      ],
+      "EN": [
+        "Power",
+        "Knowledge",
+        "Adventure",
+        "Emotional connection"
+      ],
+      "FR": [
+        "Le pouvoir",
+        "La connaissance",
+        "L'aventure",
+        "La connexion émotionnelle"
+      ],
+      "PT": [
+        "O poder",
+        "O conhecimento",
+        "A aventura",
+        "A conexão emocional"
+      ],
+      "IT": [
+        "Il potere",
+        "La conoscenza",
+        "L'avventura",
+        "La connessione emotiva"
+      ],
+      "DE": [
+        "Macht",
+        "Wissen",
+        "Abenteuer",
+        "Emotionale Verbindung"
+      ],
+      "ZH": [
+        "权力",
+        "知识",
+        "冒险",
+        "情感连接"
+      ]
+    },
+    "points": {
+      "0": {"1": 2, "4": 2, "15": 2},
+      "1": {"5": 2, "12": 2, "8": 2},
+      "2": {"2": 2, "10": 2, "11": 2},
+      "3": {"7": 2, "9": 2, "13": 2}
+    }
+  },
+  {
+    "id": 12,
+    "text": {
+      "ES": "En un conflicto tú eres…",
+      "EN": "In a conflict you are…",
+      "FR": "Dans un conflit tu es…",
+      "PT": "Em um conflito você é…",
+      "IT": "In un conflitto sei…",
+      "DE": "In einem Konflikt bist du…",
+      "ZH": "在冲突中你是…"
+    },
+    "options": {
+      "ES": [
+        "Mediador",
+        "Combatiente",
+        "Estratega",
+        "Silencioso pero peligroso"
+      ],
+      "EN": [
+        "Mediator",
+        "Fighter",
+        "Strategist",
+        "Quiet but dangerous"
+      ],
+      "FR": [
+        "Médiateur",
+        "Combattant",
+        "Stratège",
+        "Silencieux mais dangereux"
+      ],
+      "PT": [
+        "Mediador",
+        "Lutador",
+        "Estrategista",
+        "Silencioso mas perigoso"
+      ],
+      "IT": [
+        "Mediatore",
+        "Combattente",
+        "Stratega",
+        "Silenzioso ma pericoloso"
+      ],
+      "DE": [
+        "Vermittler",
+        "Kämpfer",
+        "Stratege",
+        "Still aber gefährlich"
+      ],
+      "ZH": [
+        "调解者",
+        "战士",
+        "战略家",
+        "沉默但危险"
+      ]
+    },
+    "points": {
+      "0": {"7": 2, "14": 2, "8": 2},
+      "1": {"10": 2, "1": 2, "2": 2},
+      "2": {"12": 2, "5": 2, "6": 2},
+      "3": {"4": 2, "9": 2, "15": 2}
+    }
+  },
+  {
+    "id": 13,
+    "text": {
+      "ES": "¿Qué frase va contigo?",
+      "EN": "Which phrase fits you?",
+      "FR": "Quelle phrase te correspond?",
+      "PT": "Qual frase combina com você?",
+      "IT": "Quale frase ti si addice?",
+      "DE": "Welcher Satz passt zu dir?",
+      "ZH": "哪句话适合你？"
+    },
+    "options": {
+      "ES": [
+        "\"No voy a rendirme\"",
+        "\"Algo no encaja…\"",
+        "\"Confía en mí\"",
+        "\"Nadie me entiende\""
+      ],
+      "EN": [
+        "\"I won't give up\"",
+        "\"Something doesn't fit…\"",
+        "\"Trust me\"",
+        "\"No one understands me\""
+      ],
+      "FR": [
+        "\"Je ne vais pas abandonner\"",
+        "\"Quelque chose ne colle pas…\"",
+        "\"Fais-moi confiance\"",
+        "\"Personne ne me comprend\""
+      ],
+      "PT": [
+        "\"Não vou desistir\"",
+        "\"Algo não encaixa…\"",
+        "\"Confie em mim\"",
+        "\"Ninguém me entende\""
+      ],
+      "IT": [
+        "\"Non mi arrenderò\"",
+        "\"Qualcosa non torna…\"",
+        "\"Fidati di me\"",
+        "\"Nessuno mi capisce\""
+      ],
+      "DE": [
+        "\"Ich werde nicht aufgeben\"",
+        "\"Etwas passt nicht zusammen…\"",
+        "\"Vertrau mir\"",
+        "\"Niemand versteht mich\""
+      ],
+      "ZH": [
+        "\"我不会放弃\"",
+        "\"有些不对劲…\"",
+        "\"相信我\"",
+        "\"没人理解我\""
+      ]
+    },
+    "points": {
+      "0": {"1": 2, "6": 2, "11": 2},
+      "1": {"12": 2, "5": 2, "13": 2},
+      "2": {"2": 2, "7": 2, "10": 2},
+      "3": {"9": 2, "4": 2, "1": 2}
+    }
+  },
+  {
+    "id": 14,
+    "text": {
+      "ES": "Si tuvieras un poder…",
+      "EN": "If you had a power…",
+      "FR": "Si tu avais un pouvoir…",
+      "PT": "Se você tivesse um poder…",
+      "IT": "Se avessi un potere…",
+      "DE": "Wenn du eine Kraft hättest…",
+      "ZH": "如果你有超能力…"
+    },
+    "options": {
+      "ES": [
+        "Telequinesis",
+        "Ver patrones ocultos",
+        "Fuerza física",
+        "Conectar emociones"
+      ],
+      "EN": [
+        "Telekinesis",
+        "See hidden patterns",
+        "Physical strength",
+        "Connect emotions"
+      ],
+      "FR": [
+        "Télékinésie",
+        "Voir des motifs cachés",
+        "Force physique",
+        "Connecter les émotions"
+      ],
+      "PT": [
+        "Telecinese",
+        "Ver padrões ocultos",
+        "Força física",
+        "Conectar emoções"
+      ],
+      "IT": [
+        "Telecinesi",
+        "Vedere schemi nascosti",
+        "Forza fisica",
+        "Connettere emozioni"
+      ],
+      "DE": [
+        "Telekinese",
+        "Verborgene Muster sehen",
+        "Physische Stärke",
+        "Emotionen verbinden"
+      ],
+      "ZH": [
+        "念力",
+        "看到隐藏的模式",
+        "体力",
+        "连接情感"
+      ]
+    },
+    "points": {
+      "0": {"1": 2, "4": 2, "15": 2},
+      "1": {"12": 2, "5": 2, "8": 2},
+      "2": {"6": 2, "2": 2, "10": 2},
+      "3": {"9": 2, "7": 2, "13": 2}
+    }
+  },
+  {
+    "id": 15,
+    "text": {
+      "ES": "Al final del día tú eres…",
+      "EN": "At the end of the day you are…",
+      "FR": "À la fin de la journée tu es…",
+      "PT": "No final do dia você é…",
+      "IT": "Alla fine della giornata sei…",
+      "DE": "Am Ende des Tages bist du…",
+      "ZH": "归根结底你是…"
+    },
+    "options": {
+      "ES": [
+        "Un protector",
+        "Un líder",
+        "Un superviviente",
+        "Una amenaza"
+      ],
+      "EN": [
+        "A protector",
+        "A leader",
+        "A survivor",
+        "A threat"
+      ],
+      "FR": [
+        "Un protecteur",
+        "Un leader",
+        "Un survivant",
+        "Une menace"
+      ],
+      "PT": [
+        "Um protetor",
+        "Um líder",
+        "Um sobrevivente",
+        "Uma ameaça"
+      ],
+      "IT": [
+        "Un protettore",
+        "Un leader",
+        "Un sopravvissuto",
+        "Una minaccia"
+      ],
+      "DE": [
+        "Ein Beschützer",
+        "Ein Anführer",
+        "Ein Überlebender",
+        "Eine Bedrohung"
+      ],
+      "ZH": [
+        "保护者",
+        "领导者",
+        "幸存者",
+        "威胁"
+      ]
+    },
+    "points": {
+      "0": {"6": 2, "2": 2, "7": 2},
+      "1": {"8": 2, "1": 2, "12": 2},
+      "2": {"9": 2, "11": 2, "13": 2},
+      "3": {"4": 2, "15": 2, "1": 2}
+    }
+  }
+]

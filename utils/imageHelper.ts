@@ -23,6 +23,7 @@ const gameImages: Record<string, any> = {
   './assets/games/bkm.png': require('../assets/games/bkm.png'),
   './assets/games/quiz.png': require('../assets/games/quiz.png'),
   './assets/games/wyr.png': require('../assets/games/wyr.png'),
+  './assets/games/guess-ch.png': require('../assets/games/guess-ch.png'),
 };
 
 /**

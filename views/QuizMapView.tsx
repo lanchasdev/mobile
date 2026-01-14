@@ -6,6 +6,7 @@ import Svg, { Path, Defs, Filter, FeGaussianBlur, FeComposite } from 'react-nati
 import { AppView, UserStats, Language } from '../types';
 import { QUIZ_LEVELS } from '../constants';
 import { theme } from '../styles/theme';
+import { UI_STRINGS } from '../translations';
 
 const { width, height } = Dimensions.get('window');
 
@@ -324,9 +325,9 @@ const QuizMapView: React.FC<Props> = ({ stats, onNavigate, language, isUpsideDow
         <View style={styles.header}>
           <View>
             <Animated.Text style={[styles.title, { opacity: flickerAnim }]}>
-              Hawkins Arcade
+              {UI_STRINGS[language].quiz.mapTitle}
             </Animated.Text>
-            <Text style={styles.status}>Status: Scanning_V_84</Text>
+            <Text style={styles.status}>{UI_STRINGS[language].quiz.status}</Text>
           </View>
           <View style={styles.scoreBadge}>
             <Animated.View style={{ transform: [{ scale: pulseAnim }] }}>
@@ -371,7 +372,7 @@ const QuizMapView: React.FC<Props> = ({ stats, onNavigate, language, isUpsideDow
 
                 {isComingSoon && (
                   <View style={styles.comingSoonBadge}>
-                    <Text style={styles.comingSoonText}>Próximamente</Text>
+                    <Text style={styles.comingSoonText}>{UI_STRINGS[language].quiz.comingSoon}</Text>
                   </View>
                 )}
                 

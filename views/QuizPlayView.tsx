@@ -149,9 +149,9 @@ const QuizPlayView: React.FC<Props> = ({ onNavigate, language, activeLevelId, so
             <Text style={styles.questionBadgeText}>{t.question} {currentIdx + 1}/{levelQuestions.length}</Text>
           </View>
         </View>
-        <Text style={styles.questionText}>{question.text[language]}</Text>
+        <Text style={styles.questionText}>{question.text[language] || question.text['EN']}</Text>
         <View style={styles.optionsContainer}>
-          {question.options[language].map((opt, idx) => {
+          {(question.options[language] || question.options['EN']).map((opt, idx) => {
             const isCorrect = idx === question.correct;
             const isSelectedOption = selected === idx;
             let optionStyle: any[] = [styles.option];

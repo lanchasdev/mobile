@@ -1,7 +1,7 @@
 export const theme = {
   colors: {
     primary: '#ec1313',
-    primaryUpsideDown: '#13ecec', // Cyan/azul (rojo rotado 180deg)
+    primaryUpsideDown: '#4dd0e1', // Cyan/azul suave (más suave que el original)
     backgroundDark: '#1a0b0b',
     cardDark: '#2a1515',
     upsideDown: '#0a0a0a',
@@ -53,7 +53,7 @@ export const theme = {
       elevation: 8,
     },
     neonUpsideDown: {
-      shadowColor: '#13ecec',
+      shadowColor: '#4dd0e1',
       shadowOffset: { width: 0, height: 0 },
       shadowOpacity: 0.5,
       shadowRadius: 20,
@@ -67,7 +67,7 @@ export const theme = {
       elevation: 10,
     },
     glowUpsideDown: {
-      shadowColor: '#13ecec',
+      shadowColor: '#4dd0e1',
       shadowOffset: { width: 0, height: 0 },
       shadowOpacity: 0.8,
       shadowRadius: 25,

@@ -38,6 +38,20 @@ const GamesView: React.FC<Props> = ({ onNavigate, language, isUpsideDown = false
       icon: 'thumbs-up-down', 
       image: './assets/games/wyr.png' 
     },
+    { 
+      id: 'CHARACTER_QUIZ_PLAY', 
+      title: t.characterQuiz, 
+      desc: t.characterQuizDesc, 
+      icon: 'person', 
+      image: './assets/games/guess-ch.png' 
+    },
+    { 
+      id: 'CHARACTER_GUESS_MENU', 
+      title: t.characterGuess || 'Adivina el Personaje', 
+      desc: t.characterGuessDesc || 'Adivina el personaje oculto letra por letra.', 
+      icon: 'visibility-off', 
+      image: './assets/games/guess-ch.png' 
+    },
   ];
 
   const getIconName = (icon: string): any => {
@@ -45,6 +59,8 @@ const GamesView: React.FC<Props> = ({ onNavigate, language, isUpsideDown = false
       'favorite': 'favorite',
       'psychology': 'psychology',
       'thumbs-up-down': 'thumbs-up-down',
+      'person': 'person',
+      'visibility-off': 'visibility-off',
     };
     return iconMap[icon] || 'help';
   };
@@ -83,7 +99,7 @@ const GamesView: React.FC<Props> = ({ onNavigate, language, isUpsideDown = false
               />
               <View style={styles.gameContent}>
                 <View style={styles.gameHeader}>
-                  <MaterialIcons name={getIconName(game.icon)} size={20} color={theme.colors.primary} />
+                  <MaterialIcons name={getIconName(game.icon)} size={16} color={theme.colors.primary} />
                   <Text style={styles.modeLabel}>{t.modeLabel}</Text>
                 </View>
                 <Text style={styles.gameTitle}>{game.title}</Text>
@@ -104,15 +120,15 @@ const styles = StyleSheet.create({
   },
   contentContainer: {
     padding: theme.spacing.md,
-    paddingTop: theme.spacing.xl,
+    paddingTop: theme.spacing.xxl + 20,
     paddingBottom: 120,
   },
   header: {
     alignItems: 'center',
-    marginBottom: theme.spacing.xl,
+    marginBottom: theme.spacing.md,
   },
   title: {
-    fontSize: theme.fontSize['3xl'],
+    fontSize: theme.fontSize['2xl'],
     fontWeight: '900',
     textTransform: 'uppercase',
     letterSpacing: 4,
@@ -129,10 +145,10 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase',
   },
   gamesContainer: {
-    gap: theme.spacing.lg,
+    gap: theme.spacing.md,
   },
   gameCard: {
-    height: 160,
+    height: 120,
     borderRadius: theme.borderRadius.lg,
     overflow: 'hidden',
     borderWidth: 1,
@@ -155,33 +171,34 @@ const styles = StyleSheet.create({
   gameContent: {
     flex: 1,
     justifyContent: 'center',
-    paddingLeft: theme.spacing.lg,
-    paddingRight: theme.spacing.xl,
+    paddingLeft: theme.spacing.md,
+    paddingRight: theme.spacing.lg,
   },
   gameHeader: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: theme.spacing.sm,
-    marginBottom: theme.spacing.xs,
+    gap: theme.spacing.xs,
+    marginBottom: 2,
   },
   modeLabel: {
     fontSize: theme.fontSize.xs,
     fontWeight: '900',
     textTransform: 'uppercase',
-    letterSpacing: 4,
+    letterSpacing: 2,
     color: theme.colors.primary,
   },
   gameTitle: {
-    fontSize: theme.fontSize['2xl'],
+    fontSize: theme.fontSize.xl,
     fontWeight: '900',
     textTransform: 'uppercase',
-    letterSpacing: 2,
+    letterSpacing: 1,
     color: theme.colors.white,
-    marginBottom: theme.spacing.xs,
+    marginBottom: 2,
   },
   gameDesc: {
     fontSize: theme.fontSize.xs,
     color: theme.colors.white60,
+    lineHeight: 14,
   },
 });
 

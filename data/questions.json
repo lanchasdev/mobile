@@ -8,7 +8,8 @@
       "FR": "À quel jeu jouaient-ils quand Will a disparu?",
       "PT": "Qual jogo eles estavam jogando quando Will sumiu?",
       "IT": "Che gioco facevano quando Will è sparito?",
-      "DE": "Welches Spiel spielten sie, als Will verschwand?"
+      "DE": "Welches Spiel spielten sie, als Will verschwand?",
+      "ZH": "威尔消失时他们在玩什么游戏？"
     },
     "options": {
       "ES": ["Monopoly", "Dungeons & Dragons", "Ajedrez", "Pac-Man"],
@@ -16,7 +17,8 @@
       "FR": ["Monopoly", "Donjons et Dragons", "Échecs", "Pac-Man"],
       "PT": ["Monopoly", "Dungeons & Dragons", "Xadrez", "Pac-Man"],
       "IT": ["Monopoly", "D&D", "Scacchi", "Pac-Man"],
-      "DE": ["Monopoly", "D&D", "Schach", "Pac-Man"]
+      "DE": ["Monopoly", "D&D", "Schach", "Pac-Man"],
+      "ZH": ["大富翁", "龙与地下城", "国际象棋", "吃豆人"]
     },
     "correct": 1,
     "points": 500
@@ -30,7 +32,8 @@
       "FR": "Comment Will communique-t-il avec Joyce?",
       "PT": "Como Will se comunica com Joyce?",
       "IT": "Come comunica Will con Joyce?",
-      "DE": "Wie kommuniziert Will mit Joyce?"
+      "DE": "Wie kommuniziert Will mit Joyce?",
+      "ZH": "威尔是怎么和乔伊斯沟通的？"
     },
     "options": {
       "ES": ["Teléfono", "Radio", "Luces de Navidad", "Espejos"],
@@ -38,7 +41,8 @@
       "FR": ["Téléphone", "Radio", "Guirlandes de Noël", "Miroirs"],
       "PT": ["Telefone", "Rádio", "Luzes de Natal", "Espelhos"],
       "IT": ["Telefono", "Radio", "Luci di Natale", "Specchi"],
-      "DE": ["Telefon", "Radio", "Weihnachtslichter", "Spiegel"]
+      "DE": ["Telefon", "Radio", "Weihnachtslichter", "Spiegel"],
+      "ZH": ["电话", "收音机", "圣诞彩灯", "镜子"]
     },
     "correct": 2,
     "points": 500
@@ -52,7 +56,8 @@
       "FR": "Quel est le numéro d'Eleven au laboratoire?",
       "PT": "Qual é o número da Eleven no laboratório?",
       "IT": "Qual è il numero di Eleven nel laboratorio?",
-      "DE": "Wie lautet Elevens Nummer im Labor?"
+      "DE": "Wie lautet Elevens Nummer im Labor?",
+      "ZH": "小11在实验室的编号是多少？"
     },
     "options": {
       "ES": ["007", "011", "013", "001"],
@@ -60,7 +65,8 @@
       "FR": ["007", "011", "013", "001"],
       "PT": ["007", "011", "013", "001"],
       "IT": ["007", "011", "013", "001"],
-      "DE": ["007", "011", "013", "001"]
+      "DE": ["007", "011", "013", "001"],
+      "ZH": ["007", "011", "013", "001"]
     },
     "correct": 1,
     "points": 500

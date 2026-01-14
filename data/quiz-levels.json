@@ -8,7 +8,8 @@
       "FR": "La Disparition",
       "PT": "O Desaparecimento",
       "IT": "La Scomparsa",
-      "DE": "Das Verschwinden"
+      "DE": "Das Verschwinden",
+      "ZH": "消失"
     },
     "unlocked": true,
     "completed": false,
@@ -25,7 +26,8 @@
       "FR": "Le Monstre de l'Ombre",
       "PT": "O Monstro das Sombras",
       "IT": "Il Mostro d'Ombra",
-      "DE": "Das Schattenmonster"
+      "DE": "Das Schattenmonster",
+      "ZH": "暗影怪物"
     },
     "unlocked": false,
     "completed": false,
@@ -42,7 +44,8 @@
       "FR": "La Bataille de Starcourt",
       "PT": "A Batalha de Starcourt",
       "IT": "La Battaglia di Starcourt",
-      "DE": "Die Schlacht von Starcourt"
+      "DE": "Die Schlacht von Starcourt",
+      "ZH": "星庭之战"
     },
     "unlocked": false,
     "completed": false,
@@ -59,7 +62,8 @@
       "FR": "La Malédiction de Vecna",
       "PT": "A Maldição de Vecna",
       "IT": "La Maledizione di Vecna",
-      "DE": "Vecnas Fluch"
+      "DE": "Vecnas Fluch",
+      "ZH": "维可纳的诅咒"
     },
     "unlocked": false,
     "completed": false,
@@ -76,7 +80,8 @@
       "FR": "À venir",
       "PT": "Em breve",
       "IT": "Prossimamente",
-      "DE": "Demnächst"
+      "DE": "Demnächst",
+      "ZH": "即将推出"
     },
     "unlocked": false,
     "completed": false,

@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { View, Text, TouchableOpacity, StyleSheet, ScrollView } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet, ScrollView, Share, Platform, Clipboard, Alert } from 'react-native';
 import { MaterialIcons } from '@expo/vector-icons';
 import { AppView, Language } from '../types';
 import { UI_STRINGS } from '../translations';
@@ -25,14 +25,46 @@ const QuizResultView: React.FC<Props> = ({ result, onNavigate, language, isUpsid
   const percentage = (result.correct / result.total) * 100;
 
   const gradeInfo = useMemo(() => {
-    if (percentage === 100) return { letter: 'A+', badge: 'Hawkins Hero', color: theme.colors.white, message: '¡Misión Cumplida!', sub: 'Has sobrevivido al Upside Down con una puntuación legendaria.' };
-    if (percentage >= 80) return { letter: 'A', badge: 'Paladin', color: theme.colors.white, message: '¡Excelente!', sub: 'Tus conocimientos son dignos del mismísimo Mike Wheeler.' };
-    if (percentage >= 60) return { letter: 'B', badge: 'Survivor', color: '#cbd5e1', message: 'Buen trabajo', sub: 'Has logrado escapar, pero el peligro aún acecha.' };
-    if (percentage >= 40) return { letter: 'C', badge: 'Rookie', color: '#94a3b8', message: 'Cuidado...', sub: 'Apenas has logrado sobrevivir esta vez.' };
-    return { letter: 'F', badge: 'Lost', color: theme.colors.primary, message: 'Wasted', sub: 'Te has perdido en la oscuridad del Upside Down.' };
-  }, [percentage]);
+    const t = UI_STRINGS[language].quiz;
+    if (percentage === 100) return { letter: 'A+', badge: t.badges.hero, color: theme.colors.white, message: t.grade.legendary, sub: t.grade.legendarySub };
+    if (percentage >= 80) return { letter: 'A', badge: t.badges.paladin, color: theme.colors.white, message: t.grade.excellent, sub: t.grade.excellentSub };
+    if (percentage >= 60) return { letter: 'B', badge: t.badges.survivor, color: '#cbd5e1', message: t.grade.good, sub: t.grade.goodSub };
+    if (percentage >= 40) return { letter: 'C', badge: t.badges.rookie, color: '#94a3b8', message: t.grade.bad, sub: t.grade.badSub };
+    return { letter: 'F', badge: t.badges.lost, color: theme.colors.primary, message: t.grade.fail, sub: t.grade.failSub };
+  }, [percentage, language]);
 
   const t = UI_STRINGS[language].quiz;
+
+  const handleShare = async () => {
+    const appStoreUrl = Platform.OS === 'ios' 
+      ? 'https://apps.apple.com/app/id6756980245'
+      : 'https://play.google.com/store/apps/details?id=com.strangergames.hawkins';
+    
+    const shareText = `${t.shareText} ${appStoreUrl}`;
+
+    try {
+      if (Platform.OS !== 'web' && Share) {
+        await Share.share({
+          message: shareText,
+          url: appStoreUrl,
+        });
+      } else {
+        // Fallback para web o si Share no está disponible
+        await Clipboard.setString(shareText);
+        setShowToast(true);
+        setTimeout(() => setShowToast(false), 2000);
+      }
+    } catch (error) {
+      // Si falla, copiar al portapapeles
+      try {
+        await Clipboard.setString(shareText);
+        setShowToast(true);
+        setTimeout(() => setShowToast(false), 2000);
+      } catch (clipboardError) {
+        console.error('Error sharing:', clipboardError);
+      }
+    }
+  };
 
   const containerStyle = [
     styles.container,
@@ -46,7 +78,7 @@ const QuizResultView: React.FC<Props> = ({ result, onNavigate, language, isUpsid
           <MaterialIcons name="arrow-back" size={28} color={theme.colors.white} />
         </TouchableOpacity>
         <Text style={styles.headerTitle}>{t.results}</Text>
-        <TouchableOpacity onPress={() => setShowToast(true)}>
+        <TouchableOpacity onPress={handleShare}>
           <MaterialIcons name="share" size={24} color={theme.colors.white} />
         </TouchableOpacity>
       </View>
@@ -76,11 +108,11 @@ const QuizResultView: React.FC<Props> = ({ result, onNavigate, language, isUpsid
 
         <View style={styles.statsGrid}>
           <View style={styles.statCard}>
-            <Text style={styles.statLabel}>Puntuación</Text>
+            <Text style={styles.statLabel}>{t.scoreLabel}</Text>
             <Text style={styles.statValue}>{result.score.toLocaleString()}</Text>
           </View>
           <View style={styles.statCard}>
-            <Text style={styles.statLabel}>Aciertos</Text>
+            <Text style={styles.statLabel}>{t.correctLabel}</Text>
             <Text style={[styles.statValue, { color: theme.colors.primary }]}>
               {result.correct}/{result.total}
             </Text>
@@ -90,14 +122,14 @@ const QuizResultView: React.FC<Props> = ({ result, onNavigate, language, isUpsid
               <MaterialIcons name="timer" size={20} color={theme.colors.white40} />
               <Text style={styles.statValueSmall}>{result.time}</Text>
             </View>
-            <Text style={styles.statLabelSmall}>Tiempo</Text>
+            <Text style={styles.statLabelSmall}>{t.timeLabel}</Text>
           </View>
           <View style={styles.statCard}>
             <View style={styles.statRow}>
               <MaterialIcons name="bolt" size={20} color="#fbbf24" />
               <Text style={styles.statValueSmall}>+{result.bonus}</Text>
             </View>
-            <Text style={styles.statLabelSmall}>Bonus</Text>
+            <Text style={styles.statLabelSmall}>{t.bonusLabel}</Text>
           </View>
         </View>
 

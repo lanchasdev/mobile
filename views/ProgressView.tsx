@@ -1,13 +1,13 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Animated, Dimensions, Modal, Pressable } from 'react-native';
 import { MaterialIcons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
+import React, { useEffect, useRef, useState } from 'react';
+import { Alert, Animated, Dimensions, Linking, Modal, Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
 import AnimatedCircle from '../components/AnimatedCircle';
-import { AppView, UserStats, Language } from '../types';
-import { QUIZ_LEVELS, ACHIEVEMENTS } from '../constants';
-import { UI_STRINGS } from '../translations';
+import { ACHIEVEMENTS, QUIZ_LEVELS } from '../constants';
 import { theme } from '../styles/theme';
+import { UI_STRINGS } from '../translations';
+import { AppView, Language, UserStats } from '../types';
 
 const { width } = Dimensions.get('window');
 
@@ -25,11 +25,12 @@ const ProgressView: React.FC<Props> = ({ stats, onNavigate, language, isUpsideDo
 
   const quizLevelsCompleted = Object.values(stats.quizLevels).filter(l => l.completed).length;
   const quizPercentage = Math.round((quizLevelsCompleted / QUIZ_LEVELS.length) * 100);
-  
+
   const bkmTotal = stats.bkmHistory.besado + stats.bkmHistory.casado + stats.bkmHistory.matado;
-  const wyrPercentage = stats.wyrHistory.total > 0 
-    ? Math.round((stats.wyrHistory.matches / stats.wyrHistory.total) * 100) 
+  const wyrPercentage = stats.wyrHistory.total > 0
+    ? Math.round((stats.wyrHistory.matches / stats.wyrHistory.total) * 100)
     : 0;
+
 
   const getBKMPath = () => {
     if (bkmTotal === 0) return null;
@@ -123,6 +124,35 @@ const ProgressView: React.FC<Props> = ({ stats, onNavigate, language, isUpsideDo
     if (stats.globalScore > 10000) return t.hero;
     if (stats.globalScore > 5000) return t.paladin;
     return t.novice;
+  };
+
+  const handleOpenApp = async (appName: string, packageName: string, storeUrl: string) => {
+    try {
+      // Intentar abrir la app usando el package name
+      const appUrl = `${packageName}://`;
+      const canOpen = await Linking.canOpenURL(appUrl);
+
+      if (canOpen) {
+        await Linking.openURL(appUrl);
+      } else {
+        // Si no está instalada, abrir la tienda
+        const canOpenStore = await Linking.canOpenURL(storeUrl);
+        if (canOpenStore) {
+          await Linking.openURL(storeUrl);
+        } else {
+          Alert.alert(
+            appName,
+            `No se pudo abrir ${appName}. Por favor, instálala desde la tienda de aplicaciones.`
+          );
+        }
+      }
+    } catch (error) {
+      console.error(`Error opening ${appName}:`, error);
+      Alert.alert(
+        'Error',
+        `No se pudo abrir ${appName}. Por favor, verifica que esté instalada.`
+      );
+    }
   };
 
   const getAchievementColor = (color: string) => {
@@ -349,7 +379,7 @@ const ProgressView: React.FC<Props> = ({ stats, onNavigate, language, isUpsideDo
             style={styles.statCardGradient}
           />
           <Text style={styles.statTitle}>{t.bkmStats}</Text>
-          
+
           <View style={styles.circleContainer}>
             <Svg width={128} height={128} style={styles.circleSvg}>
               <Circle
@@ -411,7 +441,6 @@ const ProgressView: React.FC<Props> = ({ stats, onNavigate, language, isUpsideDo
             </Svg>
             <View style={styles.circleCenter}>
               <Text style={styles.circleTotal}>{bkmTotal}</Text>
-              <Text style={styles.circleLabel}>Total</Text>
             </View>
           </View>
 
@@ -458,7 +487,7 @@ const ProgressView: React.FC<Props> = ({ stats, onNavigate, language, isUpsideDo
               </Text>
             </View>
             <Text style={styles.wyrMatchLabel}>{t.match}</Text>
-            
+
             <View style={styles.activityBox}>
               <Text style={styles.activityLabel}>{t.activity}</Text>
               <Text style={styles.activityValue}>{stats.wyrHistory.total} {t.rounds}</Text>
@@ -1010,6 +1039,58 @@ const styles = StyleSheet.create({
     fontWeight: '900',
     textTransform: 'uppercase',
     letterSpacing: 2,
+  },
+  externalAppsSection: {
+    backgroundColor: `${theme.colors.cardDark}99`,
+    borderRadius: theme.borderRadius.lg,
+    padding: theme.spacing.lg,
+    marginTop: theme.spacing.lg,
+    borderWidth: 1,
+    borderColor: theme.colors.white10,
+  },
+  appsContainer: {
+    gap: theme.spacing.md,
+    marginTop: theme.spacing.md,
+  },
+  appButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: theme.spacing.md,
+    backgroundColor: theme.colors.white10,
+    padding: theme.spacing.md,
+    borderRadius: theme.borderRadius.md,
+    borderWidth: 1,
+    borderColor: theme.colors.white20,
+  },
+  appIconContainer: {
+    width: 56,
+    height: 56,
+    borderRadius: theme.borderRadius.md,
+    backgroundColor: 'transparent',
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 1,
+    borderColor: theme.colors.white10,
+  },
+  appIconImage: {
+    width: '100%',
+    height: '100%',
+    borderRadius: theme.borderRadius.md,
+  },
+  appTextContainer: {
+    flex: 1,
+    gap: 2,
+  },
+  appName: {
+    fontSize: theme.fontSize.base,
+    fontWeight: '900',
+    color: theme.colors.white,
+    textTransform: 'uppercase',
+    letterSpacing: 1,
+  },
+  appDescription: {
+    fontSize: theme.fontSize.xs,
+    color: theme.colors.white40,
   },
 });
 

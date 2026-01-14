@@ -25,6 +25,9 @@ const WouldYouRatherView: React.FC<Props> = ({ mode, onNavigate, onSave, languag
   const [showResult, setShowResult] = useState(false);
   const [userChoice, setUserChoice] = useState<number | null>(null);
   const [majorityStats, setMajorityStats] = useState({ a: 72, b: 28 });
+  const [streak, setStreak] = useState(0);
+  const [bestStreak, setBestStreak] = useState(0);
+  const [gameOver, setGameOver] = useState(false);
   
   const [currentPair, setCurrentPair] = useState<{ chars: Character[], sit: Situation } | null>(null);
 
@@ -41,7 +44,7 @@ const WouldYouRatherView: React.FC<Props> = ({ mode, onNavigate, onSave, languag
   }, [mode, currentPair, generateNewPair]);
 
   const handleChoice = async (idx: number) => {
-    if (showResult) return;
+    if (showResult || gameOver) return;
 
     const aVal = Math.floor(Math.random() * 60) + 20;
     const stats = { a: aVal, b: 100 - aVal };
@@ -52,15 +55,37 @@ const WouldYouRatherView: React.FC<Props> = ({ mode, onNavigate, onSave, languag
     const pickedVal = idx === 0 ? stats.a : stats.b;
     const isMatch = pickedVal >= 50;
 
-    await playFeedbackSound(isMatch ? 'MAJORITY' : 'MINORITY', soundEnabled);
+    if (isMatch) {
+      // Acierto: aumentar racha
+      const newStreak = streak + 1;
+      setStreak(newStreak);
+      if (newStreak > bestStreak) {
+        setBestStreak(newStreak);
+      }
+      await playFeedbackSound('MAJORITY', soundEnabled);
+    } else {
+      // Fallo: perder racha y game over
+      setGameOver(true);
+      await playFeedbackSound('MINORITY', soundEnabled);
+    }
 
     if (onSave) onSave(isMatch);
   };
 
   const handleNext = () => {
-    setShowResult(false);
-    setUserChoice(null);
-    generateNewPair();
+    if (gameOver) {
+      // Resetear juego
+      setStreak(0);
+      setGameOver(false);
+      setShowResult(false);
+      setUserChoice(null);
+      generateNewPair();
+    } else {
+      // Continuar con siguiente pregunta
+      setShowResult(false);
+      setUserChoice(null);
+      generateNewPair();
+    }
   };
 
   const t = UI_STRINGS[language].wyr;
@@ -138,6 +163,21 @@ const WouldYouRatherView: React.FC<Props> = ({ mode, onNavigate, onSave, languag
         <View style={{ width: 20 }} />
       </View>
 
+      {/* Contador de Racha - Más visible arriba */}
+      <View style={styles.streakBar}>
+        <View style={styles.streakInfo}>
+          <MaterialIcons name="local-fire-department" size={20} color={theme.colors.primary} />
+          <Text style={styles.streakLabel}>{t.streak}:</Text>
+          <Text style={styles.streakValue}>{streak}</Text>
+        </View>
+        {bestStreak > 0 && (
+          <View style={styles.bestStreakContainer}>
+            <MaterialIcons name="emoji-events" size={16} color={theme.colors.white60} />
+            <Text style={styles.bestStreakText}>{t.best}: {bestStreak}</Text>
+          </View>
+        )}
+      </View>
+
       <View style={styles.playContainer}>
         {showResult && (
           <View style={styles.resultOverlay}>
@@ -167,7 +207,7 @@ const WouldYouRatherView: React.FC<Props> = ({ mode, onNavigate, onSave, languag
                 </Text>
               )}
               <Text style={styles.optionTitle}>
-                {subMode === 'CHARS' ? currentPair.chars[0].name : currentPair.sit.optionA[language]}
+                {subMode === 'CHARS' ? currentPair.chars[0].name[language] : currentPair.sit.optionA[language]}
               </Text>
               {subMode === 'SITS' && !showResult && (
                 <Text style={styles.optionContext}>{currentPair.sit.contextA[language]}</Text>
@@ -198,7 +238,7 @@ const WouldYouRatherView: React.FC<Props> = ({ mode, onNavigate, onSave, languag
                 </Text>
               )}
               <Text style={styles.optionTitle}>
-                {subMode === 'CHARS' ? currentPair.chars[1].name : currentPair.sit.optionB[language]}
+                {subMode === 'CHARS' ? currentPair.chars[1].name[language] : currentPair.sit.optionB[language]}
               </Text>
               {subMode === 'SITS' && !showResult && (
                 <Text style={styles.optionContext}>{currentPair.sit.contextB[language]}</Text>
@@ -207,15 +247,61 @@ const WouldYouRatherView: React.FC<Props> = ({ mode, onNavigate, onSave, languag
           </ImageBackground>
         </TouchableOpacity>
 
-        {showResult && (
+        {showResult && !gameOver && (
           <>
             <TouchableOpacity style={styles.nextButton} onPress={handleNext}>
               <Text style={styles.nextButtonText}>{t.next}</Text>
             </TouchableOpacity>
             <TouchableOpacity style={[styles.nextButton, styles.homeButton]} onPress={() => onNavigate('HOME')}>
-              <Text style={[styles.nextButtonText, styles.homeButtonText]}>Volver a Inicio</Text>
+              <Text style={[styles.nextButtonText, styles.homeButtonText]}>{t.backToHome}</Text>
             </TouchableOpacity>
           </>
+        )}
+
+        {/* Vista de Game Over - Modal overlay */}
+        {gameOver && (
+          <View style={styles.gameOverOverlay}>
+            <View style={styles.gameOverModal}>
+              <View style={styles.gameOverHeader}>
+                <MaterialIcons name="error-outline" size={40} color={theme.colors.primary} />
+                <Text style={styles.gameOverTitle}>{t.streakLost}</Text>
+              </View>
+              
+              <View style={styles.gameOverStats}>
+                <View style={styles.statCard}>
+                  <Text style={styles.statLabel}>{t.yourStreak}</Text>
+                  <Text style={styles.statValue}>{streak}</Text>
+                </View>
+                {bestStreak > 0 && (
+                  <View style={styles.statCard}>
+                    <Text style={styles.statLabel}>{t.bestRecord}</Text>
+                    <Text style={styles.statValue}>{bestStreak}</Text>
+                  </View>
+                )}
+              </View>
+
+              <View style={styles.percentageSummary}>
+                <Text style={styles.percentageSummaryTitle}>Resultados:</Text>
+                <View style={styles.percentageRow}>
+                  <Text style={styles.percentageSummaryText}>
+                    {subMode === 'CHARS' ? currentPair.chars[0].name[language] : currentPair.sit.optionA[language]}: {majorityStats.a}%
+                  </Text>
+                </View>
+                <View style={styles.percentageRow}>
+                  <Text style={styles.percentageSummaryText}>
+                    {subMode === 'CHARS' ? currentPair.chars[1].name[language] : currentPair.sit.optionB[language]}: {majorityStats.b}%
+                  </Text>
+                </View>
+              </View>
+
+              <TouchableOpacity style={styles.gameOverButton} onPress={handleNext}>
+                <Text style={styles.gameOverButtonText}>{t.playAgain}</Text>
+              </TouchableOpacity>
+              <TouchableOpacity style={[styles.gameOverButton, styles.gameOverButtonSecondary]} onPress={() => onNavigate('HOME')}>
+                <Text style={[styles.gameOverButtonText, styles.gameOverButtonTextSecondary]}>{t.backToHome}</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
         )}
       </View>
     </View>
@@ -245,6 +331,43 @@ const styles = StyleSheet.create({
     textShadowColor: theme.colors.primary,
     textShadowOffset: { width: 0, height: 0 },
     textShadowRadius: 10,
+  },
+  streakBar: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingHorizontal: theme.spacing.md,
+    paddingVertical: theme.spacing.sm,
+    backgroundColor: 'rgba(236, 19, 19, 0.1)',
+    borderBottomWidth: 1,
+    borderBottomColor: theme.colors.white10,
+  },
+  streakInfo: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: theme.spacing.xs,
+  },
+  streakLabel: {
+    fontSize: theme.fontSize.sm,
+    color: theme.colors.white60,
+    fontWeight: '700',
+    textTransform: 'uppercase',
+  },
+  streakValue: {
+    fontSize: theme.fontSize.lg,
+    color: theme.colors.primary,
+    fontWeight: '900',
+    textTransform: 'uppercase',
+  },
+  bestStreakContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+  },
+  bestStreakText: {
+    fontSize: theme.fontSize.xs,
+    color: theme.colors.white40,
+    fontWeight: '700',
   },
   content: {
     flex: 1,
@@ -346,7 +469,7 @@ const styles = StyleSheet.create({
     justifyContent: 'flex-start',
   },
   optionCard: {
-    height: 240,
+    height: 180,
     borderRadius: theme.borderRadius.lg,
     overflow: 'hidden',
     borderWidth: 2,
@@ -367,11 +490,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   percentage: {
-    fontSize: theme.fontSize['2xl'],
+    fontSize: theme.fontSize.xl,
     fontWeight: '900',
     fontStyle: 'italic',
     color: theme.colors.white,
-    marginBottom: 2,
+    marginBottom: 4,
     textShadowColor: theme.colors.primary,
     textShadowOffset: { width: 0, height: 0 },
     textShadowRadius: 10,
@@ -453,6 +576,118 @@ const styles = StyleSheet.create({
     borderColor: theme.colors.white20,
   },
   homeButtonText: {
+    color: theme.colors.white,
+  },
+  gameOverOverlay: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: 'rgba(0, 0, 0, 0.85)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    zIndex: 100,
+    padding: theme.spacing.lg,
+  },
+  gameOverModal: {
+    backgroundColor: theme.colors.cardDark,
+    borderRadius: theme.borderRadius.lg,
+    padding: theme.spacing.lg,
+    width: '100%',
+    maxWidth: 400,
+    borderWidth: 2,
+    borderColor: theme.colors.primary,
+    ...theme.shadow.neon,
+  },
+  gameOverHeader: {
+    alignItems: 'center',
+    marginBottom: theme.spacing.lg,
+    gap: theme.spacing.sm,
+  },
+  gameOverTitle: {
+    fontSize: theme.fontSize['2xl'],
+    fontWeight: '900',
+    color: theme.colors.primary,
+    textTransform: 'uppercase',
+    letterSpacing: 2,
+    textAlign: 'center',
+    textShadowColor: theme.colors.primary,
+    textShadowOffset: { width: 0, height: 0 },
+    textShadowRadius: 10,
+  },
+  gameOverStats: {
+    flexDirection: 'row',
+    gap: theme.spacing.md,
+    marginBottom: theme.spacing.lg,
+    justifyContent: 'center',
+  },
+  statCard: {
+    flex: 1,
+    backgroundColor: 'rgba(236, 19, 19, 0.1)',
+    borderRadius: theme.borderRadius.md,
+    padding: theme.spacing.md,
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: theme.colors.white10,
+  },
+  statLabel: {
+    fontSize: theme.fontSize.xs,
+    color: theme.colors.white40,
+    fontWeight: '700',
+    textTransform: 'uppercase',
+    marginBottom: theme.spacing.xs,
+  },
+  statValue: {
+    fontSize: theme.fontSize['2xl'],
+    color: theme.colors.primary,
+    fontWeight: '900',
+  },
+  percentageSummary: {
+    marginBottom: theme.spacing.lg,
+    padding: theme.spacing.md,
+    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    borderRadius: theme.borderRadius.md,
+  },
+  percentageSummaryTitle: {
+    fontSize: theme.fontSize.sm,
+    color: theme.colors.white,
+    fontWeight: '900',
+    textTransform: 'uppercase',
+    marginBottom: theme.spacing.sm,
+    textAlign: 'center',
+  },
+  percentageRow: {
+    paddingVertical: theme.spacing.xs,
+  },
+  percentageSummaryText: {
+    fontSize: theme.fontSize.sm,
+    color: theme.colors.white60,
+    fontWeight: '700',
+    textAlign: 'center',
+  },
+  gameOverButton: {
+    width: '100%',
+    paddingVertical: theme.spacing.md,
+    backgroundColor: theme.colors.primary,
+    borderRadius: theme.borderRadius.md,
+    alignItems: 'center',
+    marginBottom: theme.spacing.sm,
+    ...theme.shadow.neon,
+  },
+  gameOverButtonText: {
+    fontSize: theme.fontSize.base,
+    fontWeight: '900',
+    color: theme.colors.white,
+    textTransform: 'uppercase',
+    letterSpacing: 2,
+  },
+  gameOverButtonSecondary: {
+    backgroundColor: 'transparent',
+    borderWidth: 2,
+    borderColor: theme.colors.white20,
+  },
+  gameOverButtonTextSecondary: {
     color: theme.colors.white,
   },
 });

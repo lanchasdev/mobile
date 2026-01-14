@@ -2,7 +2,7 @@
   "expo": {
     "name": "Stranger Games: Quiz",
     "slug": "stranger-games-quiz",
-    "version": "1.0.0",
+    "version": "1.0.3",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -34,6 +34,12 @@
       "eas": {
         "projectId": "79bc9b35-ffd2-4ff2-8b19-9daff2dae8b9"
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/79bc9b35-ffd2-4ff2-8b19-9daff2dae8b9"
     }
   }
 }

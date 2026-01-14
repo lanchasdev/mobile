@@ -113,7 +113,7 @@ const BesaCasaMataView: React.FC<Props> = ({ onNavigate, onSave, language, sound
               <View style={styles.resultHeader}>
                 <Image source={getCharacterImageSource(char.image)} style={[styles.resultImage, { borderColor: getActionColor(userChoice) }]} />
                 <View style={styles.resultInfo}>
-                  <Text style={styles.resultName}>{char.name}</Text>
+                  <Text style={styles.resultName}>{char.name[language]}</Text>
                   <View style={[styles.choiceBadge, { backgroundColor: getActionColor(userChoice) }]}>
                     <Text style={styles.choiceText}>{t.chosen}: {userChoice}</Text>
                   </View>
@@ -169,7 +169,7 @@ const BesaCasaMataView: React.FC<Props> = ({ onNavigate, onSave, language, sound
               <View style={styles.charContent}>
                 <Image source={getCharacterImageSource(char.image)} style={[styles.charImage, selection && { borderColor: theme.colors.white }]} />
                 <View style={styles.charInfo}>
-                  <Text style={styles.charName}>{char.name}</Text>
+                  <Text style={styles.charName}>{char.name[language]}</Text>
                   <Text style={styles.charDesc}>{char.description[language]}</Text>
                   <View style={styles.actionsRow}>
                     {(['BESA', 'CASA', 'MATA'] as Action[]).map(act => (

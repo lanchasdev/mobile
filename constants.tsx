@@ -1,10 +1,11 @@
 
-import { Character, QuizLevel, Situation, Question, Achievement } from './types';
+import { Character, QuizLevel, Situation, Question, Achievement, CharacterQuizQuestion } from './types';
 
 const charactersData = require('./data/characters.json');
 const questionsData = require('./data/questions.json');
 const quizLevelsData = require('./data/quiz-levels.json');
 const situationsData = require('./data/situations.json');
+const characterQuizData = require('./data/character-quiz.json');
 
 export const CHARACTERS: Character[] = charactersData as Character[];
 
@@ -13,6 +14,8 @@ export const QUESTIONS: Question[] = questionsData as Question[];
 export const QUIZ_LEVELS: QuizLevel[] = quizLevelsData as QuizLevel[];
 
 export const SITUATIONS: Situation[] = situationsData as Situation[];
+
+export const CHARACTER_QUIZ_QUESTIONS: CharacterQuizQuestion[] = characterQuizData as CharacterQuizQuestion[];
 
 export const ACHIEVEMENTS: Achievement[] = [
   { id: 'FIRST_STEPS', icon: 'school', color: 'blue-500', requirement: (s) => Object.values(s.quizLevels).some(l => l.completed) },
